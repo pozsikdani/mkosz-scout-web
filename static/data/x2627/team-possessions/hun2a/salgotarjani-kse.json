@@ -1,7 +1,7 @@
 {
   "team": "Salgótarjáni KSE",
   "season": "x2627",
-  "match_count": 8,
+  "match_count": 9,
   "matches": [
     {
       "gamecode": "hun2a_135745",
@@ -226,6 +226,19 @@
         "oreb": 10,
         "tov_total": 10
       }
+    },
+    {
+      "gamecode": "hun2a_135863",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-11-27",
+      "opponent": "HÜBNER NYÍREGYHÁZA BS",
+      "home": false,
+      "result": "W",
+      "our_score": 71,
+      "their_score": 69,
+      "has_pbp": false,
+      "counts": null
     }
   ]
 }

@@ -1,8 +1,77 @@
 {
   "team": "Salgótarjáni KSE",
   "season": "x2627",
-  "match_count": 8,
+  "match_count": 9,
   "matches": [
+    {
+      "gamecode": "hun2a_135863",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-11-27",
+      "opponent": "HÜBNER NYÍREGYHÁZA BS",
+      "home": false,
+      "result": "W",
+      "our_score": 71,
+      "their_score": 69,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Cserényi Marcell",
+          "jersey": 4,
+          "minutes": 0,
+          "points": 16,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "salgotarjani-kse-cserenyi-marcell.jpg",
+          "position": "3-4",
+          "subs": []
+        },
+        {
+          "name": "Fekete Viktor Norbert",
+          "jersey": 7,
+          "minutes": 0,
+          "points": 9,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "salgotarjani-kse-fekete-viktor-norbert.jpg",
+          "position": "2-3",
+          "subs": []
+        },
+        {
+          "name": "Ihor Serheiev",
+          "jersey": 34,
+          "minutes": 0,
+          "points": 7,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "salgotarjani-kse-ihor-serheiev.jpg",
+          "position": "5",
+          "subs": []
+        },
+        {
+          "name": "Mucza Tamás",
+          "jersey": 13,
+          "minutes": 0,
+          "points": 17,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "salgotarjani-kse-mucza-tamas.jpg",
+          "position": "2-3",
+          "subs": []
+        },
+        {
+          "name": "Takács Dániel",
+          "jersey": 11,
+          "minutes": 0,
+          "points": 4,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "salgotarjani-kse-takacs-daniel.jpg",
+          "position": "1-2",
+          "subs": []
+        }
+      ]
+    },
     {
       "gamecode": "hun2a_135847",
       "comp_code": "hun2a",
