@@ -309,10 +309,27 @@
       "time": "19:30",
       "home": true,
       "opponent": "GYKC UNI Győr",
-      "our_score": null,
-      "their_score": null,
-      "result": null,
-      "quarter_scores": null,
+      "our_score": 67,
+      "their_score": 101,
+      "result": "L",
+      "quarter_scores": [
+        {
+          "our": 17,
+          "their": 23
+        },
+        {
+          "our": 13,
+          "their": 26
+        },
+        {
+          "our": 13,
+          "their": 26
+        },
+        {
+          "our": 24,
+          "their": 26
+        }
+      ],
       "has_scoresheet": false,
       "has_pbp": true
     },

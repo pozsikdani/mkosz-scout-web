@@ -1,8 +1,170 @@
 {
   "team": "Insedo Veszprém Kosárlabda Klub",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
+    {
+      "gamecode": "hun2a_135873",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-11-27",
+      "opponent": "Jászberényi KSE",
+      "home": true,
+      "result": "W",
+      "our_score": 88,
+      "their_score": 81,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Abraham Arabo",
+          "jersey": null,
+          "minutes": 13,
+          "points": 2,
+          "reb": 5,
+          "ast": 0,
+          "subs": [
+            {
+              "name": "Rékasi Bojta Bendegúz",
+              "jersey": null,
+              "minutes": 19,
+              "count": 3,
+              "photo_filename": null
+            },
+            {
+              "name": "Zsók Áron",
+              "jersey": null,
+              "minutes": 21,
+              "count": 1,
+              "photo_filename": null
+            },
+            {
+              "name": "Geröly Márton András",
+              "jersey": null,
+              "minutes": 24,
+              "count": 1,
+              "photo_filename": null
+            }
+          ]
+        },
+        {
+          "name": "Arnóczi Áron",
+          "jersey": null,
+          "minutes": 29,
+          "points": 24,
+          "reb": 2,
+          "ast": 3,
+          "subs": [
+            {
+              "name": "Bolyos Mateja",
+              "jersey": null,
+              "minutes": 23,
+              "count": 2,
+              "photo_filename": null
+            },
+            {
+              "name": "Frank Áron",
+              "jersey": null,
+              "minutes": 27,
+              "count": 1,
+              "photo_filename": null
+            },
+            {
+              "name": "Márkus Balázs",
+              "jersey": null,
+              "minutes": 24,
+              "count": 1,
+              "photo_filename": null
+            }
+          ]
+        },
+        {
+          "name": "Bolyos Mateja",
+          "jersey": null,
+          "minutes": 23,
+          "points": 3,
+          "reb": 2,
+          "ast": 1,
+          "subs": [
+            {
+              "name": "Frank Áron",
+              "jersey": null,
+              "minutes": 27,
+              "count": 4,
+              "photo_filename": null
+            },
+            {
+              "name": "Geröly Márton András",
+              "jersey": null,
+              "minutes": 24,
+              "count": 1,
+              "photo_filename": null
+            },
+            {
+              "name": "Abraham Arabo",
+              "jersey": null,
+              "minutes": 13,
+              "count": 1,
+              "photo_filename": null
+            }
+          ]
+        },
+        {
+          "name": "Geröly Márton András",
+          "jersey": null,
+          "minutes": 24,
+          "points": 19,
+          "reb": 7,
+          "ast": 2,
+          "subs": [
+            {
+              "name": "Zsók Áron",
+              "jersey": null,
+              "minutes": 21,
+              "count": 2,
+              "photo_filename": null
+            },
+            {
+              "name": "Bolyos Mateja",
+              "jersey": null,
+              "minutes": 23,
+              "count": 1,
+              "photo_filename": null
+            },
+            {
+              "name": "Márkus Balázs",
+              "jersey": null,
+              "minutes": 24,
+              "count": 1,
+              "photo_filename": null
+            }
+          ]
+        },
+        {
+          "name": "Márkus Balázs",
+          "jersey": null,
+          "minutes": 24,
+          "points": 10,
+          "reb": 3,
+          "ast": 1,
+          "subs": [
+            {
+              "name": "Szálkai Gordon",
+              "jersey": null,
+              "minutes": 19,
+              "count": 4,
+              "photo_filename": null
+            },
+            {
+              "name": "Arnóczi Áron",
+              "jersey": null,
+              "minutes": 29,
+              "count": 1,
+              "photo_filename": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2a_135859",
       "comp_code": "hun2a",

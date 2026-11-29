@@ -1,7 +1,7 @@
 {
   "team": "Újbuda MAFC",
   "season": "x2627",
-  "match_count": 8,
+  "match_count": 9,
   "matches": [
     {
       "gamecode": "hun2a_135743",
@@ -226,6 +226,19 @@
         "oreb": 21,
         "tov_total": 15
       }
+    },
+    {
+      "gamecode": "hun2a_135861",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-11-28",
+      "opponent": "BKG PRIMA AKADÉMIA",
+      "home": true,
+      "result": "W",
+      "our_score": 94,
+      "their_score": 90,
+      "has_pbp": false,
+      "counts": null
     }
   ]
 }

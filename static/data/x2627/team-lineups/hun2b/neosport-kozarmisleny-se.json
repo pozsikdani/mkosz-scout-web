@@ -1,8 +1,180 @@
 {
   "team": "NEOsport Kozármisleny SE",
   "season": "x2627",
-  "match_count": 8,
+  "match_count": 9,
   "matches": [
+    {
+      "gamecode": "hun2b_136227",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-11-27",
+      "opponent": "Vásárhelyi Kosársuli",
+      "home": false,
+      "result": "L",
+      "our_score": 73,
+      "their_score": 81,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Bíró Levente",
+          "jersey": 11,
+          "minutes": 31,
+          "points": 14,
+          "reb": 6,
+          "ast": 3,
+          "photo_filename": "neosport-kozarmisleny-se-biro-levente.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Szabó Zoltán",
+              "jersey": 10,
+              "minutes": 3,
+              "count": 1,
+              "photo_filename": "neosport-kozarmisleny-se-szabo-zoltan.jpg"
+            },
+            {
+              "name": "Halász Ákos",
+              "jersey": 19,
+              "minutes": 35,
+              "count": 1,
+              "photo_filename": "neosport-kozarmisleny-se-halasz-akos.jpg"
+            },
+            {
+              "name": "Fonyó Botond",
+              "jersey": 9,
+              "minutes": 21,
+              "count": 1,
+              "photo_filename": "neosport-kozarmisleny-se-fonyo-botond.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Bíró Olivér",
+          "jersey": 7,
+          "minutes": 32,
+          "points": 15,
+          "reb": 3,
+          "ast": 0,
+          "photo_filename": "neosport-kozarmisleny-se-biro-oliver.jpg",
+          "position": "4-5",
+          "subs": [
+            {
+              "name": "Nagy Noel",
+              "jersey": 22,
+              "minutes": 25,
+              "count": 2,
+              "photo_filename": "neosport-kozarmisleny-se-nagy-noel.jpg"
+            },
+            {
+              "name": "Bíró Levente",
+              "jersey": 11,
+              "minutes": 31,
+              "count": 1,
+              "photo_filename": "neosport-kozarmisleny-se-biro-levente.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Halász Ákos",
+          "jersey": 19,
+          "minutes": 35,
+          "points": 9,
+          "reb": 5,
+          "ast": 10,
+          "photo_filename": "neosport-kozarmisleny-se-halasz-akos.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Kövecs Martin",
+              "jersey": 6,
+              "minutes": 23,
+              "count": 1,
+              "photo_filename": "neosport-kozarmisleny-se-kovecs-martin.jpg"
+            },
+            {
+              "name": "Tóth Botond",
+              "jersey": 12,
+              "minutes": 8,
+              "count": 1,
+              "photo_filename": "neosport-kozarmisleny-se-toth-botond.jpg"
+            },
+            {
+              "name": "László János",
+              "jersey": 5,
+              "minutes": 22,
+              "count": 1,
+              "photo_filename": "neosport-kozarmisleny-se-laszlo-janos.jpg"
+            }
+          ]
+        },
+        {
+          "name": "László János",
+          "jersey": 5,
+          "minutes": 22,
+          "points": 6,
+          "reb": 1,
+          "ast": 1,
+          "photo_filename": "neosport-kozarmisleny-se-laszlo-janos.jpg",
+          "position": "2-3",
+          "subs": [
+            {
+              "name": "Tóth Botond",
+              "jersey": 12,
+              "minutes": 8,
+              "count": 2,
+              "photo_filename": "neosport-kozarmisleny-se-toth-botond.jpg"
+            },
+            {
+              "name": "Kövecs Martin",
+              "jersey": 6,
+              "minutes": 23,
+              "count": 2,
+              "photo_filename": "neosport-kozarmisleny-se-kovecs-martin.jpg"
+            },
+            {
+              "name": "Bíró Levente",
+              "jersey": 11,
+              "minutes": 31,
+              "count": 1,
+              "photo_filename": "neosport-kozarmisleny-se-biro-levente.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Nagy Noel",
+          "jersey": 22,
+          "minutes": 25,
+          "points": 18,
+          "reb": 9,
+          "ast": 0,
+          "photo_filename": "neosport-kozarmisleny-se-nagy-noel.jpg",
+          "position": "4-5",
+          "subs": [
+            {
+              "name": "Fonyó Botond",
+              "jersey": 9,
+              "minutes": 21,
+              "count": 2,
+              "photo_filename": "neosport-kozarmisleny-se-fonyo-botond.jpg"
+            },
+            {
+              "name": "Bíró Olivér",
+              "jersey": 7,
+              "minutes": 32,
+              "count": 2,
+              "photo_filename": "neosport-kozarmisleny-se-biro-oliver.jpg"
+            },
+            {
+              "name": "Kövecs Martin",
+              "jersey": 6,
+              "minutes": 23,
+              "count": 1,
+              "photo_filename": "neosport-kozarmisleny-se-kovecs-martin.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2b_136211",
       "comp_code": "hun2b",

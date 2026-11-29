@@ -276,10 +276,27 @@
       "time": "17:00",
       "home": false,
       "opponent": "Insedo Veszprém Kosárlabda Klub",
-      "our_score": null,
-      "their_score": null,
-      "result": null,
-      "quarter_scores": null,
+      "our_score": 81,
+      "their_score": 88,
+      "result": "L",
+      "quarter_scores": [
+        {
+          "our": 17,
+          "their": 28
+        },
+        {
+          "our": 20,
+          "their": 18
+        },
+        {
+          "our": 16,
+          "their": 16
+        },
+        {
+          "our": 28,
+          "their": 26
+        }
+      ],
       "has_scoresheet": false,
       "has_pbp": true
     },

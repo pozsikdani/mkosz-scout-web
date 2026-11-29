@@ -18,24 +18,68 @@
         {
           "name": "Cserényi Marcell",
           "jersey": 4,
-          "minutes": 0,
+          "minutes": 32,
           "points": 16,
-          "reb": 0,
-          "ast": 0,
+          "reb": 11,
+          "ast": 2,
           "photo_filename": "salgotarjani-kse-cserenyi-marcell.jpg",
           "position": "3-4",
-          "subs": []
+          "subs": [
+            {
+              "name": "Kámán Bálint",
+              "jersey": 6,
+              "minutes": 17,
+              "count": 1,
+              "photo_filename": "salgotarjani-kse-kaman-balint.jpg"
+            },
+            {
+              "name": "Boka-Magó Áron István",
+              "jersey": 0,
+              "minutes": 19,
+              "count": 1,
+              "photo_filename": "salgotarjani-kse-boka-mago-aron-istvan.jpg"
+            },
+            {
+              "name": "Németh Atilla Gergő",
+              "jersey": 80,
+              "minutes": 8,
+              "count": 1,
+              "photo_filename": "salgotarjani-kse-nemeth-atilla-gergo.jpg"
+            }
+          ]
         },
         {
           "name": "Fekete Viktor Norbert",
           "jersey": 7,
-          "minutes": 0,
+          "minutes": 23,
           "points": 9,
-          "reb": 0,
-          "ast": 0,
+          "reb": 3,
+          "ast": 3,
           "photo_filename": "salgotarjani-kse-fekete-viktor-norbert.jpg",
           "position": "2-3",
-          "subs": []
+          "subs": [
+            {
+              "name": "Mucza Tamás",
+              "jersey": 13,
+              "minutes": 35,
+              "count": 2,
+              "photo_filename": "salgotarjani-kse-mucza-tamas.jpg"
+            },
+            {
+              "name": "Cserényi Marcell",
+              "jersey": 4,
+              "minutes": 32,
+              "count": 1,
+              "photo_filename": "salgotarjani-kse-cserenyi-marcell.jpg"
+            },
+            {
+              "name": "Kámán Bálint",
+              "jersey": 6,
+              "minutes": 17,
+              "count": 1,
+              "photo_filename": "salgotarjani-kse-kaman-balint.jpg"
+            }
+          ]
         },
         {
           "name": "Ihor Serheiev",
@@ -51,24 +95,45 @@
         {
           "name": "Mucza Tamás",
           "jersey": 13,
-          "minutes": 0,
+          "minutes": 35,
           "points": 17,
-          "reb": 0,
-          "ast": 0,
+          "reb": 7,
+          "ast": 4,
           "photo_filename": "salgotarjani-kse-mucza-tamas.jpg",
           "position": "2-3",
-          "subs": []
+          "subs": [
+            {
+              "name": "Boka-Magó Áron István",
+              "jersey": 0,
+              "minutes": 19,
+              "count": 2,
+              "photo_filename": "salgotarjani-kse-boka-mago-aron-istvan.jpg"
+            }
+          ]
         },
         {
-          "name": "Takács Dániel",
-          "jersey": 11,
-          "minutes": 0,
-          "points": 4,
-          "reb": 0,
-          "ast": 0,
-          "photo_filename": "salgotarjani-kse-takacs-daniel.jpg",
-          "position": "1-2",
-          "subs": []
+          "name": "Serheiev Ihor",
+          "jersey": null,
+          "minutes": 18,
+          "points": 7,
+          "reb": 5,
+          "ast": 2,
+          "subs": [
+            {
+              "name": "Nagy Ádám Béla",
+              "jersey": 41,
+              "minutes": 21,
+              "count": 3,
+              "photo_filename": "salgotarjani-kse-nagy-adam-bela.jpg"
+            },
+            {
+              "name": "Osztoics Milán",
+              "jersey": 9,
+              "minutes": 0,
+              "count": 1,
+              "photo_filename": "salgotarjani-kse-osztoics-milan.jpg"
+            }
+          ]
         }
       ]
     },

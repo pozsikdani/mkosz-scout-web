@@ -1,7 +1,7 @@
 {
   "team": "GYKC UNI Győr",
   "season": "x2627",
-  "match_count": 8,
+  "match_count": 9,
   "matches": [
     {
       "gamecode": "hun2b_136099",
@@ -225,6 +225,34 @@
         "fta": 20,
         "oreb": 14,
         "tov_total": 13
+      }
+    },
+    {
+      "gamecode": "hun2b_136225",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-11-27",
+      "opponent": "PTE-PEAC",
+      "home": false,
+      "result": "W",
+      "our_score": 101,
+      "their_score": 67,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 25,
+        "mid_m": 3,
+        "three_m": 12,
+        "dunk_m": 1,
+        "ft": 7,
+        "close_x": 3,
+        "mid_x": 2,
+        "three_x": 13,
+        "dunk_x": 0,
+        "tov": 17,
+        "fga": 65,
+        "fta": 12,
+        "oreb": 6,
+        "tov_total": 17
       }
     }
   ]

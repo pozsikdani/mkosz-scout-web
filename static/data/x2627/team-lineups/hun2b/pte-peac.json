@@ -1,8 +1,173 @@
 {
   "team": "PTE-PEAC",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
+    {
+      "gamecode": "hun2b_136225",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-11-27",
+      "opponent": "GYKC UNI Győr",
+      "home": true,
+      "result": "L",
+      "our_score": 67,
+      "their_score": 101,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Kis Milán Bence",
+          "jersey": null,
+          "minutes": 20,
+          "points": 6,
+          "reb": 3,
+          "ast": 3,
+          "photo_filename": "pte-peac-kis-milan-bence.jpg",
+          "position": "5",
+          "subs": [
+            {
+              "name": "Csizmadia Attila",
+              "jersey": 34,
+              "minutes": 9,
+              "count": 1,
+              "photo_filename": "pte-peac-csizmadia-attila.jpg"
+            },
+            {
+              "name": "Sáfrán Botond",
+              "jersey": null,
+              "minutes": 16,
+              "count": 1,
+              "photo_filename": "pte-peac-safran-botond.jpg"
+            },
+            {
+              "name": "Gurzó Róbert",
+              "jersey": null,
+              "minutes": 5,
+              "count": 1,
+              "photo_filename": null
+            }
+          ]
+        },
+        {
+          "name": "Korszunszkij Bohdan",
+          "jersey": null,
+          "minutes": 26,
+          "points": 17,
+          "reb": 0,
+          "ast": 1,
+          "photo_filename": "pte-peac-korszunszkij-bohdan.jpg",
+          "position": "4-5",
+          "subs": [
+            {
+              "name": "Győr Bálint Gergely",
+              "jersey": null,
+              "minutes": 4,
+              "count": 1,
+              "photo_filename": "pte-peac-gyor-balint-gergely.jpg"
+            },
+            {
+              "name": "Csizmadia Attila",
+              "jersey": 34,
+              "minutes": 9,
+              "count": 1,
+              "photo_filename": "pte-peac-csizmadia-attila.jpg"
+            },
+            {
+              "name": "Kis Milán Bence",
+              "jersey": null,
+              "minutes": 20,
+              "count": 1,
+              "photo_filename": "pte-peac-kis-milan-bence.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Schuj Márton János",
+          "jersey": null,
+          "minutes": 30,
+          "points": 16,
+          "reb": 4,
+          "ast": 5,
+          "photo_filename": "pte-peac-schuj-marton-janos.jpg",
+          "position": "2-4",
+          "subs": [
+            {
+              "name": "Zalay Zsombor",
+              "jersey": null,
+              "minutes": 24,
+              "count": 1,
+              "photo_filename": "pte-peac-zalay-zsombor.jpg"
+            },
+            {
+              "name": "Korszunszkij Bohdan",
+              "jersey": null,
+              "minutes": 26,
+              "count": 1,
+              "photo_filename": "pte-peac-korszunszkij-bohdan.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Teszárik Márton",
+          "jersey": null,
+          "minutes": 34,
+          "points": 11,
+          "reb": 5,
+          "ast": 5,
+          "photo_filename": "pte-peac-teszarik-marton.jpg",
+          "position": "2-3",
+          "subs": [
+            {
+              "name": "Gurzó Róbert",
+              "jersey": null,
+              "minutes": 5,
+              "count": 1,
+              "photo_filename": null
+            },
+            {
+              "name": "Győr Bálint Gergely",
+              "jersey": null,
+              "minutes": 4,
+              "count": 1,
+              "photo_filename": "pte-peac-gyor-balint-gergely.jpg"
+            },
+            {
+              "name": "Teszárik Péter",
+              "jersey": 3,
+              "minutes": 0,
+              "count": 1,
+              "photo_filename": "pte-peac-teszarik-peter.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Zalay Zsombor",
+          "jersey": null,
+          "minutes": 24,
+          "points": 2,
+          "reb": 2,
+          "ast": 2,
+          "photo_filename": "pte-peac-zalay-zsombor.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Zalay Botond",
+              "jersey": null,
+              "minutes": 20,
+              "count": 3,
+              "photo_filename": "pte-peac-zalay-botond.jpg"
+            },
+            {
+              "name": "Schuj Márton János",
+              "jersey": null,
+              "minutes": 30,
+              "count": 1,
+              "photo_filename": "pte-peac-schuj-marton-janos.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2b_136213",
       "comp_code": "hun2b",

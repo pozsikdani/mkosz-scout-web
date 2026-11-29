@@ -1,7 +1,7 @@
 {
   "team": "Jászberényi KSE",
   "season": "x2627",
-  "match_count": 8,
+  "match_count": 9,
   "matches": [
     {
       "gamecode": "hun2a_135741",
@@ -224,6 +224,34 @@
         "fga": 58,
         "fta": 19,
         "oreb": 4,
+        "tov_total": 9
+      }
+    },
+    {
+      "gamecode": "hun2a_135873",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-11-27",
+      "opponent": "Insedo Veszprém Kosárlabda Klub",
+      "home": false,
+      "result": "L",
+      "our_score": 81,
+      "their_score": 88,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 13,
+        "mid_m": 3,
+        "three_m": 11,
+        "dunk_m": 0,
+        "ft": 11,
+        "close_x": 10,
+        "mid_x": 3,
+        "three_x": 14,
+        "dunk_x": 0,
+        "tov": 9,
+        "fga": 60,
+        "fta": 22,
+        "oreb": 7,
         "tov_total": 9
       }
     }

@@ -1,8 +1,142 @@
 {
   "team": "Jászberényi KSE",
   "season": "x2627",
-  "match_count": 8,
+  "match_count": 9,
   "matches": [
+    {
+      "gamecode": "hun2a_135873",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-11-27",
+      "opponent": "Insedo Veszprém Kosárlabda Klub",
+      "home": false,
+      "result": "L",
+      "our_score": 81,
+      "their_score": 88,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Illés Máté Csongor",
+          "jersey": null,
+          "minutes": 37,
+          "points": 18,
+          "reb": 3,
+          "ast": 5,
+          "subs": [
+            {
+              "name": "Bonifert Bendegúz",
+              "jersey": null,
+              "minutes": 21,
+              "count": 2,
+              "photo_filename": null
+            },
+            {
+              "name": "Kass Balázs",
+              "jersey": null,
+              "minutes": 26,
+              "count": 2,
+              "photo_filename": null
+            },
+            {
+              "name": "Schmera Gergely",
+              "jersey": null,
+              "minutes": 6,
+              "count": 1,
+              "photo_filename": null
+            }
+          ]
+        },
+        {
+          "name": "Kass Balázs",
+          "jersey": null,
+          "minutes": 26,
+          "points": 10,
+          "reb": 4,
+          "ast": 3,
+          "subs": [
+            {
+              "name": "Tóth Barna",
+              "jersey": null,
+              "minutes": 17,
+              "count": 5,
+              "photo_filename": null
+            },
+            {
+              "name": "Illés Máté Csongor",
+              "jersey": null,
+              "minutes": 37,
+              "count": 1,
+              "photo_filename": null
+            }
+          ]
+        },
+        {
+          "name": "Milosevic Nemanja",
+          "jersey": null,
+          "minutes": 33,
+          "points": 14,
+          "reb": 4,
+          "ast": 2,
+          "subs": [
+            {
+              "name": "Völgyi Marcell Zoltán",
+              "jersey": null,
+              "minutes": 3,
+              "count": 2,
+              "photo_filename": null
+            },
+            {
+              "name": "Schmera Gergely",
+              "jersey": null,
+              "minutes": 6,
+              "count": 1,
+              "photo_filename": null
+            }
+          ]
+        },
+        {
+          "name": "Mészáros Ágoston",
+          "jersey": null,
+          "minutes": 39,
+          "points": 19,
+          "reb": 5,
+          "ast": 0,
+          "subs": [
+            {
+              "name": "F?zy Máté Kristóf",
+              "jersey": null,
+              "minutes": 0,
+              "count": 1,
+              "photo_filename": null
+            }
+          ]
+        },
+        {
+          "name": "Schmera Gergely",
+          "jersey": null,
+          "minutes": 6,
+          "points": 0,
+          "reb": 3,
+          "ast": 1,
+          "subs": [
+            {
+              "name": "Milosevic Nemanja",
+              "jersey": null,
+              "minutes": 33,
+              "count": 3,
+              "photo_filename": null
+            },
+            {
+              "name": "Illés Máté Csongor",
+              "jersey": null,
+              "minutes": 37,
+              "count": 1,
+              "photo_filename": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2a_135857",
       "comp_code": "hun2a",
