@@ -1,8 +1,855 @@
 {
   "team": "SMTPlus-Nagykőrösi Sólymok KE",
   "season": "x2627",
-  "match_count": 8,
+  "match_count": 9,
   "matches": [
+    {
+      "gamecode": "hun2b_136233",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-11-28",
+      "opponent": "Foody-BasketBaja",
+      "home": false,
+      "result": "L",
+      "our_score": 78,
+      "their_score": 94,
+      "has_pbp": true,
+      "starters": [
+        "Csorvási Milán",
+        "Fehér Péter József",
+        "Gera Ferenc",
+        "György Julian",
+        "Kocsis Attila"
+      ],
+      "lineups": [
+        {
+          "players": [
+            "Csorvási Milán",
+            "Fehér Péter József",
+            "Gera Ferenc",
+            "György Julian",
+            "Lintner Kristóf Barnabás"
+          ],
+          "min": 8.0,
+          "pf": 11,
+          "pa": 17,
+          "poss": 11.0,
+          "oposs": 10.32,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              4.0,
+              2,
+              10,
+              4.0,
+              4.32
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              4.0,
+              9,
+              7,
+              7.0,
+              6.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Csorvási Milán",
+            "Fehér Péter József",
+            "György Julian",
+            "Molnár Bence",
+            "Mészáros Bence"
+          ],
+          "min": 6.0,
+          "pf": 12,
+          "pa": 11,
+          "poss": 11.2,
+          "oposs": 12.44,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              2.0,
+              3,
+              3,
+              1.88,
+              3.0
+            ],
+            [
+              3.0,
+              9,
+              8,
+              7.32,
+              6.44
+            ],
+            [
+              1.0,
+              0,
+              0,
+              2.0,
+              3.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Csorvási Milán",
+            "Fehér Péter József",
+            "Gera Ferenc",
+            "Lintner Kristóf Barnabás",
+            "Szokonya Gerg?"
+          ],
+          "min": 5.0,
+          "pf": 11,
+          "pa": 11,
+          "poss": 9.2,
+          "oposs": 9.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              3.0,
+              3,
+              2,
+              4.0,
+              4.0
+            ],
+            [
+              2.0,
+              8,
+              9,
+              5.2,
+              5.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Csorvási Milán",
+            "Fehér Péter József",
+            "Gera Ferenc",
+            "György Julian",
+            "Kocsis Attila"
+          ],
+          "min": 4.0,
+          "pf": 7,
+          "pa": 9,
+          "poss": 7.0,
+          "oposs": 6.0,
+          "is_starter": true,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              4.0,
+              7,
+              9,
+              7.0,
+              5.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Csorvási Milán",
+            "Fehér Péter József",
+            "Gera Ferenc",
+            "Kocsis Attila",
+            "Szokonya Gerg?"
+          ],
+          "min": 4.0,
+          "pf": 5,
+          "pa": 11,
+          "poss": 10.88,
+          "oposs": 10.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              3.0,
+              5,
+              9,
+              6.88,
+              7.0
+            ],
+            [
+              1.0,
+              0,
+              2,
+              4.0,
+              3.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Fehér Péter József",
+            "György Julian",
+            "Kocsis Attila",
+            "Molnár Bence",
+            "Okoh Victor Kelechi"
+          ],
+          "min": 4.0,
+          "pf": 7,
+          "pa": 9,
+          "poss": 10.0,
+          "oposs": 8.88,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              2.0,
+              5,
+              6,
+              6.0,
+              5.88
+            ],
+            [
+              2.0,
+              2,
+              3,
+              4.0,
+              3.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "György Julian",
+            "Lintner Kristóf Barnabás",
+            "Molnár Bence",
+            "Mészáros Bence",
+            "Okoh Victor Kelechi"
+          ],
+          "min": 3.0,
+          "pf": 8,
+          "pa": 2,
+          "poss": 5.32,
+          "oposs": 5.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              2.0,
+              7,
+              2,
+              4.88,
+              4.0
+            ],
+            [
+              1.0,
+              1,
+              0,
+              0.44,
+              1.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Csorvási Milán",
+            "Gera Ferenc",
+            "György Julian",
+            "Lintner Kristóf Barnabás",
+            "Molnár Bence"
+          ],
+          "min": 2.0,
+          "pf": 4,
+          "pa": 6,
+          "poss": 3.76,
+          "oposs": 4.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              2,
+              3,
+              1.88,
+              2.0
+            ],
+            [
+              1.0,
+              2,
+              3,
+              1.88,
+              2.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Gera Ferenc",
+            "György Julian",
+            "Lintner Kristóf Barnabás",
+            "Mészáros Bence",
+            "Okoh Victor Kelechi"
+          ],
+          "min": 1.0,
+          "pf": 2,
+          "pa": 14,
+          "poss": 4.0,
+          "oposs": 5.32,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              2,
+              14,
+              4.0,
+              5.32
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Fehér Péter József",
+            "György Julian",
+            "Lintner Kristóf Barnabás",
+            "Molnár Bence",
+            "Okoh Victor Kelechi"
+          ],
+          "min": 1.0,
+          "pf": 0,
+          "pa": 0,
+          "poss": 0.0,
+          "oposs": 1.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              0,
+              0,
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Fehér Péter József",
+            "Gera Ferenc",
+            "György Julian",
+            "Lintner Kristóf Barnabás",
+            "Molnár Bence"
+          ],
+          "min": 1.0,
+          "pf": 4,
+          "pa": 4,
+          "poss": 4.0,
+          "oposs": 3.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              4,
+              4,
+              4.0,
+              3.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Fehér Péter József",
+            "Gera Ferenc",
+            "Kocsis Attila",
+            "Lintner Kristóf Barnabás",
+            "Szokonya Gerg?"
+          ],
+          "min": 1.0,
+          "pf": 3,
+          "pa": 7,
+          "poss": 4.88,
+          "oposs": 4.2,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              3,
+              7,
+              4.88,
+              4.2
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Csorvási Milán",
+            "Fehér Péter József",
+            "Gera Ferenc",
+            "György Julian",
+            "Mészáros Bence"
+          ],
+          "min": 0.0,
+          "pf": 2,
+          "pa": 0,
+          "poss": 1.0,
+          "oposs": 0.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              2,
+              0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Csorvási Milán",
+            "Fehér Péter József",
+            "György Julian",
+            "Kocsis Attila",
+            "Molnár Bence"
+          ],
+          "min": 0.0,
+          "pf": 2,
+          "pa": 1,
+          "poss": 1.0,
+          "oposs": 0.88,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              2,
+              0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              1,
+              0.0,
+              0.88
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2b_136201",
       "comp_code": "hun2b",

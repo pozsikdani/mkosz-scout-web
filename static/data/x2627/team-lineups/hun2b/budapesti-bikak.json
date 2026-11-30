@@ -1,8 +1,131 @@
 {
   "team": "Budapesti Bikák",
   "season": "x2627",
-  "match_count": 8,
+  "match_count": 9,
   "matches": [
+    {
+      "gamecode": "hun2b_136237",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-11-29",
+      "opponent": "DH BASKET",
+      "home": false,
+      "result": "L",
+      "our_score": 39,
+      "their_score": 59,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Baki Sándor",
+          "jersey": 13,
+          "minutes": 31,
+          "points": 7,
+          "reb": 1,
+          "ast": 2,
+          "photo_filename": "budapesti-bikak-baki-sandor.jpg",
+          "position": "2",
+          "subs": [
+            {
+              "name": "Bucskó Zalán",
+              "jersey": 4,
+              "minutes": 32,
+              "count": 1,
+              "photo_filename": "budapesti-bikak-bucsko-zalan.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Bucskó Zalán",
+          "jersey": 4,
+          "minutes": 32,
+          "points": 11,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "budapesti-bikak-bucsko-zalan.jpg",
+          "position": "2",
+          "subs": [
+            {
+              "name": "Pleesz Gergő",
+              "jersey": 6,
+              "minutes": 4,
+              "count": 1,
+              "photo_filename": "budapesti-bikak-pleesz-gergo.jpg"
+            },
+            {
+              "name": "Kiss Koppány Agád",
+              "jersey": 32,
+              "minutes": 8,
+              "count": 1,
+              "photo_filename": "budapesti-bikak-kiss-koppany-agad.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Csapai Péter Zsolt",
+          "jersey": 10,
+          "minutes": 32,
+          "points": 2,
+          "reb": 2,
+          "ast": 1,
+          "photo_filename": "budapesti-bikak-csapai-peter-zsolt.jpg",
+          "position": "3",
+          "subs": [
+            {
+              "name": "Szabó Dániel",
+              "jersey": 9,
+              "minutes": 8,
+              "count": 1,
+              "photo_filename": "budapesti-bikak-szabo-daniel.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Lajsz Gergely",
+          "jersey": 13,
+          "minutes": 10,
+          "points": 0,
+          "reb": 3,
+          "ast": 4,
+          "photo_filename": "budapesti-bikak-lajsz-gergely.jpg",
+          "position": "5",
+          "subs": [
+            {
+              "name": "Novák Patrik",
+              "jersey": 16,
+              "minutes": 30,
+              "count": 1,
+              "photo_filename": "budapesti-bikak-novak-patrik.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Szántó Dániel",
+          "jersey": null,
+          "minutes": 11,
+          "points": 2,
+          "reb": 2,
+          "ast": 1,
+          "photo_filename": "budapesti-bikak-szanto-daniel.jpg",
+          "position": "1",
+          "subs": [
+            {
+              "name": "Kiss Koppány Agád",
+              "jersey": 32,
+              "minutes": 8,
+              "count": 1,
+              "photo_filename": "budapesti-bikak-kiss-koppany-agad.jpg"
+            },
+            {
+              "name": "Horvat Olivér Márk",
+              "jersey": 14,
+              "minutes": 25,
+              "count": 1,
+              "photo_filename": "budapesti-bikak-horvat-oliver-mark.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2b_136221",
       "comp_code": "hun2b",

@@ -1,8 +1,130 @@
 {
   "team": "Békéscsabai KK",
   "season": "x2627",
-  "match_count": 8,
+  "match_count": 9,
   "matches": [
+    {
+      "gamecode": "hun2b_136235",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-11-28",
+      "opponent": "Eszterházy SC",
+      "home": true,
+      "result": "L",
+      "our_score": 74,
+      "their_score": 87,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Balikó György",
+          "jersey": null,
+          "minutes": 25,
+          "points": 3,
+          "reb": 1,
+          "ast": 4,
+          "photo_filename": "bekescsabai-kk-baliko-gyorgy.jpg",
+          "position": "2-3",
+          "subs": [
+            {
+              "name": "Kurtucz Ferenc Krisztián",
+              "jersey": null,
+              "minutes": 18,
+              "count": 2,
+              "photo_filename": "bekescsabai-kk-kurtucz-ferenc-krisztian.jpg"
+            },
+            {
+              "name": "Botta-Dukát Károly",
+              "jersey": 11,
+              "minutes": 12,
+              "count": 1,
+              "photo_filename": "bekescsabai-kk-botta-dukat-karoly.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Balog Gábor",
+          "jersey": 9,
+          "minutes": 40,
+          "points": 17,
+          "reb": 9,
+          "ast": 4,
+          "photo_filename": "bekescsabai-kk-balog-gabor.jpg",
+          "position": "1-2",
+          "subs": []
+        },
+        {
+          "name": "Hajdu Márton",
+          "jersey": 6,
+          "minutes": 32,
+          "points": 13,
+          "reb": 9,
+          "ast": 1,
+          "photo_filename": "bekescsabai-kk-hajdu-marton.jpg",
+          "position": "4-5",
+          "subs": [
+            {
+              "name": "Kurtucz Ferenc Krisztián",
+              "jersey": null,
+              "minutes": 18,
+              "count": 2,
+              "photo_filename": "bekescsabai-kk-kurtucz-ferenc-krisztian.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Horváth Ákos",
+          "jersey": 10,
+          "minutes": 35,
+          "points": 13,
+          "reb": 4,
+          "ast": 2,
+          "photo_filename": "bekescsabai-kk-horvath-akos.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Botta-Dukát Károly",
+              "jersey": 11,
+              "minutes": 12,
+              "count": 2,
+              "photo_filename": "bekescsabai-kk-botta-dukat-karoly.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Vágvölgyi Ákos",
+          "jersey": 3,
+          "minutes": 38,
+          "points": 12,
+          "reb": 10,
+          "ast": 4,
+          "photo_filename": "bekescsabai-kk-vagvolgyi-akos.jpg",
+          "position": "1-4",
+          "subs": [
+            {
+              "name": "Kurtucz Ferenc Krisztián",
+              "jersey": null,
+              "minutes": 18,
+              "count": 1,
+              "photo_filename": "bekescsabai-kk-kurtucz-ferenc-krisztian.jpg"
+            },
+            {
+              "name": "Horváth Ákos",
+              "jersey": 10,
+              "minutes": 35,
+              "count": 1,
+              "photo_filename": "bekescsabai-kk-horvath-akos.jpg"
+            },
+            {
+              "name": "Hajdu Márton",
+              "jersey": 6,
+              "minutes": 32,
+              "count": 1,
+              "photo_filename": "bekescsabai-kk-hajdu-marton.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2b_136223",
       "comp_code": "hun2b",

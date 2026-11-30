@@ -279,7 +279,24 @@
       "our_score": 94,
       "their_score": 90,
       "result": "W",
-      "quarter_scores": null,
+      "quarter_scores": [
+        {
+          "our": 33,
+          "their": 23
+        },
+        {
+          "our": 28,
+          "their": 24
+        },
+        {
+          "our": 16,
+          "their": 29
+        },
+        {
+          "our": 17,
+          "their": 14
+        }
+      ],
       "has_scoresheet": true,
       "has_pbp": true
     },

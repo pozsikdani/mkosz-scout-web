@@ -1,8 +1,88 @@
 {
   "team": "TF-BP",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
+    {
+      "gamecode": "hun2a_135869",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-11-29",
+      "opponent": "DEAC U23",
+      "home": true,
+      "result": "W",
+      "our_score": 82,
+      "their_score": 64,
+      "has_pbp": true,
+      "starters": [
+        "Antoni Csanád Zoltán",
+        "Boros Márk",
+        "Imre Milán",
+        "Molnár Dániel",
+        "Swanson Kevin Wade"
+      ],
+      "lineups": [
+        {
+          "players": [
+            "Antoni Csanád Zoltán",
+            "Boros Márk",
+            "Imre Milán",
+            "Molnár Dániel",
+            "Swanson Kevin Wade"
+          ],
+          "min": 40.0,
+          "pf": 0,
+          "pa": 0,
+          "poss": 0.0,
+          "oposs": 0.0,
+          "is_starter": true,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              40.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2a_135857",
       "comp_code": "hun2a",

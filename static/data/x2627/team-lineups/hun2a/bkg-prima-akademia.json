@@ -18,32 +18,62 @@
         {
           "name": "Galambos Árpád",
           "jersey": 7,
-          "minutes": 0,
+          "minutes": 23,
           "points": 3,
-          "reb": 0,
+          "reb": 4,
           "ast": 0,
           "photo_filename": "bkg-prima-akademia-galambos-arpad.jpg",
           "position": "4",
-          "subs": []
+          "subs": [
+            {
+              "name": "Dokmanovic Milán",
+              "jersey": 22,
+              "minutes": 5,
+              "count": 1,
+              "photo_filename": "bkg-prima-akademia-dokmanovic-milan.jpg"
+            },
+            {
+              "name": "Reiber Dean Thomas",
+              "jersey": 5,
+              "minutes": 34,
+              "count": 1,
+              "photo_filename": "bkg-prima-akademia-reiber-dean-thomas.jpg"
+            },
+            {
+              "name": "Szanyi Róbert",
+              "jersey": 15,
+              "minutes": 12,
+              "count": 1,
+              "photo_filename": "bkg-prima-akademia-szanyi-robert.jpg"
+            }
+          ]
         },
         {
           "name": "Kovács Leonárd",
           "jersey": 16,
-          "minutes": 0,
+          "minutes": 21,
           "points": 17,
-          "reb": 0,
-          "ast": 0,
+          "reb": 2,
+          "ast": 2,
           "photo_filename": "bkg-prima-akademia-kovacs-leonard.jpg",
           "position": "3-4",
-          "subs": []
+          "subs": [
+            {
+              "name": "Csécsei Gergő",
+              "jersey": 13,
+              "minutes": 16,
+              "count": 3,
+              "photo_filename": "bkg-prima-akademia-csecsei-gergo.jpg"
+            }
+          ]
         },
         {
           "name": "Nagy Benedek Ágost",
           "jersey": 9,
-          "minutes": 0,
+          "minutes": 40,
           "points": 10,
-          "reb": 0,
-          "ast": 0,
+          "reb": 2,
+          "ast": 11,
           "photo_filename": "bkg-prima-akademia-nagy-benedek-agost.jpg",
           "position": "1-2",
           "subs": []
@@ -51,10 +81,10 @@
         {
           "name": "Nagy Botond Ágoston",
           "jersey": 14,
-          "minutes": 0,
+          "minutes": 40,
           "points": 20,
-          "reb": 0,
-          "ast": 0,
+          "reb": 1,
+          "ast": 6,
           "photo_filename": "bkg-prima-akademia-nagy-botond-agoston.jpg",
           "position": "1-2",
           "subs": []
@@ -62,13 +92,28 @@
         {
           "name": "Reiber Dean Thomas",
           "jersey": 5,
-          "minutes": 0,
+          "minutes": 34,
           "points": 18,
-          "reb": 0,
-          "ast": 0,
+          "reb": 8,
+          "ast": 4,
           "photo_filename": "bkg-prima-akademia-reiber-dean-thomas.jpg",
           "position": "4-5",
-          "subs": []
+          "subs": [
+            {
+              "name": "Szanyi Róbert",
+              "jersey": 15,
+              "minutes": 12,
+              "count": 1,
+              "photo_filename": "bkg-prima-akademia-szanyi-robert.jpg"
+            },
+            {
+              "name": "Várszegi Balázs",
+              "jersey": 6,
+              "minutes": 4,
+              "count": 1,
+              "photo_filename": "bkg-prima-akademia-varszegi-balazs.jpg"
+            }
+          ]
         }
       ]
     },

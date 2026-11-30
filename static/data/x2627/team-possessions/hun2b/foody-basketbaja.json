@@ -1,7 +1,7 @@
 {
   "team": "Foody-BasketBaja",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
     {
       "gamecode": "hun2b_136099",
@@ -253,6 +253,34 @@
         "fta": 11,
         "oreb": 10,
         "tov_total": 5
+      }
+    },
+    {
+      "gamecode": "hun2b_136233",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-11-28",
+      "opponent": "SMTPlus-Nagykőrösi Sólymok KE",
+      "home": true,
+      "result": "W",
+      "our_score": 94,
+      "their_score": 78,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 17,
+        "mid_m": 4,
+        "three_m": 13,
+        "dunk_m": 0,
+        "ft": 10,
+        "close_x": 6,
+        "mid_x": 0,
+        "three_x": 20,
+        "dunk_x": 0,
+        "tov": 14,
+        "fga": 70,
+        "fta": 16,
+        "oreb": 11,
+        "tov_total": 14
       }
     }
   ]

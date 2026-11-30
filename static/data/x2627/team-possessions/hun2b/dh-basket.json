@@ -1,7 +1,7 @@
 {
   "team": "DH BASKET",
   "season": "x2627",
-  "match_count": 8,
+  "match_count": 9,
   "matches": [
     {
       "gamecode": "hun2b_136115",
@@ -225,6 +225,34 @@
         "fta": 27,
         "oreb": 9,
         "tov_total": 9
+      }
+    },
+    {
+      "gamecode": "hun2b_136237",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-11-29",
+      "opponent": "Budapesti Bikák",
+      "home": true,
+      "result": "W",
+      "our_score": 59,
+      "their_score": 39,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 14,
+        "mid_m": 1,
+        "three_m": 5,
+        "dunk_m": 0,
+        "ft": 13,
+        "close_x": 4,
+        "mid_x": 0,
+        "three_x": 4,
+        "dunk_x": 0,
+        "tov": 8,
+        "fga": 30,
+        "fta": 19,
+        "oreb": 2,
+        "tov_total": 8
       }
     }
   ]

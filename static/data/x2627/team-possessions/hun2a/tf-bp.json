@@ -1,7 +1,7 @@
 {
   "team": "TF-BP",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
     {
       "gamecode": "hun2a_135735",
@@ -254,6 +254,19 @@
         "oreb": 4,
         "tov_total": 14
       }
+    },
+    {
+      "gamecode": "hun2a_135869",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-11-29",
+      "opponent": "DEAC U23",
+      "home": true,
+      "result": "W",
+      "our_score": 82,
+      "their_score": 64,
+      "has_pbp": false,
+      "counts": null
     }
   ]
 }

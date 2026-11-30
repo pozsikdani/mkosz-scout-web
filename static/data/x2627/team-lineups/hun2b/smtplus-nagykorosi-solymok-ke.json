@@ -1,8 +1,173 @@
 {
   "team": "SMTPlus-Nagykőrösi Sólymok KE",
   "season": "x2627",
-  "match_count": 8,
+  "match_count": 9,
   "matches": [
+    {
+      "gamecode": "hun2b_136233",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-11-28",
+      "opponent": "Foody-BasketBaja",
+      "home": false,
+      "result": "L",
+      "our_score": 78,
+      "their_score": 94,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Csorvási Milán",
+          "jersey": 12,
+          "minutes": 29,
+          "points": 14,
+          "reb": 10,
+          "ast": 0,
+          "photo_filename": "smtplus-nagykorosi-solymok-ke-csorvasi-milan.jpg",
+          "position": "5",
+          "subs": [
+            {
+              "name": "Lintner Kristóf Barnabás",
+              "jersey": 9,
+              "minutes": 29,
+              "count": 1,
+              "photo_filename": "smtplus-nagykorosi-solymok-ke-lintner-kristof-barnabas.jpg"
+            },
+            {
+              "name": "Fehér Péter József",
+              "jersey": 13,
+              "minutes": 34,
+              "count": 1,
+              "photo_filename": "smtplus-nagykorosi-solymok-ke-feher-peter-jozsef.jpg"
+            },
+            {
+              "name": "Kocsis Attila",
+              "jersey": 15,
+              "minutes": 13,
+              "count": 1,
+              "photo_filename": "smtplus-nagykorosi-solymok-ke-kocsis-attila.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Fehér Péter József",
+          "jersey": 13,
+          "minutes": 34,
+          "points": 18,
+          "reb": 3,
+          "ast": 2,
+          "photo_filename": "smtplus-nagykorosi-solymok-ke-feher-peter-jozsef.jpg",
+          "position": "2",
+          "subs": [
+            {
+              "name": "Okoh Victor Kelechi",
+              "jersey": 23,
+              "minutes": 9,
+              "count": 1,
+              "photo_filename": "smtplus-nagykorosi-solymok-ke-okoh-victor-kelechi.jpg"
+            },
+            {
+              "name": "Mészáros Bence",
+              "jersey": 2,
+              "minutes": 10,
+              "count": 1,
+              "photo_filename": "smtplus-nagykorosi-solymok-ke-meszaros-bence.jpg"
+            },
+            {
+              "name": "Molnár Bence",
+              "jersey": 7,
+              "minutes": 17,
+              "count": 1,
+              "photo_filename": "smtplus-nagykorosi-solymok-ke-molnar-bence.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Gera Ferenc",
+          "jersey": 21,
+          "minutes": 26,
+          "points": 12,
+          "reb": 8,
+          "ast": 0,
+          "photo_filename": "smtplus-nagykorosi-solymok-ke-gera-ferenc.jpg",
+          "position": "2",
+          "subs": [
+            {
+              "name": "Mészáros Bence",
+              "jersey": 2,
+              "minutes": 10,
+              "count": 1,
+              "photo_filename": "smtplus-nagykorosi-solymok-ke-meszaros-bence.jpg"
+            },
+            {
+              "name": "Molnár Bence",
+              "jersey": 7,
+              "minutes": 17,
+              "count": 1,
+              "photo_filename": "smtplus-nagykorosi-solymok-ke-molnar-bence.jpg"
+            },
+            {
+              "name": "Okoh Victor Kelechi",
+              "jersey": 23,
+              "minutes": 9,
+              "count": 1,
+              "photo_filename": "smtplus-nagykorosi-solymok-ke-okoh-victor-kelechi.jpg"
+            }
+          ]
+        },
+        {
+          "name": "György Julian",
+          "jersey": 26,
+          "minutes": 30,
+          "points": 6,
+          "reb": 6,
+          "ast": 5,
+          "photo_filename": "smtplus-nagykorosi-solymok-ke-gyorgy-julian.jpg",
+          "position": "1",
+          "subs": [
+            {
+              "name": "Szokonya Gergő",
+              "jersey": 10,
+              "minutes": 10,
+              "count": 2,
+              "photo_filename": "smtplus-nagykorosi-solymok-ke-szokonya-gergo.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Kocsis Attila",
+          "jersey": 15,
+          "minutes": 13,
+          "points": 7,
+          "reb": 4,
+          "ast": 0,
+          "photo_filename": "smtplus-nagykorosi-solymok-ke-kocsis-attila.jpg",
+          "position": "1",
+          "subs": [
+            {
+              "name": "Lintner Kristóf Barnabás",
+              "jersey": 9,
+              "minutes": 29,
+              "count": 2,
+              "photo_filename": "smtplus-nagykorosi-solymok-ke-lintner-kristof-barnabas.jpg"
+            },
+            {
+              "name": "Molnár Bence",
+              "jersey": 7,
+              "minutes": 17,
+              "count": 1,
+              "photo_filename": "smtplus-nagykorosi-solymok-ke-molnar-bence.jpg"
+            },
+            {
+              "name": "Mészáros Bence",
+              "jersey": 2,
+              "minutes": 10,
+              "count": 1,
+              "photo_filename": "smtplus-nagykorosi-solymok-ke-meszaros-bence.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2b_136201",
       "comp_code": "hun2b",

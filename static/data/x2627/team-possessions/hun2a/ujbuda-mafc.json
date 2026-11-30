@@ -237,8 +237,23 @@
       "result": "W",
       "our_score": 94,
       "their_score": 90,
-      "has_pbp": false,
-      "counts": null
+      "has_pbp": true,
+      "counts": {
+        "close_m": 26,
+        "mid_m": 0,
+        "three_m": 8,
+        "dunk_m": 1,
+        "ft": 15,
+        "close_x": 6,
+        "mid_x": 4,
+        "three_x": 11,
+        "dunk_x": 0,
+        "tov": 16,
+        "fga": 67,
+        "fta": 27,
+        "oreb": 13,
+        "tov_total": 16
+      }
     }
   ]
 }
