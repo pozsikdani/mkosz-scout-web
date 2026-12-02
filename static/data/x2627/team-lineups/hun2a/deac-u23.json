@@ -18,57 +18,139 @@
         {
           "name": "Bankó Zoltán Martin",
           "jersey": 19,
-          "minutes": 0,
+          "minutes": 23,
           "points": 7,
-          "reb": 0,
+          "reb": 7,
           "ast": 0,
           "photo_filename": "deac-u23-banko-zoltan-martin.jpg",
           "position": "4-5",
-          "subs": []
+          "subs": [
+            {
+              "name": "Kedvek László",
+              "jersey": 99,
+              "minutes": 21,
+              "count": 3,
+              "photo_filename": "deac-u23-kedvek-laszlo.jpg"
+            },
+            {
+              "name": "Vadai Balázs",
+              "jersey": 97,
+              "minutes": 14,
+              "count": 1,
+              "photo_filename": "deac-u23-vadai-balazs.jpg"
+            }
+          ]
         },
         {
           "name": "Gál Csongor",
           "jersey": 2,
-          "minutes": 0,
+          "minutes": 27,
           "points": 15,
-          "reb": 0,
-          "ast": 0,
+          "reb": 9,
+          "ast": 2,
           "photo_filename": "deac-u23-gal-csongor.jpg",
           "position": "2",
-          "subs": []
+          "subs": [
+            {
+              "name": "Szász-Veres Márk",
+              "jersey": 24,
+              "minutes": 33,
+              "count": 2,
+              "photo_filename": "deac-u23-szasz-veres-mark.jpg"
+            },
+            {
+              "name": "Vadai Balázs",
+              "jersey": 97,
+              "minutes": 14,
+              "count": 2,
+              "photo_filename": "deac-u23-vadai-balazs.jpg"
+            }
+          ]
         },
         {
           "name": "Kiss Tamás",
           "jersey": 77,
-          "minutes": 0,
+          "minutes": 35,
           "points": 22,
-          "reb": 0,
-          "ast": 0,
+          "reb": 4,
+          "ast": 1,
           "photo_filename": "deac-u23-kiss-tamas.jpg",
           "position": "1-2",
-          "subs": []
+          "subs": [
+            {
+              "name": "Várszegi Ádám",
+              "jersey": 13,
+              "minutes": 27,
+              "count": 1,
+              "photo_filename": "deac-u23-varszegi-adam.jpg"
+            },
+            {
+              "name": "Gál Csongor",
+              "jersey": 2,
+              "minutes": 27,
+              "count": 1,
+              "photo_filename": "deac-u23-gal-csongor.jpg"
+            }
+          ]
         },
         {
           "name": "Szász-Veres Márk",
           "jersey": 24,
-          "minutes": 0,
+          "minutes": 33,
           "points": 5,
-          "reb": 0,
-          "ast": 0,
+          "reb": 7,
+          "ast": 1,
           "photo_filename": "deac-u23-szasz-veres-mark.jpg",
           "position": "3-4",
-          "subs": []
+          "subs": [
+            {
+              "name": "Kiss Tamás",
+              "jersey": 77,
+              "minutes": 35,
+              "count": 2,
+              "photo_filename": "deac-u23-kiss-tamas.jpg"
+            },
+            {
+              "name": "Deme Dániel",
+              "jersey": 98,
+              "minutes": 4,
+              "count": 1,
+              "photo_filename": "deac-u23-deme-daniel.jpg"
+            }
+          ]
         },
         {
           "name": "Várszegi Ádám",
           "jersey": 13,
-          "minutes": 0,
+          "minutes": 27,
           "points": 11,
-          "reb": 0,
+          "reb": 8,
           "ast": 0,
           "photo_filename": "deac-u23-varszegi-adam.jpg",
           "position": "3",
-          "subs": []
+          "subs": [
+            {
+              "name": "Székely Bence",
+              "jersey": 39,
+              "minutes": 11,
+              "count": 2,
+              "photo_filename": "deac-u23-szekely-bence.jpg"
+            },
+            {
+              "name": "Kedvek László",
+              "jersey": 99,
+              "minutes": 21,
+              "count": 1,
+              "photo_filename": "deac-u23-kedvek-laszlo.jpg"
+            },
+            {
+              "name": "Fekete Balázs",
+              "jersey": 30,
+              "minutes": 5,
+              "count": 1,
+              "photo_filename": "deac-u23-fekete-balazs.jpg"
+            }
+          ]
         }
       ]
     },
