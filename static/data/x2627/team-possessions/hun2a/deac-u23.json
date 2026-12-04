@@ -1,7 +1,7 @@
 {
   "team": "DEAC U23",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
     {
       "gamecode": "hun2a_135745",
@@ -253,6 +253,34 @@
         "fta": 24,
         "oreb": 6,
         "tov_total": 24
+      }
+    },
+    {
+      "gamecode": "hun2a_135885",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-03",
+      "opponent": "Insedo Veszprém Kosárlabda Klub",
+      "home": true,
+      "result": "W",
+      "our_score": 71,
+      "their_score": 68,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 17,
+        "mid_m": 0,
+        "three_m": 8,
+        "dunk_m": 0,
+        "ft": 11,
+        "close_x": 9,
+        "mid_x": 4,
+        "three_x": 18,
+        "dunk_x": 0,
+        "tov": 14,
+        "fga": 67,
+        "fta": 24,
+        "oreb": 13,
+        "tov_total": 14
       }
     }
   ]

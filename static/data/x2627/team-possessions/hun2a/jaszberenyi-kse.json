@@ -1,7 +1,7 @@
 {
   "team": "Jászberényi KSE",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
     {
       "gamecode": "hun2a_135741",
@@ -253,6 +253,34 @@
         "fta": 22,
         "oreb": 7,
         "tov_total": 9
+      }
+    },
+    {
+      "gamecode": "hun2a_135887",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-03",
+      "opponent": "PVSK-Panthers",
+      "home": false,
+      "result": "L",
+      "our_score": 75,
+      "their_score": 81,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 16,
+        "mid_m": 2,
+        "three_m": 8,
+        "dunk_m": 0,
+        "ft": 13,
+        "close_x": 6,
+        "mid_x": 0,
+        "three_x": 15,
+        "dunk_x": 0,
+        "tov": 17,
+        "fga": 56,
+        "fta": 22,
+        "oreb": 9,
+        "tov_total": 17
       }
     }
   ]

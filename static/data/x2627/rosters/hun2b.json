@@ -1,10 +1,10 @@
 {
   "season": "x2627",
   "comp": "hun2b",
-  "scraped_at": "2026-12-03T09:20:31+00:00",
+  "scraped_at": "2026-12-04T16:19:17+00:00",
   "team_count": 13,
-  "player_count": 216,
-  "photo_count": 203,
+  "player_count": 217,
+  "photo_count": 204,
   "teams": {
     "dh-basket": {
       "team": "DH BASKET",
@@ -656,6 +656,15 @@
           "photo_filename": "gykc-uni-gyor-horvath-benjamin.jpg"
         },
         {
+          "name": "Bittmann Bence",
+          "jersey": 12,
+          "position": "3-4",
+          "height_cm": 189,
+          "birth_year": 2006,
+          "photo_url": "https://15th.webpont.com/art/player/photo/A840566.png",
+          "photo_filename": "gykc-uni-gyor-bittmann-bence.jpg"
+        },
+        {
           "name": "Sövegjártó Ábel György",
           "jersey": 12,
           "position": "3-4",
@@ -1256,13 +1265,13 @@
           "photo_filename": null
         },
         {
-          "name": "Berta Dániel László",
+          "name": "Baki Sándor",
           "jersey": null,
           "position": "2",
-          "height_cm": 190,
-          "birth_year": 1992,
-          "photo_url": null,
-          "photo_filename": null
+          "height_cm": 185,
+          "birth_year": 1994,
+          "photo_url": "https://15th.webpont.com/art/player/photo/A56017.png",
+          "photo_filename": "budapesti-bikak-baki-sandor.jpg"
         },
         {
           "name": "Garamvölgyi Kristóf László",
@@ -1283,15 +1292,6 @@
           "photo_filename": null
         },
         {
-          "name": "Szántó Dániel",
-          "jersey": null,
-          "position": "1",
-          "height_cm": 190,
-          "birth_year": 2000,
-          "photo_url": "https://15th.webpont.com/art/player/photo/A66318.png",
-          "photo_filename": "budapesti-bikak-szanto-daniel.jpg"
-        },
-        {
           "name": "Bucskó Zalán",
           "jersey": 4,
           "position": "2",
@@ -1301,31 +1301,22 @@
           "photo_filename": "budapesti-bikak-bucsko-zalan.jpg"
         },
         {
-          "name": "Pleesz Gergő",
-          "jersey": 6,
-          "position": "2",
-          "height_cm": 190,
+          "name": "Horvat Olivér Márk",
+          "jersey": 5,
+          "position": "3",
+          "height_cm": 185,
           "birth_year": 2005,
-          "photo_url": "https://15th.webpont.com/art/player/photo/A778018.png",
-          "photo_filename": "budapesti-bikak-pleesz-gergo.jpg"
+          "photo_url": "https://15th.webpont.com/art/player/photo/A801567.png",
+          "photo_filename": "budapesti-bikak-horvat-oliver-mark.jpg"
         },
         {
-          "name": "Bohunicky Olivér",
-          "jersey": 9,
-          "position": "2",
-          "height_cm": 190,
-          "birth_year": 2004,
-          "photo_url": "https://15th.webpont.com/art/player/photo/A790276.png",
-          "photo_filename": "budapesti-bikak-bohunicky-oliver.jpg"
-        },
-        {
-          "name": "Szabó Dániel",
-          "jersey": 9,
+          "name": "Szántó Dániel",
+          "jersey": 8,
           "position": "1",
-          "height_cm": 189,
-          "birth_year": 2004,
-          "photo_url": "https://15th.webpont.com/art/player/photo/A66312.png",
-          "photo_filename": "budapesti-bikak-szabo-daniel.jpg"
+          "height_cm": 190,
+          "birth_year": 2000,
+          "photo_url": "https://15th.webpont.com/art/player/photo/A66318.png",
+          "photo_filename": "budapesti-bikak-szanto-daniel.jpg"
         },
         {
           "name": "Csapai Péter Zsolt",
@@ -1337,22 +1328,13 @@
           "photo_filename": "budapesti-bikak-csapai-peter-zsolt.jpg"
         },
         {
-          "name": "Baki Sándor",
-          "jersey": 13,
+          "name": "Berta Dániel László",
+          "jersey": 11,
           "position": "2",
-          "height_cm": 185,
-          "birth_year": 1994,
-          "photo_url": "https://15th.webpont.com/art/player/photo/A56017.png",
-          "photo_filename": "budapesti-bikak-baki-sandor.jpg"
-        },
-        {
-          "name": "Lajsz Gergely",
-          "jersey": 13,
-          "position": "5",
-          "height_cm": 202,
+          "height_cm": 190,
           "birth_year": 1992,
-          "photo_url": "https://15th.webpont.com/art/player/photo/A41899.png",
-          "photo_filename": "budapesti-bikak-lajsz-gergely.jpg"
+          "photo_url": null,
+          "photo_filename": null
         },
         {
           "name": "Ménesi Miklós",
@@ -1362,15 +1344,6 @@
           "birth_year": 2006,
           "photo_url": "https://15th.webpont.com/art/player/photo/A859645.png",
           "photo_filename": "budapesti-bikak-menesi-miklos.jpg"
-        },
-        {
-          "name": "Horvat Olivér Márk",
-          "jersey": 14,
-          "position": "3",
-          "height_cm": 185,
-          "birth_year": 2005,
-          "photo_url": "https://15th.webpont.com/art/player/photo/A801567.png",
-          "photo_filename": "budapesti-bikak-horvat-oliver-mark.jpg"
         },
         {
           "name": "Babay-Bognár Péter",
@@ -1391,6 +1364,33 @@
           "photo_filename": "budapesti-bikak-novak-patrik.jpg"
         },
         {
+          "name": "Bohunicky Olivér",
+          "jersey": 18,
+          "position": "2",
+          "height_cm": 190,
+          "birth_year": 2004,
+          "photo_url": "https://15th.webpont.com/art/player/photo/A790276.png",
+          "photo_filename": "budapesti-bikak-bohunicky-oliver.jpg"
+        },
+        {
+          "name": "Pleesz Gergő",
+          "jersey": 19,
+          "position": "2",
+          "height_cm": 190,
+          "birth_year": 2005,
+          "photo_url": "https://15th.webpont.com/art/player/photo/A778018.png",
+          "photo_filename": "budapesti-bikak-pleesz-gergo.jpg"
+        },
+        {
+          "name": "Szabó Dániel",
+          "jersey": 21,
+          "position": "1",
+          "height_cm": 189,
+          "birth_year": 2004,
+          "photo_url": "https://15th.webpont.com/art/player/photo/A66312.png",
+          "photo_filename": "budapesti-bikak-szabo-daniel.jpg"
+        },
+        {
           "name": "Kiss Koppány Agád",
           "jersey": 32,
           "position": "2",
@@ -1398,6 +1398,15 @@
           "birth_year": 2006,
           "photo_url": "https://15th.webpont.com/art/player/photo/A841409.png",
           "photo_filename": "budapesti-bikak-kiss-koppany-agad.jpg"
+        },
+        {
+          "name": "Lajsz Gergely",
+          "jersey": 41,
+          "position": "5",
+          "height_cm": 202,
+          "birth_year": 1992,
+          "photo_url": "https://15th.webpont.com/art/player/photo/A41899.png",
+          "photo_filename": "budapesti-bikak-lajsz-gergely.jpg"
         }
       ]
     },
@@ -1955,15 +1964,6 @@
           "photo_filename": null
         },
         {
-          "name": "Zalay Botond",
-          "jersey": null,
-          "position": "1-2",
-          "height_cm": 185,
-          "birth_year": 2004,
-          "photo_url": "https://15th.webpont.com/art/player/photo/A801390.png",
-          "photo_filename": "pte-peac-zalay-botond.jpg"
-        },
-        {
           "name": "Zalay Zsombor",
           "jersey": null,
           "position": "1-2",
@@ -1971,6 +1971,15 @@
           "birth_year": 2002,
           "photo_url": "https://15th.webpont.com/art/player/photo/A845170.png",
           "photo_filename": "pte-peac-zalay-zsombor.jpg"
+        },
+        {
+          "name": "Zalay Botond",
+          "jersey": null,
+          "position": "1-2",
+          "height_cm": 185,
+          "birth_year": 2004,
+          "photo_url": "https://15th.webpont.com/art/player/photo/A801390.png",
+          "photo_filename": "pte-peac-zalay-botond.jpg"
         },
         {
           "name": "Teszárik Péter",

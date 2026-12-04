@@ -1,8 +1,173 @@
 {
   "team": "Insedo Veszprém Kosárlabda Klub",
   "season": "x2627",
-  "match_count": 10,
+  "match_count": 11,
   "matches": [
+    {
+      "gamecode": "hun2a_135885",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-03",
+      "opponent": "DEAC U23",
+      "home": false,
+      "result": "L",
+      "our_score": 68,
+      "their_score": 71,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Bonifert Bendegúz",
+          "jersey": 33,
+          "minutes": 20,
+          "points": 0,
+          "reb": 3,
+          "ast": 2,
+          "photo_filename": "insedo-veszprem-kosarlabda-klub-bonifert-bendeguz.jpg",
+          "position": "3-4",
+          "subs": [
+            {
+              "name": "Kocsis Zalán",
+              "jersey": 8,
+              "minutes": 15,
+              "count": 2,
+              "photo_filename": "insedo-veszprem-kosarlabda-klub-kocsis-zalan.jpg"
+            },
+            {
+              "name": "Tóth Barna",
+              "jersey": 9,
+              "minutes": 18,
+              "count": 2,
+              "photo_filename": "insedo-veszprem-kosarlabda-klub-toth-barna.jpg"
+            },
+            {
+              "name": "Milosevic Nemanja",
+              "jersey": 23,
+              "minutes": 29,
+              "count": 1,
+              "photo_filename": "insedo-veszprem-kosarlabda-klub-milosevic-nemanja.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Illés Máté Csongor",
+          "jersey": 71,
+          "minutes": 33,
+          "points": 12,
+          "reb": 4,
+          "ast": 5,
+          "photo_filename": "insedo-veszprem-kosarlabda-klub-illes-mate-csongor.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Tóth Barna",
+              "jersey": 9,
+              "minutes": 18,
+              "count": 2,
+              "photo_filename": "insedo-veszprem-kosarlabda-klub-toth-barna.jpg"
+            },
+            {
+              "name": "Mészáros Ágoston",
+              "jersey": 4,
+              "minutes": 28,
+              "count": 1,
+              "photo_filename": "insedo-veszprem-kosarlabda-klub-meszaros-agoston.jpg"
+            },
+            {
+              "name": "Kass Balázs",
+              "jersey": 17,
+              "minutes": 18,
+              "count": 1,
+              "photo_filename": "insedo-veszprem-kosarlabda-klub-kass-balazs.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Milosevic Nemanja",
+          "jersey": 23,
+          "minutes": 29,
+          "points": 19,
+          "reb": 14,
+          "ast": 1,
+          "photo_filename": "insedo-veszprem-kosarlabda-klub-milosevic-nemanja.jpg",
+          "position": "4-5",
+          "subs": [
+            {
+              "name": "Völgyi Marcell Zoltán",
+              "jersey": 11,
+              "minutes": 18,
+              "count": 3,
+              "photo_filename": "insedo-veszprem-kosarlabda-klub-volgyi-marcell-zoltan.jpg"
+            },
+            {
+              "name": "Schmera Gergely",
+              "jersey": 15,
+              "minutes": 9,
+              "count": 1,
+              "photo_filename": "insedo-veszprem-kosarlabda-klub-schmera-gergely.jpg"
+            },
+            {
+              "name": "Bonifert Bendegúz",
+              "jersey": 33,
+              "minutes": 20,
+              "count": 1,
+              "photo_filename": "insedo-veszprem-kosarlabda-klub-bonifert-bendeguz.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Mészáros Ágoston",
+          "jersey": 4,
+          "minutes": 28,
+          "points": 10,
+          "reb": 4,
+          "ast": 0,
+          "photo_filename": "insedo-veszprem-kosarlabda-klub-meszaros-agoston.jpg",
+          "position": "2-3",
+          "subs": [
+            {
+              "name": "Varga Ádám Dániel",
+              "jersey": 88,
+              "minutes": 12,
+              "count": 4,
+              "photo_filename": "insedo-veszprem-kosarlabda-klub-varga-adam-daniel.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Völgyi Marcell Zoltán",
+          "jersey": 11,
+          "minutes": 18,
+          "points": 4,
+          "reb": 7,
+          "ast": 1,
+          "photo_filename": "insedo-veszprem-kosarlabda-klub-volgyi-marcell-zoltan.jpg",
+          "position": "4-5",
+          "subs": [
+            {
+              "name": "Kocsis Zalán",
+              "jersey": 8,
+              "minutes": 15,
+              "count": 2,
+              "photo_filename": "insedo-veszprem-kosarlabda-klub-kocsis-zalan.jpg"
+            },
+            {
+              "name": "Milosevic Nemanja",
+              "jersey": 23,
+              "minutes": 29,
+              "count": 2,
+              "photo_filename": "insedo-veszprem-kosarlabda-klub-milosevic-nemanja.jpg"
+            },
+            {
+              "name": "Kass Balázs",
+              "jersey": 17,
+              "minutes": 18,
+              "count": 1,
+              "photo_filename": "insedo-veszprem-kosarlabda-klub-kass-balazs.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2a_135873",
       "comp_code": "hun2a",

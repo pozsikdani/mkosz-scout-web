@@ -1,8 +1,180 @@
 {
   "team": "PVSK-Panthers",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
+    {
+      "gamecode": "hun2a_135887",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-03",
+      "opponent": "Jászberényi KSE",
+      "home": true,
+      "result": "W",
+      "our_score": 81,
+      "their_score": 75,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Balogh Szilárd",
+          "jersey": 11,
+          "minutes": 30,
+          "points": 22,
+          "reb": 8,
+          "ast": 5,
+          "photo_filename": "pvsk-panthers-balogh-szilard.jpg",
+          "position": "1",
+          "subs": [
+            {
+              "name": "Czermann Máté",
+              "jersey": 2,
+              "minutes": 20,
+              "count": 2,
+              "photo_filename": "pvsk-panthers-czermann-mate.jpg"
+            },
+            {
+              "name": "Dordevic Nemanja",
+              "jersey": 3,
+              "minutes": 23,
+              "count": 1,
+              "photo_filename": "pvsk-panthers-dordevic-nemanja.jpg"
+            },
+            {
+              "name": "Molnár Mátyás",
+              "jersey": 27,
+              "minutes": 27,
+              "count": 1,
+              "photo_filename": "pvsk-panthers-molnar-matyas.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Bunos Oleksandr",
+          "jersey": 15,
+          "minutes": 14,
+          "points": 0,
+          "reb": 3,
+          "ast": 0,
+          "photo_filename": "pvsk-panthers-bunos-oleksandr.jpg",
+          "position": "3",
+          "subs": [
+            {
+              "name": "Szita Márton Tibor",
+              "jersey": 17,
+              "minutes": 20,
+              "count": 2,
+              "photo_filename": "pvsk-panthers-szita-marton-tibor.jpg"
+            },
+            {
+              "name": "Balogh Szilárd",
+              "jersey": 11,
+              "minutes": 30,
+              "count": 1,
+              "photo_filename": "pvsk-panthers-balogh-szilard.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Csaba György",
+          "jersey": 33,
+          "minutes": 20,
+          "points": 8,
+          "reb": 5,
+          "ast": 0,
+          "photo_filename": "pvsk-panthers-csaba-gyorgy.jpg",
+          "position": "4",
+          "subs": [
+            {
+              "name": "Kertész Dávid",
+              "jersey": 5,
+              "minutes": 21,
+              "count": 3,
+              "photo_filename": "pvsk-panthers-kertesz-david.jpg"
+            },
+            {
+              "name": "Aradi Atilla",
+              "jersey": 13,
+              "minutes": 6,
+              "count": 1,
+              "photo_filename": "pvsk-panthers-aradi-atilla.jpg"
+            },
+            {
+              "name": "Czermann Máté",
+              "jersey": 2,
+              "minutes": 20,
+              "count": 1,
+              "photo_filename": "pvsk-panthers-czermann-mate.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Dordevic Nemanja",
+          "jersey": 3,
+          "minutes": 23,
+          "points": 12,
+          "reb": 9,
+          "ast": 0,
+          "photo_filename": "pvsk-panthers-dordevic-nemanja.jpg",
+          "position": "5",
+          "subs": [
+            {
+              "name": "Werner Viktor",
+              "jersey": 9,
+              "minutes": 19,
+              "count": 3,
+              "photo_filename": "pvsk-panthers-werner-viktor.jpg"
+            },
+            {
+              "name": "Szita Márton Tibor",
+              "jersey": 17,
+              "minutes": 20,
+              "count": 1,
+              "photo_filename": "pvsk-panthers-szita-marton-tibor.jpg"
+            },
+            {
+              "name": "Kertész Dávid",
+              "jersey": 5,
+              "minutes": 21,
+              "count": 1,
+              "photo_filename": "pvsk-panthers-kertesz-david.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Molnár Mátyás",
+          "jersey": 27,
+          "minutes": 27,
+          "points": 7,
+          "reb": 1,
+          "ast": 2,
+          "photo_filename": "pvsk-panthers-molnar-matyas.jpg",
+          "position": "2",
+          "subs": [
+            {
+              "name": "Czermann Máté",
+              "jersey": 2,
+              "minutes": 20,
+              "count": 3,
+              "photo_filename": "pvsk-panthers-czermann-mate.jpg"
+            },
+            {
+              "name": "Balogh Szilárd",
+              "jersey": 11,
+              "minutes": 30,
+              "count": 1,
+              "photo_filename": "pvsk-panthers-balogh-szilard.jpg"
+            },
+            {
+              "name": "Werner Viktor",
+              "jersey": 9,
+              "minutes": 19,
+              "count": 1,
+              "photo_filename": "pvsk-panthers-werner-viktor.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2a_135855",
       "comp_code": "hun2a",
