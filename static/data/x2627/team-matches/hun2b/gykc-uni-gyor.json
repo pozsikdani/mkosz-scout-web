@@ -309,10 +309,27 @@
       "time": "19:00",
       "home": true,
       "opponent": "Vásárhelyi Kosársuli",
-      "our_score": null,
-      "their_score": null,
-      "result": null,
-      "quarter_scores": null,
+      "our_score": 76,
+      "their_score": 79,
+      "result": "L",
+      "quarter_scores": [
+        {
+          "our": 27,
+          "their": 20
+        },
+        {
+          "our": 19,
+          "their": 17
+        },
+        {
+          "our": 17,
+          "their": 21
+        },
+        {
+          "our": 13,
+          "their": 21
+        }
+      ],
       "has_scoresheet": false,
       "has_pbp": true
     },

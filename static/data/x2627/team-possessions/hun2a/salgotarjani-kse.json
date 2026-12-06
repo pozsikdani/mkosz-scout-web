@@ -1,7 +1,7 @@
 {
   "team": "Salgótarjáni KSE",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
     {
       "gamecode": "hun2a_135745",
@@ -254,6 +254,19 @@
         "oreb": 11,
         "tov_total": 16
       }
+    },
+    {
+      "gamecode": "hun2a_135879",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-05",
+      "opponent": "TISZAÚJVÁROSI TERMÁLFÜRDŐ PHOENIX",
+      "home": true,
+      "result": "W",
+      "our_score": 68,
+      "their_score": 58,
+      "has_pbp": false,
+      "counts": null
     }
   ]
 }

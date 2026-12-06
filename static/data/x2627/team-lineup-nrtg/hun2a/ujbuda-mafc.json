@@ -1,8 +1,88 @@
 {
   "team": "Újbuda MAFC",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
+    {
+      "gamecode": "hun2a_135877",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-05",
+      "opponent": "ZTE KK",
+      "home": true,
+      "result": "L",
+      "our_score": 103,
+      "their_score": 111,
+      "has_pbp": true,
+      "starters": [
+        "Dávid Benjámin",
+        "Kovács Levente Hetény",
+        "Molnár Tamás",
+        "Polgárdy Ádám",
+        "Pápai Máté Barnabás"
+      ],
+      "lineups": [
+        {
+          "players": [
+            "Dávid Benjámin",
+            "Kovács Levente Hetény",
+            "Molnár Tamás",
+            "Polgárdy Ádám",
+            "Pápai Máté Barnabás"
+          ],
+          "min": 40.0,
+          "pf": 0,
+          "pa": 0,
+          "poss": 0.0,
+          "oposs": 0.0,
+          "is_starter": true,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              40.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2a_135861",
       "comp_code": "hun2a",

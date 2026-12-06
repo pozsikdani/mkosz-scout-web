@@ -1,8 +1,131 @@
 {
   "team": "Vásárhelyi Kosársuli",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
+    {
+      "gamecode": "hun2b_136239",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-04",
+      "opponent": "GYKC UNI Győr",
+      "home": false,
+      "result": "W",
+      "our_score": 79,
+      "their_score": 76,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Anda Dávid",
+          "jersey": 6,
+          "minutes": 29,
+          "points": 24,
+          "reb": 11,
+          "ast": 0,
+          "photo_filename": "vasarhelyi-kosarsuli-anda-david.jpg",
+          "position": "5",
+          "subs": [
+            {
+              "name": "Utasi Zsombor",
+              "jersey": 12,
+              "minutes": 5,
+              "count": 3,
+              "photo_filename": "vasarhelyi-kosarsuli-utasi-zsombor.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Balogh László",
+          "jersey": null,
+          "minutes": 28,
+          "points": 8,
+          "reb": 3,
+          "ast": 3,
+          "photo_filename": "vasarhelyi-kosarsuli-balogh-laszlo.jpg",
+          "position": "2",
+          "subs": [
+            {
+              "name": "Kelemen Balázs",
+              "jersey": 27,
+              "minutes": 25,
+              "count": 2,
+              "photo_filename": "vasarhelyi-kosarsuli-kelemen-balazs.jpg"
+            },
+            {
+              "name": "Bálint Erik",
+              "jersey": 3,
+              "minutes": 33,
+              "count": 1,
+              "photo_filename": "vasarhelyi-kosarsuli-balint-erik.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Bálint Erik",
+          "jersey": 3,
+          "minutes": 33,
+          "points": 17,
+          "reb": 5,
+          "ast": 1,
+          "photo_filename": "vasarhelyi-kosarsuli-balint-erik.jpg",
+          "position": "3-4",
+          "subs": [
+            {
+              "name": "Balogh László",
+              "jersey": null,
+              "minutes": 28,
+              "count": 1,
+              "photo_filename": "vasarhelyi-kosarsuli-balogh-laszlo.jpg"
+            },
+            {
+              "name": "Anda Dávid",
+              "jersey": 6,
+              "minutes": 29,
+              "count": 1,
+              "photo_filename": "vasarhelyi-kosarsuli-anda-david.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Kruzslicz Alex",
+          "jersey": 23,
+          "minutes": 36,
+          "points": 5,
+          "reb": 4,
+          "ast": 0,
+          "photo_filename": "vasarhelyi-kosarsuli-kruzslicz-alex.jpg",
+          "position": "2",
+          "subs": [
+            {
+              "name": "Niksic Alexander",
+              "jersey": 31,
+              "minutes": 4,
+              "count": 2,
+              "photo_filename": "vasarhelyi-kosarsuli-niksic-alexander.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Polányi Kristóf Áron",
+          "jersey": 15,
+          "minutes": 31,
+          "points": 10,
+          "reb": 5,
+          "ast": 3,
+          "photo_filename": "vasarhelyi-kosarsuli-polanyi-kristof-aron.jpg",
+          "position": "1",
+          "subs": [
+            {
+              "name": "Bősz Richárd",
+              "jersey": 2,
+              "minutes": 9,
+              "count": 2,
+              "photo_filename": "vasarhelyi-kosarsuli-bosz-richard.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2b_136227",
       "comp_code": "hun2b",

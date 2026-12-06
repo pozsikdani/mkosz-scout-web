@@ -1,7 +1,7 @@
 {
   "team": "GYKC UNI Győr",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
     {
       "gamecode": "hun2b_136099",
@@ -253,6 +253,34 @@
         "fta": 12,
         "oreb": 6,
         "tov_total": 17
+      }
+    },
+    {
+      "gamecode": "hun2b_136239",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-04",
+      "opponent": "Vásárhelyi Kosársuli",
+      "home": true,
+      "result": "L",
+      "our_score": 76,
+      "their_score": 79,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 23,
+        "mid_m": 1,
+        "three_m": 5,
+        "dunk_m": 0,
+        "ft": 12,
+        "close_x": 11,
+        "mid_x": 5,
+        "three_x": 10,
+        "dunk_x": 0,
+        "tov": 15,
+        "fga": 69,
+        "fta": 22,
+        "oreb": 15,
+        "tov_total": 15
       }
     }
   ]

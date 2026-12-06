@@ -309,10 +309,27 @@
       "time": "20:00",
       "home": true,
       "opponent": "BUDAFOK",
-      "our_score": null,
-      "their_score": null,
-      "result": null,
-      "quarter_scores": null,
+      "our_score": 94,
+      "their_score": 71,
+      "result": "W",
+      "quarter_scores": [
+        {
+          "our": 25,
+          "their": 25
+        },
+        {
+          "our": 20,
+          "their": 15
+        },
+        {
+          "our": 17,
+          "their": 12
+        },
+        {
+          "our": 32,
+          "their": 19
+        }
+      ],
       "has_scoresheet": false,
       "has_pbp": true
     },

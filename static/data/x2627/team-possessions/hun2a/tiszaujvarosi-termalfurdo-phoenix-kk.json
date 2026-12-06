@@ -1,7 +1,7 @@
 {
   "team": "Tiszaújvárosi Termálfürdő Phoenix KK",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
     {
       "gamecode": "hun2a_135737",
@@ -254,6 +254,19 @@
         "oreb": 8,
         "tov_total": 18
       }
+    },
+    {
+      "gamecode": "hun2a_135879",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-05",
+      "opponent": "SALGÓTARJÁNI KSE",
+      "home": false,
+      "result": "L",
+      "our_score": 58,
+      "their_score": 68,
+      "has_pbp": false,
+      "counts": null
     }
   ]
 }

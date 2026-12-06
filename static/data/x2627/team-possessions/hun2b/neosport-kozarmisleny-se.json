@@ -1,7 +1,7 @@
 {
   "team": "NEOsport Kozármisleny SE",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
     {
       "gamecode": "hun2b_136109",
@@ -253,6 +253,34 @@
         "fta": 18,
         "oreb": 12,
         "tov_total": 11
+      }
+    },
+    {
+      "gamecode": "hun2b_136243",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-04",
+      "opponent": "BUDAFOK",
+      "home": true,
+      "result": "W",
+      "our_score": 94,
+      "their_score": 71,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 24,
+        "mid_m": 4,
+        "three_m": 8,
+        "dunk_m": 0,
+        "ft": 9,
+        "close_x": 12,
+        "mid_x": 5,
+        "three_x": 11,
+        "dunk_x": 0,
+        "tov": 10,
+        "fga": 68,
+        "fta": 15,
+        "oreb": 5,
+        "tov_total": 10
       }
     }
   ]

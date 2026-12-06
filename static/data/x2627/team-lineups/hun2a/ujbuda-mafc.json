@@ -1,8 +1,77 @@
 {
   "team": "Újbuda MAFC",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
+    {
+      "gamecode": "hun2a_135877",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-05",
+      "opponent": "ZTE KK",
+      "home": true,
+      "result": "L",
+      "our_score": 103,
+      "their_score": 111,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Dávid Benjámin",
+          "jersey": 4,
+          "minutes": 0,
+          "points": 20,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "ujbuda-mafc-david-benjamin.jpg",
+          "position": "2-3",
+          "subs": []
+        },
+        {
+          "name": "Kovács Levente Hetény",
+          "jersey": 7,
+          "minutes": 0,
+          "points": 19,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "ujbuda-mafc-kovacs-levente-heteny.jpg",
+          "position": "1-2",
+          "subs": []
+        },
+        {
+          "name": "Molnár Tamás",
+          "jersey": 18,
+          "minutes": 0,
+          "points": 23,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "ujbuda-mafc-molnar-tamas.jpg",
+          "position": "2-3",
+          "subs": []
+        },
+        {
+          "name": "Polgárdy Ádám",
+          "jersey": 1,
+          "minutes": 0,
+          "points": 14,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "ujbuda-mafc-polgardy-adam.jpg",
+          "position": "1-2",
+          "subs": []
+        },
+        {
+          "name": "Pápai Máté Barnabás",
+          "jersey": 27,
+          "minutes": 0,
+          "points": 9,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "ujbuda-mafc-papai-mate-barnabas.jpg",
+          "position": "5",
+          "subs": []
+        }
+      ]
+    },
     {
       "gamecode": "hun2a_135861",
       "comp_code": "hun2a",

@@ -1,8 +1,77 @@
 {
   "team": "Tiszaújvárosi Termálfürdő Phoenix KK",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
+    {
+      "gamecode": "hun2a_135879",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-05",
+      "opponent": "SALGÓTARJÁNI KSE",
+      "home": false,
+      "result": "L",
+      "our_score": 58,
+      "their_score": 68,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Ervin Carlbe Lee",
+          "jersey": 5,
+          "minutes": 0,
+          "points": 13,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "tiszaujvarosi-termalfurdo-phoenix-kk-ervin-carlbe-lee.jpg",
+          "position": "1-2",
+          "subs": []
+        },
+        {
+          "name": "Gerőcs Roland Bálint",
+          "jersey": 13,
+          "minutes": 0,
+          "points": 3,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "tiszaujvarosi-termalfurdo-phoenix-kk-gerocs-roland-balint.jpg",
+          "position": "4-5",
+          "subs": []
+        },
+        {
+          "name": "Lucey Ciarán József",
+          "jersey": 44,
+          "minutes": 0,
+          "points": 8,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "tiszaujvarosi-termalfurdo-phoenix-kk-lucey-ciaran-jozsef.jpg",
+          "position": "1-2",
+          "subs": []
+        },
+        {
+          "name": "Mayer Ákos",
+          "jersey": 20,
+          "minutes": 0,
+          "points": 11,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "tiszaujvarosi-termalfurdo-phoenix-kk-mayer-akos.jpg",
+          "position": "4-5",
+          "subs": []
+        },
+        {
+          "name": "Ormai Botond Gábor",
+          "jersey": 22,
+          "minutes": 0,
+          "points": 3,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "tiszaujvarosi-termalfurdo-phoenix-kk-ormai-botond-gabor.jpg",
+          "position": "4-5",
+          "subs": []
+        }
+      ]
+    },
     {
       "gamecode": "hun2a_135867",
       "comp_code": "hun2a",

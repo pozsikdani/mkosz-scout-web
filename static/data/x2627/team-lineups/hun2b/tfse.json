@@ -1,8 +1,159 @@
 {
   "team": "TFSE",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
+    {
+      "gamecode": "hun2b_136245",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-04",
+      "opponent": "Foody-BasketBaja",
+      "home": true,
+      "result": "L",
+      "our_score": 60,
+      "their_score": 76,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Blaskovits Márk Mihály",
+          "jersey": 12,
+          "minutes": 26,
+          "points": 7,
+          "reb": 6,
+          "ast": 0,
+          "photo_filename": "tfse-blaskovits-mark-mihaly.jpg",
+          "position": "2-3",
+          "subs": [
+            {
+              "name": "Lakits Benedek",
+              "jersey": 6,
+              "minutes": 14,
+              "count": 2,
+              "photo_filename": "tfse-lakits-benedek.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Körömi László",
+          "jersey": 15,
+          "minutes": 20,
+          "points": 6,
+          "reb": 8,
+          "ast": 1,
+          "photo_filename": "tfse-koromi-laszlo.jpg",
+          "position": "5",
+          "subs": [
+            {
+              "name": "Vígh Marcell Péter",
+              "jersey": 4,
+              "minutes": 22,
+              "count": 2,
+              "photo_filename": "tfse-vigh-marcell-peter.jpg"
+            },
+            {
+              "name": "Keresztesi Dávid József",
+              "jersey": 1,
+              "minutes": 16,
+              "count": 1,
+              "photo_filename": "tfse-keresztesi-david-jozsef.jpg"
+            },
+            {
+              "name": "Garancz Milán",
+              "jersey": 11,
+              "minutes": 22,
+              "count": 1,
+              "photo_filename": "tfse-garancz-milan.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Pozsik Zsombor",
+          "jersey": 25,
+          "minutes": 25,
+          "points": 10,
+          "reb": 3,
+          "ast": 3,
+          "photo_filename": "tfse-pozsik-zsombor.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Bognár Mátyás",
+              "jersey": 24,
+              "minutes": 10,
+              "count": 1,
+              "photo_filename": "tfse-bognar-matyas.jpg"
+            },
+            {
+              "name": "Nagy Kevin Krisztián",
+              "jersey": 14,
+              "minutes": 12,
+              "count": 1,
+              "photo_filename": "tfse-nagy-kevin-krisztian.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Vámos László",
+          "jersey": 22,
+          "minutes": 19,
+          "points": 0,
+          "reb": 6,
+          "ast": 2,
+          "photo_filename": "tfse-vamos-laszlo.jpg",
+          "position": "2-3",
+          "subs": [
+            {
+              "name": "Nagy Kevin Krisztián",
+              "jersey": 14,
+              "minutes": 12,
+              "count": 1,
+              "photo_filename": "tfse-nagy-kevin-krisztian.jpg"
+            },
+            {
+              "name": "Keresztesi Dávid József",
+              "jersey": 1,
+              "minutes": 16,
+              "count": 1,
+              "photo_filename": "tfse-keresztesi-david-jozsef.jpg"
+            },
+            {
+              "name": "Bognár Mátyás",
+              "jersey": 24,
+              "minutes": 10,
+              "count": 1,
+              "photo_filename": "tfse-bognar-matyas.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Vígh Marcell Péter",
+          "jersey": 4,
+          "minutes": 22,
+          "points": 2,
+          "reb": 7,
+          "ast": 2,
+          "photo_filename": "tfse-vigh-marcell-peter.jpg",
+          "position": "4",
+          "subs": [
+            {
+              "name": "Alcser Dániel Balázs",
+              "jersey": 88,
+              "minutes": 14,
+              "count": 2,
+              "photo_filename": "tfse-alcser-daniel-balazs.jpg"
+            },
+            {
+              "name": "Körömi László",
+              "jersey": 15,
+              "minutes": 20,
+              "count": 1,
+              "photo_filename": "tfse-koromi-laszlo.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2b_136213",
       "comp_code": "hun2b",

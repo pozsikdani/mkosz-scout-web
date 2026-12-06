@@ -1,8 +1,138 @@
 {
   "team": "Foody-BasketBaja",
   "season": "x2627",
-  "match_count": 10,
+  "match_count": 11,
   "matches": [
+    {
+      "gamecode": "hun2b_136245",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-04",
+      "opponent": "TFSE",
+      "home": false,
+      "result": "W",
+      "our_score": 76,
+      "their_score": 60,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Bán Tibor",
+          "jersey": 3,
+          "minutes": 28,
+          "points": 15,
+          "reb": 4,
+          "ast": 3,
+          "photo_filename": "foody-basketbaja-ban-tibor.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Kozák Bertalan",
+              "jersey": null,
+              "minutes": 10,
+              "count": 2,
+              "photo_filename": "foody-basketbaja-kozak-bertalan.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Goldring József Bence",
+          "jersey": 33,
+          "minutes": 26,
+          "points": 8,
+          "reb": 5,
+          "ast": 1,
+          "photo_filename": "foody-basketbaja-goldring-jozsef-bence.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Hódos Patrik",
+              "jersey": 7,
+              "minutes": 27,
+              "count": 3,
+              "photo_filename": "foody-basketbaja-hodos-patrik.jpg"
+            },
+            {
+              "name": "Bán Tibor",
+              "jersey": 3,
+              "minutes": 28,
+              "count": 1,
+              "photo_filename": "foody-basketbaja-ban-tibor.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Heberling Dániel",
+          "jersey": 11,
+          "minutes": 21,
+          "points": 12,
+          "reb": 2,
+          "ast": 4,
+          "photo_filename": "foody-basketbaja-heberling-daniel.jpg",
+          "position": "4-5",
+          "subs": [
+            {
+              "name": "Szugyiczki Máté",
+              "jersey": 12,
+              "minutes": 18,
+              "count": 3,
+              "photo_filename": "foody-basketbaja-szugyiczki-mate.jpg"
+            },
+            {
+              "name": "Simon Dávid",
+              "jersey": 77,
+              "minutes": 9,
+              "count": 1,
+              "photo_filename": "foody-basketbaja-simon-david.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Lakatos Máté",
+          "jersey": 9,
+          "minutes": 29,
+          "points": 6,
+          "reb": 3,
+          "ast": 4,
+          "photo_filename": "foody-basketbaja-lakatos-mate.jpg",
+          "position": "1",
+          "subs": [
+            {
+              "name": "Goldring József Bence",
+              "jersey": 33,
+              "minutes": 26,
+              "count": 2,
+              "photo_filename": "foody-basketbaja-goldring-jozsef-bence.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Orgona Gergő Milán",
+          "jersey": 13,
+          "minutes": 29,
+          "points": 11,
+          "reb": 21,
+          "ast": 2,
+          "photo_filename": "foody-basketbaja-orgona-gergo-milan.jpg",
+          "position": "4-5",
+          "subs": [
+            {
+              "name": "Simon Dávid",
+              "jersey": 77,
+              "minutes": 9,
+              "count": 1,
+              "photo_filename": "foody-basketbaja-simon-david.jpg"
+            },
+            {
+              "name": "Lakatos Máté",
+              "jersey": 9,
+              "minutes": 29,
+              "count": 1,
+              "photo_filename": "foody-basketbaja-lakatos-mate.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2b_136233",
       "comp_code": "hun2b",
