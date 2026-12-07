@@ -1,8 +1,1032 @@
 {
   "team": "Százhalombattai KSE",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
+    {
+      "gamecode": "hun2b_136247",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-05",
+      "opponent": "Békéscsabai KK",
+      "home": false,
+      "result": "W",
+      "our_score": 107,
+      "their_score": 75,
+      "has_pbp": true,
+      "starters": [
+        "Barócsi Ádám",
+        "Cseh Bence",
+        "Fazekas Máté",
+        "Tóth Balázs",
+        "Tóth Bence Miklós"
+      ],
+      "lineups": [
+        {
+          "players": [
+            "Cseh Bence",
+            "Fazekas Máté",
+            "Habel Andrich Clemens",
+            "Santiago Jordan Ismael",
+            "Tóth Bence Miklós"
+          ],
+          "min": 5.0,
+          "pf": 18,
+          "pa": 6,
+          "poss": 10.88,
+          "oposs": 9.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              4.0,
+              15,
+              4,
+              8.0,
+              7.0
+            ],
+            [
+              1.0,
+              3,
+              2,
+              2.88,
+              2.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Barócsi Ádám",
+            "Cseh Bence",
+            "Fazekas Máté",
+            "Tichov Dominik",
+            "Tóth Bence Miklós"
+          ],
+          "min": 5.0,
+          "pf": 17,
+          "pa": 11,
+          "poss": 10.76,
+          "oposs": 10.88,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              6,
+              4,
+              2.88,
+              2.88
+            ],
+            [
+              4.0,
+              11,
+              7,
+              7.88,
+              8.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Barócsi Ádám",
+            "Cseh Bence",
+            "Fazekas Máté",
+            "Tóth Balázs",
+            "Tóth Bence Miklós"
+          ],
+          "min": 4.0,
+          "pf": 8,
+          "pa": 5,
+          "poss": 7.88,
+          "oposs": 8.0,
+          "is_starter": true,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              4.0,
+              8,
+              5,
+              7.88,
+              8.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Barócsi Ádám",
+            "Cseh Bence",
+            "Habel Andrich Clemens",
+            "Santiago Jordan Ismael",
+            "Tichov Dominik"
+          ],
+          "min": 4.0,
+          "pf": 9,
+          "pa": 5,
+          "poss": 7.0,
+          "oposs": 7.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              2.0,
+              7,
+              0,
+              3.0,
+              2.0
+            ],
+            [
+              2.0,
+              2,
+              2,
+              3.0,
+              4.0
+            ],
+            [
+              0.0,
+              0,
+              3,
+              1.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Glázer Manó",
+            "Habel Andrich Clemens",
+            "Kovács Marcell",
+            "Tóth Balázs",
+            "Tóth Bence Miklós"
+          ],
+          "min": 4.0,
+          "pf": 13,
+          "pa": 5,
+          "poss": 7.32,
+          "oposs": 7.76,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              7,
+              0,
+              3.0,
+              2.0
+            ],
+            [
+              3.0,
+              6,
+              5,
+              4.32,
+              5.76
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Barócsi Ádám",
+            "Cseh Bence",
+            "Fazekas Máté",
+            "Kovács Marcell",
+            "Tóth Bence Miklós"
+          ],
+          "min": 3.0,
+          "pf": 6,
+          "pa": 10,
+          "poss": 6.76,
+          "oposs": 7.32,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              2,
+              1,
+              0.88,
+              0.44
+            ],
+            [
+              2.0,
+              2,
+              5,
+              3.0,
+              3.0
+            ],
+            [
+              1.0,
+              2,
+              4,
+              2.88,
+              3.88
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Cseh Bence",
+            "Fazekas Máté",
+            "Habel Andrich Clemens",
+            "Tóth Balázs",
+            "Tóth Bence Miklós"
+          ],
+          "min": 3.0,
+          "pf": 2,
+          "pa": 6,
+          "poss": 3.0,
+          "oposs": 3.44,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              3.0,
+              2,
+              6,
+              3.0,
+              3.44
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Barócsi Ádám",
+            "Cseh Bence",
+            "Fazekas Máté",
+            "Santiago Jordan Ismael",
+            "Tóth Bence Miklós"
+          ],
+          "min": 2.0,
+          "pf": 4,
+          "pa": 0,
+          "poss": 3.0,
+          "oposs": 4.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              1.0
+            ],
+            [
+              1.0,
+              2,
+              0,
+              2.0,
+              1.0
+            ],
+            [
+              1.0,
+              2,
+              0,
+              1.0,
+              2.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Cseh Bence",
+            "Fazekas Máté",
+            "Habel Andrich Clemens",
+            "Tichov Dominik",
+            "Tóth Bence Miklós"
+          ],
+          "min": 2.0,
+          "pf": 8,
+          "pa": 2,
+          "poss": 4.44,
+          "oposs": 3.32,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              3,
+              0,
+              1.44,
+              0.0
+            ],
+            [
+              1.0,
+              5,
+              2,
+              3.0,
+              3.32
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Barócsi Ádám",
+            "Cseh Bence",
+            "Habel Andrich Clemens",
+            "Kovács Marcell",
+            "Santiago Jordan Ismael"
+          ],
+          "min": 2.0,
+          "pf": 0,
+          "pa": 8,
+          "poss": 4.0,
+          "oposs": 5.44,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              2.0,
+              0,
+              8,
+              4.0,
+              5.44
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Barócsi Ádám",
+            "Cseh Bence",
+            "Habel Andrich Clemens",
+            "Tichov Dominik",
+            "Tóth Bence Miklós"
+          ],
+          "min": 2.0,
+          "pf": 5,
+          "pa": 8,
+          "poss": 3.88,
+          "oposs": 4.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              2.0,
+              5,
+              8,
+              3.88,
+              4.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Glázer Manó",
+            "Habel Andrich Clemens",
+            "Kovács Marcell",
+            "Tichov Dominik",
+            "Tóth Balázs"
+          ],
+          "min": 2.0,
+          "pf": 3,
+          "pa": 5,
+          "poss": 3.44,
+          "oposs": 3.76,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              2.0,
+              3,
+              5,
+              3.44,
+              3.76
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Barócsi Ádám",
+            "Cseh Bence",
+            "Fazekas Máté",
+            "Kovács Marcell",
+            "Santiago Jordan Ismael"
+          ],
+          "min": 1.0,
+          "pf": 3,
+          "pa": 2,
+          "poss": 1.0,
+          "oposs": 1.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              3,
+              2,
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Fazekas Máté",
+            "Glázer Manó",
+            "Habel Andrich Clemens",
+            "Santiago Jordan Ismael",
+            "Tóth Balázs"
+          ],
+          "min": 1.0,
+          "pf": 2,
+          "pa": 0,
+          "poss": 1.0,
+          "oposs": 2.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              2,
+              0,
+              1.0,
+              2.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Barócsi Ádám",
+            "Cseh Bence",
+            "Habel Andrich Clemens",
+            "Santiago Jordan Ismael",
+            "Tóth Bence Miklós"
+          ],
+          "min": 0.0,
+          "pf": 0,
+          "pa": 0,
+          "poss": 1.0,
+          "oposs": 0.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Barócsi Ádám",
+            "Cseh Bence",
+            "Habel Andrich Clemens",
+            "Tóth Balázs",
+            "Tóth Bence Miklós"
+          ],
+          "min": 0.0,
+          "pf": 5,
+          "pa": 2,
+          "poss": 2.32,
+          "oposs": 2.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              5,
+              2,
+              2.32,
+              2.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Glázer Manó",
+            "Habel Andrich Clemens",
+            "Kovács Marcell",
+            "Santiago Jordan Ismael",
+            "Tóth Balázs"
+          ],
+          "min": 0.0,
+          "pf": 4,
+          "pa": 0,
+          "poss": 2.88,
+          "oposs": 1.88,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              4,
+              0,
+              2.88,
+              1.88
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2b_136231",
       "comp_code": "hun2b",

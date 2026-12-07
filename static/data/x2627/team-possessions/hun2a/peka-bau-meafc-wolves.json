@@ -1,7 +1,7 @@
 {
   "team": "Peka Bau-MEAFC Wolves",
   "season": "x2627",
-  "match_count": 8,
+  "match_count": 9,
   "matches": [
     {
       "gamecode": "hun2a_135737",
@@ -226,6 +226,19 @@
         "oreb": 9,
         "tov_total": 13
       }
+    },
+    {
+      "gamecode": "hun2a_135883",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-06",
+      "opponent": "VASAS AKADÉMIA",
+      "home": false,
+      "result": "W",
+      "our_score": 86,
+      "their_score": 74,
+      "has_pbp": false,
+      "counts": null
     }
   ]
 }

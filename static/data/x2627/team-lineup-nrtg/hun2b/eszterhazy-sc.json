@@ -1,8 +1,501 @@
 {
   "team": "Eszterházy SC",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
+    {
+      "gamecode": "hun2b_136251",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-05",
+      "opponent": "Budapesti Bikák",
+      "home": false,
+      "result": "W",
+      "our_score": 69,
+      "their_score": 60,
+      "has_pbp": true,
+      "starters": [
+        "Cvijin Patrik",
+        "Gazibegovic Vanja",
+        "Kiss Kolos",
+        "Molnár Bálint",
+        "Német Ákos"
+      ],
+      "lineups": [
+        {
+          "players": [
+            "Cvijin Patrik",
+            "Gazibegovic Vanja",
+            "Kiss Kolos",
+            "Molnár Bálint",
+            "Német Ákos"
+          ],
+          "min": 16.0,
+          "pf": 27,
+          "pa": 27,
+          "poss": 27.52,
+          "oposs": 24.88,
+          "is_starter": true,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              3.0,
+              7,
+              4,
+              6.88,
+              6.0
+            ],
+            [
+              4.0,
+              9,
+              12,
+              7.76,
+              5.88
+            ],
+            [
+              3.0,
+              0,
+              3,
+              3.0,
+              3.0
+            ],
+            [
+              6.0,
+              11,
+              8,
+              9.88,
+              10.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Cvijin Patrik",
+            "Gazibegovic Vanja",
+            "Kerekes Hunor Ákos",
+            "Kiss Kolos",
+            "Német Ákos"
+          ],
+          "min": 7.0,
+          "pf": 11,
+          "pa": 5,
+          "poss": 13.88,
+          "oposs": 13.88,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              3.0,
+              2,
+              4,
+              6.0,
+              6.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              2,
+              1,
+              2.88,
+              3.88
+            ],
+            [
+              3.0,
+              7,
+              0,
+              5.0,
+              4.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Cvijin Patrik",
+            "Gazibegovic Vanja",
+            "Kerekes Hunor Ákos",
+            "Kiss Kolos",
+            "Vágner Áron"
+          ],
+          "min": 5.0,
+          "pf": 13,
+          "pa": 12,
+          "poss": 11.2,
+          "oposs": 11.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              3.0,
+              6,
+              5,
+              6.2,
+              5.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              2.0,
+              7,
+              7,
+              5.0,
+              6.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Gazibegovic Vanja",
+            "Kerekes Hunor Ákos",
+            "Kiss Kolos",
+            "Molnár Bálint",
+            "Német Ákos"
+          ],
+          "min": 4.0,
+          "pf": 8,
+          "pa": 10,
+          "poss": 5.0,
+          "oposs": 5.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              4.0,
+              8,
+              10,
+              5.0,
+              5.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Cvijin Patrik",
+            "Gazibegovic Vanja",
+            "Kerekes Hunor Ákos",
+            "Molnár Bálint",
+            "Német Ákos"
+          ],
+          "min": 4.0,
+          "pf": 5,
+          "pa": 0,
+          "poss": 4.0,
+          "oposs": 5.88,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              4.0,
+              5,
+              0,
+              4.0,
+              4.88
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Cvijin Patrik",
+            "Kerekes Hunor Ákos",
+            "Kiss Kolos",
+            "Molnár Bálint",
+            "Német Ákos"
+          ],
+          "min": 3.0,
+          "pf": 3,
+          "pa": 4,
+          "poss": 2.88,
+          "oposs": 3.88,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              3.0,
+              3,
+              4,
+              2.88,
+              3.88
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Cvijin Patrik",
+            "Gazibegovic Vanja",
+            "Kerekes Hunor Ákos",
+            "Német Ákos",
+            "Vágner Áron"
+          ],
+          "min": 1.0,
+          "pf": 2,
+          "pa": 2,
+          "poss": 4.0,
+          "oposs": 3.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              2,
+              2,
+              4.0,
+              3.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Cvijin Patrik",
+            "Kiss Kolos",
+            "Molnár Bálint",
+            "Német Ákos",
+            "Vágner Áron"
+          ],
+          "min": 0.0,
+          "pf": 0,
+          "pa": 0,
+          "poss": 0.0,
+          "oposs": 1.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2b_136235",
       "comp_code": "hun2b",

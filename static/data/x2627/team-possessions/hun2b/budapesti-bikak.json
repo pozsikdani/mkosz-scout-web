@@ -1,7 +1,7 @@
 {
   "team": "Budapesti Bikák",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
     {
       "gamecode": "hun2b_136105",
@@ -253,6 +253,34 @@
         "fta": 7,
         "oreb": 3,
         "tov_total": 12
+      }
+    },
+    {
+      "gamecode": "hun2b_136251",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-05",
+      "opponent": "Eszterházy SC",
+      "home": true,
+      "result": "L",
+      "our_score": 60,
+      "their_score": 69,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 10,
+        "mid_m": 2,
+        "three_m": 11,
+        "dunk_m": 0,
+        "ft": 4,
+        "close_x": 11,
+        "mid_x": 4,
+        "three_x": 19,
+        "dunk_x": 0,
+        "tov": 8,
+        "fga": 69,
+        "fta": 8,
+        "oreb": 12,
+        "tov_total": 8
       }
     }
   ]

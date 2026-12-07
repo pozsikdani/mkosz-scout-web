@@ -1,7 +1,7 @@
 {
   "team": "HÜBNER Nyíregyháza BS",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
     {
       "gamecode": "hun2a_135741",
@@ -254,6 +254,19 @@
         "oreb": 11,
         "tov_total": 11
       }
+    },
+    {
+      "gamecode": "hun2a_135875",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-06",
+      "opponent": "BKG PRIMA AKADÉMIA",
+      "home": false,
+      "result": "W",
+      "our_score": 78,
+      "their_score": 71,
+      "has_pbp": false,
+      "counts": null
     }
   ]
 }

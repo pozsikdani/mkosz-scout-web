@@ -1,8 +1,619 @@
 {
   "team": "Budapesti Bikák",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
+    {
+      "gamecode": "hun2b_136251",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-05",
+      "opponent": "Eszterházy SC",
+      "home": true,
+      "result": "L",
+      "our_score": 60,
+      "their_score": 69,
+      "has_pbp": true,
+      "starters": [
+        "Bucskó Zalán",
+        "Csapai Péter Zsolt",
+        "Lajsz Gergely",
+        "Pleesz Gerg?",
+        "Szántó Dániel"
+      ],
+      "lineups": [
+        {
+          "players": [
+            "Bucskó Zalán",
+            "Csapai Péter Zsolt",
+            "Lajsz Gergely",
+            "Pleesz Gerg?",
+            "Szántó Dániel"
+          ],
+          "min": 11.0,
+          "pf": 15,
+          "pa": 25,
+          "poss": 20.0,
+          "oposs": 19.88,
+          "is_starter": true,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              2.0,
+              7,
+              7,
+              6.0,
+              5.0
+            ],
+            [
+              3.0,
+              0,
+              7,
+              4.0,
+              5.0
+            ],
+            [
+              6.0,
+              8,
+              11,
+              10.0,
+              9.88
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Csapai Péter Zsolt",
+            "Ménesi Miklós",
+            "Novák Patrik",
+            "Szabó Dániel",
+            "Szántó Dániel"
+          ],
+          "min": 7.0,
+          "pf": 14,
+          "pa": 10,
+          "poss": 11.0,
+          "oposs": 11.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              7.0,
+              14,
+              10,
+              11.0,
+              11.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Csapai Péter Zsolt",
+            "Lajsz Gergely",
+            "Ménesi Miklós",
+            "Pleesz Gerg?",
+            "Szántó Dániel"
+          ],
+          "min": 4.0,
+          "pf": 4,
+          "pa": 2,
+          "poss": 6.88,
+          "oposs": 5.88,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              1,
+              2,
+              3.88,
+              2.88
+            ],
+            [
+              3.0,
+              3,
+              0,
+              3.0,
+              3.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Bohunicky Olivér",
+            "Bucskó Zalán",
+            "Ménesi Miklós",
+            "Novák Patrik",
+            "Pleesz Gerg?"
+          ],
+          "min": 4.0,
+          "pf": 0,
+          "pa": 5,
+          "poss": 4.88,
+          "oposs": 4.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              4.0,
+              0,
+              5,
+              4.88,
+              4.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Csapai Péter Zsolt",
+            "Lajsz Gergely",
+            "Ménesi Miklós",
+            "Szabó Dániel",
+            "Szántó Dániel"
+          ],
+          "min": 4.0,
+          "pf": 6,
+          "pa": 6,
+          "poss": 5.88,
+          "oposs": 7.32,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              2.0,
+              5,
+              4,
+              4.0,
+              4.32
+            ],
+            [
+              1.0,
+              0,
+              0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0,
+              1,
+              2,
+              0.88,
+              3.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Bohunicky Olivér",
+            "Lajsz Gergely",
+            "Ménesi Miklós",
+            "Novák Patrik",
+            "Szántó Dániel"
+          ],
+          "min": 3.0,
+          "pf": 4,
+          "pa": 7,
+          "poss": 7.0,
+          "oposs": 6.88,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              1.0,
+              0.0
+            ],
+            [
+              3.0,
+              4,
+              7,
+              6.0,
+              6.88
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Bohunicky Olivér",
+            "Bucskó Zalán",
+            "Csapai Péter Zsolt",
+            "Novák Patrik",
+            "Szántó Dániel"
+          ],
+          "min": 3.0,
+          "pf": 8,
+          "pa": 7,
+          "poss": 5.0,
+          "oposs": 3.76,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              1.0,
+              0.0
+            ],
+            [
+              3.0,
+              8,
+              7,
+              4.0,
+              3.76
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Csapai Péter Zsolt",
+            "Lajsz Gergely",
+            "Ménesi Miklós",
+            "Pleesz Gerg?",
+            "Szabó Dániel"
+          ],
+          "min": 2.0,
+          "pf": 2,
+          "pa": 4,
+          "poss": 4.0,
+          "oposs": 5.88,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              2.0,
+              2,
+              4,
+              4.0,
+              5.88
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Bucskó Zalán",
+            "Lajsz Gergely",
+            "Novák Patrik",
+            "Szabó Dániel",
+            "Szántó Dániel"
+          ],
+          "min": 2.0,
+          "pf": 4,
+          "pa": 3,
+          "poss": 2.88,
+          "oposs": 2.88,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              2.0,
+              4,
+              3,
+              2.88,
+              2.88
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Bucskó Zalán",
+            "Lajsz Gergely",
+            "Novák Patrik",
+            "Pleesz Gerg?",
+            "Szabó Dániel"
+          ],
+          "min": 0.0,
+          "pf": 3,
+          "pa": 0,
+          "poss": 1.0,
+          "oposs": 1.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              3,
+              0,
+              1.0,
+              1.0
+            ]
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2b_136237",
       "comp_code": "hun2b",

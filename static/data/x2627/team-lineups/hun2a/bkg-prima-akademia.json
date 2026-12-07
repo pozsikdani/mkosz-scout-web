@@ -1,8 +1,77 @@
 {
   "team": "BKG PRIMA Akadémia",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
+    {
+      "gamecode": "hun2a_135875",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-06",
+      "opponent": "HÜBNER NYÍREGYHÁZA BS",
+      "home": true,
+      "result": "L",
+      "our_score": 71,
+      "their_score": 78,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Kovács Leonárd",
+          "jersey": 16,
+          "minutes": 0,
+          "points": 5,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "bkg-prima-akademia-kovacs-leonard.jpg",
+          "position": "3-4",
+          "subs": []
+        },
+        {
+          "name": "Nagy Benedek Ágost",
+          "jersey": 9,
+          "minutes": 0,
+          "points": 9,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "bkg-prima-akademia-nagy-benedek-agost.jpg",
+          "position": "1-2",
+          "subs": []
+        },
+        {
+          "name": "Nagy Botond Ágoston",
+          "jersey": 14,
+          "minutes": 0,
+          "points": 26,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "bkg-prima-akademia-nagy-botond-agoston.jpg",
+          "position": "1-2",
+          "subs": []
+        },
+        {
+          "name": "Reiber Dean Thomas",
+          "jersey": 5,
+          "minutes": 0,
+          "points": 21,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "bkg-prima-akademia-reiber-dean-thomas.jpg",
+          "position": "4-5",
+          "subs": []
+        },
+        {
+          "name": "Várszegi Balázs",
+          "jersey": 6,
+          "minutes": 0,
+          "points": 0,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "bkg-prima-akademia-varszegi-balazs.jpg",
+          "position": "4",
+          "subs": []
+        }
+      ]
+    },
     {
       "gamecode": "hun2a_135861",
       "comp_code": "hun2a",

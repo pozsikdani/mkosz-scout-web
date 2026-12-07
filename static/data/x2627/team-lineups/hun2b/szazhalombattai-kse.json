@@ -1,8 +1,152 @@
 {
   "team": "Százhalombattai KSE",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
+    {
+      "gamecode": "hun2b_136247",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-05",
+      "opponent": "Békéscsabai KK",
+      "home": false,
+      "result": "W",
+      "our_score": 107,
+      "their_score": 75,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Barócsi Ádám",
+          "jersey": 11,
+          "minutes": 23,
+          "points": 15,
+          "reb": 7,
+          "ast": 0,
+          "photo_filename": "szazhalombattai-kse-barocsi-adam.jpg",
+          "position": "4-5",
+          "subs": [
+            {
+              "name": "Fazekas Máté",
+              "jersey": 15,
+              "minutes": 26,
+              "count": 2,
+              "photo_filename": "szazhalombattai-kse-fazekas-mate.jpg"
+            },
+            {
+              "name": "Habel Andrich Clemens",
+              "jersey": 17,
+              "minutes": 25,
+              "count": 1,
+              "photo_filename": "szazhalombattai-kse-habel-andrich-clemens.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Cseh Bence",
+          "jersey": 13,
+          "minutes": 33,
+          "points": 8,
+          "reb": 6,
+          "ast": 1,
+          "photo_filename": "szazhalombattai-kse-cseh-bence.jpg",
+          "position": "3-4",
+          "subs": [
+            {
+              "name": "Tóth Balázs",
+              "jersey": 5,
+              "minutes": 14,
+              "count": 1,
+              "photo_filename": "szazhalombattai-kse-toth-balazs.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Fazekas Máté",
+          "jersey": 15,
+          "minutes": 26,
+          "points": 12,
+          "reb": 5,
+          "ast": 4,
+          "photo_filename": "szazhalombattai-kse-fazekas-mate.jpg",
+          "position": "4-5",
+          "subs": [
+            {
+              "name": "Habel Andrich Clemens",
+              "jersey": 17,
+              "minutes": 25,
+              "count": 2,
+              "photo_filename": "szazhalombattai-kse-habel-andrich-clemens.jpg"
+            },
+            {
+              "name": "Barócsi Ádám",
+              "jersey": 11,
+              "minutes": 23,
+              "count": 1,
+              "photo_filename": "szazhalombattai-kse-barocsi-adam.jpg"
+            },
+            {
+              "name": "Kovács Marcell",
+              "jersey": 2,
+              "minutes": 12,
+              "count": 1,
+              "photo_filename": "szazhalombattai-kse-kovacs-marcell.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Tóth Balázs",
+          "jersey": 5,
+          "minutes": 14,
+          "points": 6,
+          "reb": 1,
+          "ast": 0,
+          "photo_filename": "szazhalombattai-kse-toth-balazs.jpg",
+          "position": "2-3",
+          "subs": [
+            {
+              "name": "Santiago Jordan Ismael",
+              "jersey": 7,
+              "minutes": 15,
+              "count": 2,
+              "photo_filename": "szazhalombattai-kse-santiago-jordan-ismael.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Tóth Bence Miklós",
+          "jersey": 4,
+          "minutes": 30,
+          "points": 15,
+          "reb": 5,
+          "ast": 11,
+          "photo_filename": "szazhalombattai-kse-toth-bence-miklos.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Tichov Dominik",
+              "jersey": 25,
+              "minutes": 15,
+              "count": 2,
+              "photo_filename": "szazhalombattai-kse-tichov-dominik.jpg"
+            },
+            {
+              "name": "Santiago Jordan Ismael",
+              "jersey": 7,
+              "minutes": 15,
+              "count": 1,
+              "photo_filename": "szazhalombattai-kse-santiago-jordan-ismael.jpg"
+            },
+            {
+              "name": "Glázer Manó",
+              "jersey": 8,
+              "minutes": 7,
+              "count": 1,
+              "photo_filename": "szazhalombattai-kse-glazer-mano.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2b_136231",
       "comp_code": "hun2b",

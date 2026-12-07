@@ -1,8 +1,77 @@
 {
   "team": "Vasas Akadémia",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
+    {
+      "gamecode": "hun2a_135883",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-06",
+      "opponent": "PEKA BAU-MEAFC WOLVES",
+      "home": true,
+      "result": "L",
+      "our_score": 74,
+      "their_score": 86,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Erdős Artúr",
+          "jersey": 19,
+          "minutes": 0,
+          "points": 3,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "vasas-akademia-erdos-artur.jpg",
+          "position": "4-5",
+          "subs": []
+        },
+        {
+          "name": "Heimann Gergő",
+          "jersey": 13,
+          "minutes": 0,
+          "points": 12,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "vasas-akademia-heimann-gergo.jpg",
+          "position": "1-2",
+          "subs": []
+        },
+        {
+          "name": "Pleesz Ádám",
+          "jersey": 20,
+          "minutes": 0,
+          "points": 6,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "vasas-akademia-pleesz-adam.jpg",
+          "position": "3-4",
+          "subs": []
+        },
+        {
+          "name": "Plézer Gábor",
+          "jersey": 8,
+          "minutes": 0,
+          "points": 20,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "vasas-akademia-plezer-gabor.jpg",
+          "position": "3",
+          "subs": []
+        },
+        {
+          "name": "Zöldi Péter András",
+          "jersey": 1,
+          "minutes": 0,
+          "points": 20,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "vasas-akademia-zoldi-peter-andras.jpg",
+          "position": "1-2",
+          "subs": []
+        }
+      ]
+    },
     {
       "gamecode": "hun2a_135867",
       "comp_code": "hun2a",

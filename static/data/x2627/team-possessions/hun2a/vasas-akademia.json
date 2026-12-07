@@ -1,7 +1,7 @@
 {
   "team": "Vasas Akadémia",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
     {
       "gamecode": "hun2a_135759",
@@ -254,6 +254,19 @@
         "oreb": 14,
         "tov_total": 13
       }
+    },
+    {
+      "gamecode": "hun2a_135883",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-06",
+      "opponent": "PEKA BAU-MEAFC WOLVES",
+      "home": true,
+      "result": "L",
+      "our_score": 74,
+      "their_score": 86,
+      "has_pbp": false,
+      "counts": null
     }
   ]
 }

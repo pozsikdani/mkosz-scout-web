@@ -1,8 +1,152 @@
 {
   "team": "Eszterházy SC",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
+    {
+      "gamecode": "hun2b_136251",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-05",
+      "opponent": "Budapesti Bikák",
+      "home": false,
+      "result": "W",
+      "our_score": 69,
+      "their_score": 60,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Cvijin Patrik",
+          "jersey": 10,
+          "minutes": 36,
+          "points": 21,
+          "reb": 8,
+          "ast": 2,
+          "photo_filename": "eszterhazy-sc-cvijin-patrik.jpg",
+          "position": "3",
+          "subs": [
+            {
+              "name": "Kiss Kolos",
+              "jersey": 16,
+              "minutes": 35,
+              "count": 1,
+              "photo_filename": "eszterhazy-sc-kiss-kolos.jpg"
+            },
+            {
+              "name": "Kerekes Hunor Ákos",
+              "jersey": 33,
+              "minutes": 24,
+              "count": 1,
+              "photo_filename": "eszterhazy-sc-kerekes-hunor-akos.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Gazibegovic Vanja",
+          "jersey": 14,
+          "minutes": 37,
+          "points": 14,
+          "reb": 13,
+          "ast": 2,
+          "photo_filename": "eszterhazy-sc-gazibegovic-vanja.jpg",
+          "position": "5",
+          "subs": [
+            {
+              "name": "Vágner Áron",
+              "jersey": 27,
+              "minutes": 6,
+              "count": 1,
+              "photo_filename": "eszterhazy-sc-vagner-aron.jpg"
+            },
+            {
+              "name": "Kerekes Hunor Ákos",
+              "jersey": 33,
+              "minutes": 24,
+              "count": 1,
+              "photo_filename": "eszterhazy-sc-kerekes-hunor-akos.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Kiss Kolos",
+          "jersey": 16,
+          "minutes": 35,
+          "points": 19,
+          "reb": 11,
+          "ast": 7,
+          "photo_filename": "eszterhazy-sc-kiss-kolos.jpg",
+          "position": "2",
+          "subs": [
+            {
+              "name": "Német Ákos",
+              "jersey": 1,
+              "minutes": 35,
+              "count": 1,
+              "photo_filename": "eszterhazy-sc-nemet-akos.jpg"
+            },
+            {
+              "name": "Cvijin Patrik",
+              "jersey": 10,
+              "minutes": 36,
+              "count": 1,
+              "photo_filename": "eszterhazy-sc-cvijin-patrik.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Molnár Bálint",
+          "jersey": 8,
+          "minutes": 27,
+          "points": 5,
+          "reb": 0,
+          "ast": 1,
+          "photo_filename": "eszterhazy-sc-molnar-balint.jpg",
+          "position": "2-3",
+          "subs": [
+            {
+              "name": "Kerekes Hunor Ákos",
+              "jersey": 33,
+              "minutes": 24,
+              "count": 2,
+              "photo_filename": "eszterhazy-sc-kerekes-hunor-akos.jpg"
+            },
+            {
+              "name": "Cvijin Patrik",
+              "jersey": 10,
+              "minutes": 36,
+              "count": 1,
+              "photo_filename": "eszterhazy-sc-cvijin-patrik.jpg"
+            },
+            {
+              "name": "Kiss Kolos",
+              "jersey": 16,
+              "minutes": 35,
+              "count": 1,
+              "photo_filename": "eszterhazy-sc-kiss-kolos.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Német Ákos",
+          "jersey": 1,
+          "minutes": 35,
+          "points": 7,
+          "reb": 5,
+          "ast": 5,
+          "photo_filename": "eszterhazy-sc-nemet-akos.jpg",
+          "position": "1",
+          "subs": [
+            {
+              "name": "Vágner Áron",
+              "jersey": 27,
+              "minutes": 6,
+              "count": 2,
+              "photo_filename": "eszterhazy-sc-vagner-aron.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2b_136235",
       "comp_code": "hun2b",

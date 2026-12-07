@@ -18,57 +18,132 @@
         {
           "name": "Dávid Benjámin",
           "jersey": 4,
-          "minutes": 0,
+          "minutes": 31,
           "points": 20,
-          "reb": 0,
-          "ast": 0,
+          "reb": 2,
+          "ast": 6,
           "photo_filename": "ujbuda-mafc-david-benjamin.jpg",
           "position": "2-3",
-          "subs": []
+          "subs": [
+            {
+              "name": "Kovács Levente Hetény",
+              "jersey": 7,
+              "minutes": 33,
+              "count": 2,
+              "photo_filename": "ujbuda-mafc-kovacs-levente-heteny.jpg"
+            },
+            {
+              "name": "Geiger Bálint József",
+              "jersey": 2,
+              "minutes": 4,
+              "count": 1,
+              "photo_filename": "ujbuda-mafc-geiger-balint-jozsef.jpg"
+            }
+          ]
         },
         {
           "name": "Kovács Levente Hetény",
           "jersey": 7,
-          "minutes": 0,
+          "minutes": 33,
           "points": 19,
-          "reb": 0,
-          "ast": 0,
+          "reb": 8,
+          "ast": 5,
           "photo_filename": "ujbuda-mafc-kovacs-levente-heteny.jpg",
           "position": "1-2",
-          "subs": []
+          "subs": [
+            {
+              "name": "Pintér Dávid",
+              "jersey": 24,
+              "minutes": 19,
+              "count": 2,
+              "photo_filename": "ujbuda-mafc-pinter-david.jpg"
+            },
+            {
+              "name": "Molnár Tamás",
+              "jersey": 18,
+              "minutes": 35,
+              "count": 1,
+              "photo_filename": "ujbuda-mafc-molnar-tamas.jpg"
+            }
+          ]
         },
         {
           "name": "Molnár Tamás",
           "jersey": 18,
-          "minutes": 0,
+          "minutes": 35,
           "points": 23,
-          "reb": 0,
-          "ast": 0,
+          "reb": 7,
+          "ast": 1,
           "photo_filename": "ujbuda-mafc-molnar-tamas.jpg",
           "position": "2-3",
-          "subs": []
+          "subs": [
+            {
+              "name": "Polgárdy Ádám",
+              "jersey": 1,
+              "minutes": 35,
+              "count": 2,
+              "photo_filename": "ujbuda-mafc-polgardy-adam.jpg"
+            },
+            {
+              "name": "Viola Dávid Zsolt",
+              "jersey": 51,
+              "minutes": 4,
+              "count": 1,
+              "photo_filename": "ujbuda-mafc-viola-david-zsolt.jpg"
+            }
+          ]
         },
         {
           "name": "Polgárdy Ádám",
           "jersey": 1,
-          "minutes": 0,
+          "minutes": 35,
           "points": 14,
-          "reb": 0,
-          "ast": 0,
+          "reb": 3,
+          "ast": 6,
           "photo_filename": "ujbuda-mafc-polgardy-adam.jpg",
           "position": "1-2",
-          "subs": []
+          "subs": [
+            {
+              "name": "Molnár Tamás",
+              "jersey": 18,
+              "minutes": 35,
+              "count": 2,
+              "photo_filename": "ujbuda-mafc-molnar-tamas.jpg"
+            },
+            {
+              "name": "Kovács Levente Hetény",
+              "jersey": 7,
+              "minutes": 33,
+              "count": 1,
+              "photo_filename": "ujbuda-mafc-kovacs-levente-heteny.jpg"
+            },
+            {
+              "name": "Viola Dávid Zsolt",
+              "jersey": 51,
+              "minutes": 4,
+              "count": 1,
+              "photo_filename": "ujbuda-mafc-viola-david-zsolt.jpg"
+            }
+          ]
         },
         {
           "name": "Pápai Máté Barnabás",
           "jersey": 27,
-          "minutes": 0,
+          "minutes": 17,
           "points": 9,
-          "reb": 0,
-          "ast": 0,
+          "reb": 6,
+          "ast": 2,
           "photo_filename": "ujbuda-mafc-papai-mate-barnabas.jpg",
           "position": "5",
-          "subs": []
+          "subs": [
+            {
+              "name": "Balázs Barnabás",
+              "jersey": 14,
+              "minutes": 22,
+              "count": 3,
+              "photo_filename": "ujbuda-mafc-balazs-barnabas.jpg"
+            }
+          ]
         }
       ]
     },
