@@ -18,32 +18,55 @@
         {
           "name": "Kovács Leonárd",
           "jersey": 16,
-          "minutes": 0,
+          "minutes": 32,
           "points": 5,
-          "reb": 0,
-          "ast": 0,
+          "reb": 4,
+          "ast": 1,
           "photo_filename": "bkg-prima-akademia-kovacs-leonard.jpg",
           "position": "3-4",
-          "subs": []
+          "subs": [
+            {
+              "name": "Dokmanovic Milán",
+              "jersey": 22,
+              "minutes": 5,
+              "count": 1,
+              "photo_filename": "bkg-prima-akademia-dokmanovic-milan.jpg"
+            },
+            {
+              "name": "Demeter Levente",
+              "jersey": 8,
+              "minutes": 4,
+              "count": 1,
+              "photo_filename": "bkg-prima-akademia-demeter-levente.jpg"
+            }
+          ]
         },
         {
           "name": "Nagy Benedek Ágost",
           "jersey": 9,
-          "minutes": 0,
+          "minutes": 40,
           "points": 9,
-          "reb": 0,
-          "ast": 0,
+          "reb": 6,
+          "ast": 9,
           "photo_filename": "bkg-prima-akademia-nagy-benedek-agost.jpg",
           "position": "1-2",
-          "subs": []
+          "subs": [
+            {
+              "name": "Lehoczki Attila",
+              "jersey": 17,
+              "minutes": 0,
+              "count": 1,
+              "photo_filename": "bkg-prima-akademia-lehoczki-attila.jpg"
+            }
+          ]
         },
         {
           "name": "Nagy Botond Ágoston",
           "jersey": 14,
-          "minutes": 0,
+          "minutes": 40,
           "points": 26,
-          "reb": 0,
-          "ast": 0,
+          "reb": 4,
+          "ast": 4,
           "photo_filename": "bkg-prima-akademia-nagy-botond-agoston.jpg",
           "position": "1-2",
           "subs": []
@@ -51,9 +74,9 @@
         {
           "name": "Reiber Dean Thomas",
           "jersey": 5,
-          "minutes": 0,
+          "minutes": 40,
           "points": 21,
-          "reb": 0,
+          "reb": 11,
           "ast": 0,
           "photo_filename": "bkg-prima-akademia-reiber-dean-thomas.jpg",
           "position": "4-5",
@@ -62,13 +85,21 @@
         {
           "name": "Várszegi Balázs",
           "jersey": 6,
-          "minutes": 0,
+          "minutes": 4,
           "points": 0,
-          "reb": 0,
-          "ast": 0,
+          "reb": 1,
+          "ast": 1,
           "photo_filename": "bkg-prima-akademia-varszegi-balazs.jpg",
           "position": "4",
-          "subs": []
+          "subs": [
+            {
+              "name": "Büki Lóránt",
+              "jersey": 12,
+              "minutes": 23,
+              "count": 1,
+              "photo_filename": "bkg-prima-akademia-buki-lorant.jpg"
+            }
+          ]
         }
       ]
     },

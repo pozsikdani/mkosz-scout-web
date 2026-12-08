@@ -1,10 +1,10 @@
 {
   "season": "x2627",
   "comp": "hun2b",
-  "scraped_at": "2026-12-07T20:58:08+00:00",
+  "scraped_at": "2026-12-08T19:42:03+00:00",
   "team_count": 13,
   "player_count": 217,
-  "photo_count": 204,
+  "photo_count": 207,
   "teams": {
     "szazhalombattai-kse": {
       "team": "Százhalombattai KSE",
@@ -593,42 +593,6 @@
           "photo_filename": "eszterhazy-sc-halmos-barnabas.jpg"
         },
         {
-          "name": "Kiss János Péter",
-          "jersey": null,
-          "position": "3",
-          "height_cm": 180,
-          "birth_year": 2008,
-          "photo_url": null,
-          "photo_filename": null
-        },
-        {
-          "name": "Márton Milán Raul",
-          "jersey": null,
-          "position": "3",
-          "height_cm": 188,
-          "birth_year": 2007,
-          "photo_url": null,
-          "photo_filename": null
-        },
-        {
-          "name": "Sárosi Martin",
-          "jersey": null,
-          "position": "4",
-          "height_cm": 185,
-          "birth_year": 1995,
-          "photo_url": "https://15th.webpont.com/art/player/photo/A74581.png",
-          "photo_filename": "eszterhazy-sc-sarosi-martin.jpg"
-        },
-        {
-          "name": "Vasas Máté",
-          "jersey": null,
-          "position": "3",
-          "height_cm": 182,
-          "birth_year": 2009,
-          "photo_url": null,
-          "photo_filename": null
-        },
-        {
           "name": "Német Ákos",
           "jersey": 1,
           "position": "1",
@@ -683,6 +647,15 @@
           "photo_filename": "eszterhazy-sc-csordas-gabor.jpg"
         },
         {
+          "name": "Kiss János Péter",
+          "jersey": 12,
+          "position": "3",
+          "height_cm": 180,
+          "birth_year": 2008,
+          "photo_url": "https://15th.webpont.com/art/player/photo/A841431.png",
+          "photo_filename": "eszterhazy-sc-kiss-janos-peter.jpg"
+        },
+        {
           "name": "Varga Attila",
           "jersey": 12,
           "position": "4-5",
@@ -719,6 +692,24 @@
           "photo_filename": "eszterhazy-sc-kiss-kolos.jpg"
         },
         {
+          "name": "Vasas Máté",
+          "jersey": 17,
+          "position": "3",
+          "height_cm": 182,
+          "birth_year": 2009,
+          "photo_url": "https://15th.webpont.com/art/player/photo/A841432.png",
+          "photo_filename": "eszterhazy-sc-vasas-mate.jpg"
+        },
+        {
+          "name": "Márton Milán Raul",
+          "jersey": 22,
+          "position": "3",
+          "height_cm": 188,
+          "birth_year": 2007,
+          "photo_url": "https://15th.webpont.com/art/player/photo/A871189.png",
+          "photo_filename": "eszterhazy-sc-marton-milan-raul.jpg"
+        },
+        {
           "name": "Karcz-Lukács Kolos",
           "jersey": 24,
           "position": "1-2",
@@ -753,6 +744,15 @@
           "birth_year": 2003,
           "photo_url": "https://15th.webpont.com/art/player/photo/A801486.png",
           "photo_filename": "eszterhazy-sc-kerekes-hunor-akos.jpg"
+        },
+        {
+          "name": "Sárosi Martin",
+          "jersey": 34,
+          "position": "4",
+          "height_cm": 185,
+          "birth_year": 1995,
+          "photo_url": "https://15th.webpont.com/art/player/photo/A74581.png",
+          "photo_filename": "eszterhazy-sc-sarosi-martin.jpg"
         },
         {
           "name": "Lázár Bence",
@@ -1964,15 +1964,6 @@
           "photo_filename": null
         },
         {
-          "name": "Zalay Botond",
-          "jersey": null,
-          "position": "1-2",
-          "height_cm": 185,
-          "birth_year": 2004,
-          "photo_url": "https://15th.webpont.com/art/player/photo/A801390.png",
-          "photo_filename": "pte-peac-zalay-botond.jpg"
-        },
-        {
           "name": "Zalay Zsombor",
           "jersey": null,
           "position": "1-2",
@@ -1980,6 +1971,15 @@
           "birth_year": 2002,
           "photo_url": "https://15th.webpont.com/art/player/photo/A845170.png",
           "photo_filename": "pte-peac-zalay-zsombor.jpg"
+        },
+        {
+          "name": "Zalay Botond",
+          "jersey": null,
+          "position": "1-2",
+          "height_cm": 185,
+          "birth_year": 2004,
+          "photo_url": "https://15th.webpont.com/art/player/photo/A801390.png",
+          "photo_filename": "pte-peac-zalay-botond.jpg"
         },
         {
           "name": "Teszárik Péter",

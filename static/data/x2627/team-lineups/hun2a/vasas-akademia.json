@@ -18,57 +18,146 @@
         {
           "name": "Erdős Artúr",
           "jersey": 19,
-          "minutes": 0,
+          "minutes": 29,
           "points": 3,
-          "reb": 0,
+          "reb": 11,
           "ast": 0,
           "photo_filename": "vasas-akademia-erdos-artur.jpg",
           "position": "4-5",
-          "subs": []
+          "subs": [
+            {
+              "name": "Kis Botond",
+              "jersey": 25,
+              "minutes": 3,
+              "count": 1,
+              "photo_filename": "vasas-akademia-kis-botond.jpg"
+            },
+            {
+              "name": "Farkas Attila",
+              "jersey": 9,
+              "minutes": 18,
+              "count": 1,
+              "photo_filename": "vasas-akademia-farkas-attila.jpg"
+            },
+            {
+              "name": "Temesvári Marcell Zoltán",
+              "jersey": 24,
+              "minutes": 3,
+              "count": 1,
+              "photo_filename": "vasas-akademia-temesvari-marcell-zoltan.jpg"
+            }
+          ]
         },
         {
           "name": "Heimann Gergő",
           "jersey": 13,
-          "minutes": 0,
+          "minutes": 24,
           "points": 12,
-          "reb": 0,
-          "ast": 0,
+          "reb": 3,
+          "ast": 4,
           "photo_filename": "vasas-akademia-heimann-gergo.jpg",
           "position": "1-2",
-          "subs": []
+          "subs": [
+            {
+              "name": "Makkos Dávid",
+              "jersey": 3,
+              "minutes": 21,
+              "count": 3,
+              "photo_filename": "vasas-akademia-makkos-david.jpg"
+            },
+            {
+              "name": "Farkas Attila",
+              "jersey": 9,
+              "minutes": 18,
+              "count": 1,
+              "photo_filename": "vasas-akademia-farkas-attila.jpg"
+            },
+            {
+              "name": "Zöldi Péter András",
+              "jersey": 1,
+              "minutes": 31,
+              "count": 1,
+              "photo_filename": "vasas-akademia-zoldi-peter-andras.jpg"
+            }
+          ]
         },
         {
           "name": "Pleesz Ádám",
           "jersey": 20,
-          "minutes": 0,
+          "minutes": 38,
           "points": 6,
-          "reb": 0,
-          "ast": 0,
+          "reb": 9,
+          "ast": 2,
           "photo_filename": "vasas-akademia-pleesz-adam.jpg",
           "position": "3-4",
-          "subs": []
+          "subs": [
+            {
+              "name": "Erdős Artúr",
+              "jersey": 19,
+              "minutes": 29,
+              "count": 1,
+              "photo_filename": "vasas-akademia-erdos-artur.jpg"
+            }
+          ]
         },
         {
           "name": "Plézer Gábor",
           "jersey": 8,
-          "minutes": 0,
+          "minutes": 33,
           "points": 20,
-          "reb": 0,
-          "ast": 0,
+          "reb": 8,
+          "ast": 2,
           "photo_filename": "vasas-akademia-plezer-gabor.jpg",
           "position": "3",
-          "subs": []
+          "subs": [
+            {
+              "name": "Farkas Attila",
+              "jersey": 9,
+              "minutes": 18,
+              "count": 2,
+              "photo_filename": "vasas-akademia-farkas-attila.jpg"
+            },
+            {
+              "name": "Makkos Dávid",
+              "jersey": 3,
+              "minutes": 21,
+              "count": 1,
+              "photo_filename": "vasas-akademia-makkos-david.jpg"
+            },
+            {
+              "name": "Kis Botond",
+              "jersey": 25,
+              "minutes": 3,
+              "count": 1,
+              "photo_filename": "vasas-akademia-kis-botond.jpg"
+            }
+          ]
         },
         {
           "name": "Zöldi Péter András",
           "jersey": 1,
-          "minutes": 0,
+          "minutes": 31,
           "points": 20,
-          "reb": 0,
-          "ast": 0,
+          "reb": 7,
+          "ast": 1,
           "photo_filename": "vasas-akademia-zoldi-peter-andras.jpg",
           "position": "1-2",
-          "subs": []
+          "subs": [
+            {
+              "name": "Heimann Gergő",
+              "jersey": 13,
+              "minutes": 24,
+              "count": 2,
+              "photo_filename": "vasas-akademia-heimann-gergo.jpg"
+            },
+            {
+              "name": "Plézer Gábor",
+              "jersey": 8,
+              "minutes": 33,
+              "count": 1,
+              "photo_filename": "vasas-akademia-plezer-gabor.jpg"
+            }
+          ]
         }
       ]
     },

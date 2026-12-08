@@ -1,7 +1,7 @@
 {
   "team": "SMTPlus-Nagykőrösi Sólymok KE",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
     {
       "gamecode": "hun2b_136109",
@@ -253,6 +253,34 @@
         "fta": 21,
         "oreb": 14,
         "tov_total": 13
+      }
+    },
+    {
+      "gamecode": "hun2b_136249",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-06",
+      "opponent": "DH BASKET",
+      "home": true,
+      "result": "W",
+      "our_score": 101,
+      "their_score": 96,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 25,
+        "mid_m": 1,
+        "three_m": 11,
+        "dunk_m": 0,
+        "ft": 16,
+        "close_x": 3,
+        "mid_x": 4,
+        "three_x": 17,
+        "dunk_x": 0,
+        "tov": 9,
+        "fga": 70,
+        "fta": 26,
+        "oreb": 9,
+        "tov_total": 9
       }
     }
   ]
