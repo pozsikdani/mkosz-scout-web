@@ -1,7 +1,7 @@
 {
   "team": "Peka Bau-MEAFC Wolves",
   "season": "x2627",
-  "match_count": 9,
+  "match_count": 10,
   "matches": [
     {
       "gamecode": "hun2a_135737",
@@ -253,6 +253,34 @@
         "fta": 11,
         "oreb": 16,
         "tov_total": 14
+      }
+    },
+    {
+      "gamecode": "hun2a_135871",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-09",
+      "opponent": "PVSK-PANTHERS",
+      "home": true,
+      "result": "L",
+      "our_score": 83,
+      "their_score": 88,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 20,
+        "mid_m": 3,
+        "three_m": 6,
+        "dunk_m": 0,
+        "ft": 17,
+        "close_x": 15,
+        "mid_x": 5,
+        "three_x": 17,
+        "dunk_x": 0,
+        "tov": 11,
+        "fga": 79,
+        "fta": 30,
+        "oreb": 13,
+        "tov_total": 11
       }
     }
   ]

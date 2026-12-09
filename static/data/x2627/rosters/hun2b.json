@@ -1,15 +1,24 @@
 {
   "season": "x2627",
   "comp": "hun2b",
-  "scraped_at": "2026-12-08T19:42:03+00:00",
+  "scraped_at": "2026-12-09T22:42:10+00:00",
   "team_count": 13,
-  "player_count": 217,
-  "photo_count": 207,
+  "player_count": 218,
+  "photo_count": 206,
   "teams": {
     "szazhalombattai-kse": {
       "team": "Százhalombattai KSE",
       "team_url": "https://mkosz.hu/csapat/x2627/hun2b/40023/szazhalombattai-kse",
       "players": [
+        {
+          "name": "Kiss Ruben",
+          "jersey": null,
+          "position": "1-3",
+          "height_cm": 189,
+          "birth_year": 2008,
+          "photo_url": null,
+          "photo_filename": null
+        },
         {
           "name": "Kovács Marcell",
           "jersey": 2,
@@ -292,15 +301,6 @@
       "team": "DH BASKET",
       "team_url": "https://mkosz.hu/csapat/x2627/hun2b/40030/dh-basket",
       "players": [
-        {
-          "name": "Gyimes Áron",
-          "jersey": null,
-          "position": "2-3",
-          "height_cm": 193,
-          "birth_year": 2005,
-          "photo_url": "https://15th.webpont.com/art/player/photo/A820265.png",
-          "photo_filename": "dh-basket-gyimes-aron.jpg"
-        },
         {
           "name": "Halász Kende",
           "jersey": null,
@@ -1955,6 +1955,15 @@
           "photo_filename": "pte-peac-teszarik-marton.jpg"
         },
         {
+          "name": "Tószegi-Sabath Balázs",
+          "jersey": null,
+          "position": "1-2",
+          "height_cm": 179,
+          "birth_year": 2009,
+          "photo_url": null,
+          "photo_filename": null
+        },
+        {
           "name": "Vajas Nimród",
           "jersey": null,
           "position": "3-4",
@@ -1964,15 +1973,6 @@
           "photo_filename": null
         },
         {
-          "name": "Zalay Zsombor",
-          "jersey": null,
-          "position": "1-2",
-          "height_cm": 188,
-          "birth_year": 2002,
-          "photo_url": "https://15th.webpont.com/art/player/photo/A845170.png",
-          "photo_filename": "pte-peac-zalay-zsombor.jpg"
-        },
-        {
           "name": "Zalay Botond",
           "jersey": null,
           "position": "1-2",
@@ -1980,6 +1980,15 @@
           "birth_year": 2004,
           "photo_url": "https://15th.webpont.com/art/player/photo/A801390.png",
           "photo_filename": "pte-peac-zalay-botond.jpg"
+        },
+        {
+          "name": "Zalay Zsombor",
+          "jersey": null,
+          "position": "1-2",
+          "height_cm": 188,
+          "birth_year": 2002,
+          "photo_url": "https://15th.webpont.com/art/player/photo/A845170.png",
+          "photo_filename": "pte-peac-zalay-zsombor.jpg"
         },
         {
           "name": "Teszárik Péter",

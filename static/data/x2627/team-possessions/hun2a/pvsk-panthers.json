@@ -1,7 +1,7 @@
 {
   "team": "PVSK-Panthers",
   "season": "x2627",
-  "match_count": 10,
+  "match_count": 11,
   "matches": [
     {
       "gamecode": "hun2a_135743",
@@ -281,6 +281,34 @@
         "fta": 34,
         "oreb": 22,
         "tov_total": 8
+      }
+    },
+    {
+      "gamecode": "hun2a_135871",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-09",
+      "opponent": "PEKA BAU-MEAFC WOLVES",
+      "home": false,
+      "result": "W",
+      "our_score": 88,
+      "their_score": 83,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 22,
+        "mid_m": 2,
+        "three_m": 9,
+        "dunk_m": 0,
+        "ft": 15,
+        "close_x": 11,
+        "mid_x": 5,
+        "three_x": 17,
+        "dunk_x": 0,
+        "tov": 15,
+        "fga": 78,
+        "fta": 26,
+        "oreb": 12,
+        "tov_total": 15
       }
     }
   ]
