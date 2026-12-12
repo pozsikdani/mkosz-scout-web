@@ -342,10 +342,27 @@
       "time": "18:00",
       "home": false,
       "opponent": "ZTE KK",
-      "our_score": null,
-      "their_score": null,
-      "result": null,
-      "quarter_scores": null,
+      "our_score": 62,
+      "their_score": 87,
+      "result": "L",
+      "quarter_scores": [
+        {
+          "our": 18,
+          "their": 23
+        },
+        {
+          "our": 20,
+          "their": 19
+        },
+        {
+          "our": 16,
+          "their": 23
+        },
+        {
+          "our": 8,
+          "their": 22
+        }
+      ],
       "has_scoresheet": false,
       "has_pbp": true
     },

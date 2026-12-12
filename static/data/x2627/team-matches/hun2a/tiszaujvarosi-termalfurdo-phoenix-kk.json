@@ -345,12 +345,29 @@
       "date": "2026-12-11",
       "time": "18:00",
       "home": true,
-      "opponent": "HÜBNER Nyíregyháza BS",
-      "our_score": null,
-      "their_score": null,
-      "result": null,
-      "quarter_scores": null,
-      "has_scoresheet": false,
+      "opponent": "HÜBNER NYÍREGYHÁZA BS",
+      "our_score": 80,
+      "their_score": 72,
+      "result": "W",
+      "quarter_scores": [
+        {
+          "our": 18,
+          "their": 21
+        },
+        {
+          "our": 28,
+          "their": 19
+        },
+        {
+          "our": 16,
+          "their": 18
+        },
+        {
+          "our": 18,
+          "their": 14
+        }
+      ],
+      "has_scoresheet": true,
       "has_pbp": true
     },
     {

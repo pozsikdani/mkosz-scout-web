@@ -341,12 +341,29 @@
       "date": "2026-12-11",
       "time": "18:00",
       "home": false,
-      "opponent": "Tiszaújvárosi Termálfürdő Phoenix KK",
-      "our_score": null,
-      "their_score": null,
-      "result": null,
-      "quarter_scores": null,
-      "has_scoresheet": false,
+      "opponent": "TISZAÚJVÁROSI TERMÁLFÜRDŐ P…",
+      "our_score": 72,
+      "their_score": 80,
+      "result": "L",
+      "quarter_scores": [
+        {
+          "our": 21,
+          "their": 18
+        },
+        {
+          "our": 19,
+          "their": 28
+        },
+        {
+          "our": 18,
+          "their": 16
+        },
+        {
+          "our": 14,
+          "their": 18
+        }
+      ],
+      "has_scoresheet": true,
       "has_pbp": true
     },
     {

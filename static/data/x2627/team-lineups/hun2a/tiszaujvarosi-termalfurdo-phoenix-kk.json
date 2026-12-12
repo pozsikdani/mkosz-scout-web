@@ -1,8 +1,135 @@
 {
   "team": "Tiszaújvárosi Termálfürdő Phoenix KK",
   "season": "x2627",
-  "match_count": 10,
+  "match_count": 11,
   "matches": [
+    {
+      "gamecode": "hun2a_135891",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-11",
+      "opponent": "HÜBNER NYÍREGYHÁZA BS",
+      "home": true,
+      "result": "W",
+      "our_score": 80,
+      "their_score": 72,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Carlbe Lee Ervin",
+          "jersey": null,
+          "minutes": 34,
+          "points": 24,
+          "reb": 13,
+          "ast": 3,
+          "subs": [
+            {
+              "name": "Szabadfi Márk",
+              "jersey": 53,
+              "minutes": 18,
+              "count": 1,
+              "photo_filename": "tiszaujvarosi-termalfurdo-phoenix-kk-szabadfi-mark.jpg"
+            },
+            {
+              "name": "Pap Levente",
+              "jersey": 6,
+              "minutes": 13,
+              "count": 1,
+              "photo_filename": "tiszaujvarosi-termalfurdo-phoenix-kk-pap-levente.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Ervin Carlbe Lee",
+          "jersey": 5,
+          "minutes": 0,
+          "points": 24,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "tiszaujvarosi-termalfurdo-phoenix-kk-ervin-carlbe-lee.jpg",
+          "position": "1-2",
+          "subs": []
+        },
+        {
+          "name": "Gerőcs Roland Bálint",
+          "jersey": 13,
+          "minutes": 20,
+          "points": 10,
+          "reb": 4,
+          "ast": 2,
+          "photo_filename": "tiszaujvarosi-termalfurdo-phoenix-kk-gerocs-roland-balint.jpg",
+          "position": "4-5",
+          "subs": [
+            {
+              "name": "Ormai Botond Gábor",
+              "jersey": 22,
+              "minutes": 26,
+              "count": 2,
+              "photo_filename": "tiszaujvarosi-termalfurdo-phoenix-kk-ormai-botond-gabor.jpg"
+            },
+            {
+              "name": "Szabadfi Márk",
+              "jersey": 53,
+              "minutes": 18,
+              "count": 1,
+              "photo_filename": "tiszaujvarosi-termalfurdo-phoenix-kk-szabadfi-mark.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Lucey Ciarán József",
+          "jersey": 44,
+          "minutes": 28,
+          "points": 7,
+          "reb": 3,
+          "ast": 5,
+          "photo_filename": "tiszaujvarosi-termalfurdo-phoenix-kk-lucey-ciaran-jozsef.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Pap Levente",
+              "jersey": 6,
+              "minutes": 13,
+              "count": 2,
+              "photo_filename": "tiszaujvarosi-termalfurdo-phoenix-kk-pap-levente.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Mester Márk",
+          "jersey": 8,
+          "minutes": 18,
+          "points": 13,
+          "reb": 5,
+          "ast": 0,
+          "photo_filename": "tiszaujvarosi-termalfurdo-phoenix-kk-mester-mark.jpg",
+          "position": "2-3",
+          "subs": [
+            {
+              "name": "Mayer Ákos",
+              "jersey": 20,
+              "minutes": 23,
+              "count": 1,
+              "photo_filename": "tiszaujvarosi-termalfurdo-phoenix-kk-mayer-akos.jpg"
+            },
+            {
+              "name": "Pap Levente",
+              "jersey": 6,
+              "minutes": 13,
+              "count": 1,
+              "photo_filename": "tiszaujvarosi-termalfurdo-phoenix-kk-pap-levente.jpg"
+            },
+            {
+              "name": "Polster Attila",
+              "jersey": 7,
+              "minutes": 20,
+              "count": 1,
+              "photo_filename": "tiszaujvarosi-termalfurdo-phoenix-kk-polster-attila.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2a_135879",
       "comp_code": "hun2a",

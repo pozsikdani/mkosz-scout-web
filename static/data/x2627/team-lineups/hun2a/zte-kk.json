@@ -1,8 +1,123 @@
 {
   "team": "ZTE KK",
   "season": "x2627",
-  "match_count": 10,
+  "match_count": 11,
   "matches": [
+    {
+      "gamecode": "hun2a_135889",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-10",
+      "opponent": "BKG PRIMA Akadémia",
+      "home": true,
+      "result": "W",
+      "our_score": 87,
+      "their_score": 62,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Cardet Jr Wesley Elijah",
+          "jersey": 11,
+          "minutes": 34,
+          "points": 18,
+          "reb": 6,
+          "ast": 7,
+          "photo_filename": "zte-kk-cardet-jr-wesley-elijah.jpg",
+          "position": "2-4",
+          "subs": [
+            {
+              "name": "Pongó Máté",
+              "jersey": 22,
+              "minutes": 24,
+              "count": 1,
+              "photo_filename": "zte-kk-pongo-mate.jpg"
+            },
+            {
+              "name": "Szalay Domonkos",
+              "jersey": 2,
+              "minutes": 10,
+              "count": 1,
+              "photo_filename": "zte-kk-szalay-domonkos.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Gerencsér Botond",
+          "jersey": 4,
+          "minutes": 24,
+          "points": 10,
+          "reb": 6,
+          "ast": 0,
+          "photo_filename": "zte-kk-gerencser-botond.jpg",
+          "position": "2",
+          "subs": [
+            {
+              "name": "Garai Dávid Gábor",
+              "jersey": 5,
+              "minutes": 16,
+              "count": 2,
+              "photo_filename": "zte-kk-garai-david-gabor.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Kis Attila Raul",
+          "jersey": null,
+          "minutes": 14,
+          "points": 3,
+          "reb": 3,
+          "ast": 7,
+          "position": "3-4",
+          "subs": [
+            {
+              "name": "Glatz Gábor Soma",
+              "jersey": 33,
+              "minutes": 18,
+              "count": 2,
+              "photo_filename": "zte-kk-glatz-gabor-soma.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Pongó Máté",
+          "jersey": 22,
+          "minutes": 24,
+          "points": 12,
+          "reb": 3,
+          "ast": 6,
+          "photo_filename": "zte-kk-pongo-mate.jpg",
+          "position": "1",
+          "subs": [
+            {
+              "name": "Kucsora Csaba Ákos",
+              "jersey": 13,
+              "minutes": 18,
+              "count": 2,
+              "photo_filename": "zte-kk-kucsora-csaba-akos.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Tóth Ádám",
+          "jersey": 15,
+          "minutes": 5,
+          "points": 2,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "zte-kk-toth-adam.jpg",
+          "position": "5",
+          "subs": [
+            {
+              "name": "Mokánszki Máté",
+              "jersey": 6,
+              "minutes": 29,
+              "count": 1,
+              "photo_filename": "zte-kk-mokanszki-mate.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2a_135877",
       "comp_code": "hun2a",

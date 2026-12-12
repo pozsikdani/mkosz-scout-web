@@ -1,8 +1,107 @@
 {
   "team": "BKG PRIMA Akadémia",
   "season": "x2627",
-  "match_count": 10,
+  "match_count": 11,
   "matches": [
+    {
+      "gamecode": "hun2a_135889",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-10",
+      "opponent": "ZTE KK",
+      "home": false,
+      "result": "L",
+      "our_score": 62,
+      "their_score": 87,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Dokmanovic Milán",
+          "jersey": 22,
+          "minutes": 12,
+          "points": 0,
+          "reb": 2,
+          "ast": 0,
+          "photo_filename": "bkg-prima-akademia-dokmanovic-milan.jpg",
+          "position": "5",
+          "subs": [
+            {
+              "name": "Szeleczki István",
+              "jersey": 10,
+              "minutes": 11,
+              "count": 2,
+              "photo_filename": "bkg-prima-akademia-szeleczki-istvan.jpg"
+            },
+            {
+              "name": "Büki Lóránt",
+              "jersey": 12,
+              "minutes": 13,
+              "count": 1,
+              "photo_filename": "bkg-prima-akademia-buki-lorant.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Kovács Leonárd",
+          "jersey": 16,
+          "minutes": 23,
+          "points": 7,
+          "reb": 3,
+          "ast": 0,
+          "photo_filename": "bkg-prima-akademia-kovacs-leonard.jpg",
+          "position": "3-4",
+          "subs": [
+            {
+              "name": "Demeter Levente",
+              "jersey": 8,
+              "minutes": 6,
+              "count": 1,
+              "photo_filename": "bkg-prima-akademia-demeter-levente.jpg"
+            },
+            {
+              "name": "Csécsei Gergő",
+              "jersey": 13,
+              "minutes": 11,
+              "count": 1,
+              "photo_filename": "bkg-prima-akademia-csecsei-gergo.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Nagy Benedek Ágost",
+          "jersey": 9,
+          "minutes": 40,
+          "points": 3,
+          "reb": 2,
+          "ast": 4,
+          "photo_filename": "bkg-prima-akademia-nagy-benedek-agost.jpg",
+          "position": "1-2",
+          "subs": []
+        },
+        {
+          "name": "Nagy Botond Ágoston",
+          "jersey": 14,
+          "minutes": 40,
+          "points": 22,
+          "reb": 1,
+          "ast": 5,
+          "photo_filename": "bkg-prima-akademia-nagy-botond-agoston.jpg",
+          "position": "1-2",
+          "subs": []
+        },
+        {
+          "name": "Reiber Dean Thomas",
+          "jersey": 5,
+          "minutes": 40,
+          "points": 24,
+          "reb": 11,
+          "ast": 2,
+          "photo_filename": "bkg-prima-akademia-reiber-dean-thomas.jpg",
+          "position": "4-5",
+          "subs": []
+        }
+      ]
+    },
     {
       "gamecode": "hun2a_135875",
       "comp_code": "hun2a",

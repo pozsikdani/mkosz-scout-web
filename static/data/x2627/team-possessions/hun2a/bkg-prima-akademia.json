@@ -1,7 +1,7 @@
 {
   "team": "BKG PRIMA Akadémia",
   "season": "x2627",
-  "match_count": 10,
+  "match_count": 11,
   "matches": [
     {
       "gamecode": "hun2a_135735",
@@ -281,6 +281,34 @@
         "fta": 23,
         "oreb": 15,
         "tov_total": 15
+      }
+    },
+    {
+      "gamecode": "hun2a_135889",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-10",
+      "opponent": "ZTE KK",
+      "home": false,
+      "result": "L",
+      "our_score": 62,
+      "their_score": 87,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 8,
+        "mid_m": 4,
+        "three_m": 9,
+        "dunk_m": 1,
+        "ft": 5,
+        "close_x": 8,
+        "mid_x": 9,
+        "three_x": 20,
+        "dunk_x": 0,
+        "tov": 10,
+        "fga": 67,
+        "fta": 11,
+        "oreb": 8,
+        "tov_total": 10
       }
     }
   ]
