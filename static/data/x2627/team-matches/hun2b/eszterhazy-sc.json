@@ -342,10 +342,27 @@
       "time": "16:00",
       "home": true,
       "opponent": "SMTPlus-Nagykőrösi Sólymok KE",
-      "our_score": null,
-      "their_score": null,
-      "result": null,
-      "quarter_scores": null,
+      "our_score": 66,
+      "their_score": 74,
+      "result": "L",
+      "quarter_scores": [
+        {
+          "our": 29,
+          "their": 18
+        },
+        {
+          "our": 16,
+          "their": 22
+        },
+        {
+          "our": 13,
+          "their": 17
+        },
+        {
+          "our": 8,
+          "their": 17
+        }
+      ],
       "has_scoresheet": false,
       "has_pbp": true
     },

@@ -1,7 +1,7 @@
 {
   "team": "Vasas Akadémia",
   "season": "x2627",
-  "match_count": 10,
+  "match_count": 11,
   "matches": [
     {
       "gamecode": "hun2a_135759",
@@ -281,6 +281,34 @@
         "fta": 35,
         "oreb": 10,
         "tov_total": 21
+      }
+    },
+    {
+      "gamecode": "hun2a_135899",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-13",
+      "opponent": "Jászberényi KSE",
+      "home": false,
+      "result": "L",
+      "our_score": 68,
+      "their_score": 71,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 16,
+        "mid_m": 3,
+        "three_m": 5,
+        "dunk_m": 0,
+        "ft": 12,
+        "close_x": 20,
+        "mid_x": 5,
+        "three_x": 7,
+        "dunk_x": 0,
+        "tov": 7,
+        "fga": 64,
+        "fta": 23,
+        "oreb": 11,
+        "tov_total": 7
       }
     }
   ]

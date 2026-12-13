@@ -1,7 +1,7 @@
 {
   "team": "Salgótarjáni KSE",
   "season": "x2627",
-  "match_count": 10,
+  "match_count": 11,
   "matches": [
     {
       "gamecode": "hun2a_135745",
@@ -281,6 +281,34 @@
         "fta": 13,
         "oreb": 14,
         "tov_total": 10
+      }
+    },
+    {
+      "gamecode": "hun2a_135895",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-13",
+      "opponent": "Peka Bau-MEAFC Wolves",
+      "home": false,
+      "result": "L",
+      "our_score": 89,
+      "their_score": 118,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 24,
+        "mid_m": 0,
+        "three_m": 7,
+        "dunk_m": 1,
+        "ft": 13,
+        "close_x": 10,
+        "mid_x": 0,
+        "three_x": 22,
+        "dunk_x": 0,
+        "tov": 13,
+        "fga": 71,
+        "fta": 23,
+        "oreb": 7,
+        "tov_total": 13
       }
     }
   ]

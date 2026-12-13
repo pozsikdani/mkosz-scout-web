@@ -1,7 +1,7 @@
 {
   "team": "SMTPlus-Nagykőrösi Sólymok KE",
   "season": "x2627",
-  "match_count": 10,
+  "match_count": 11,
   "matches": [
     {
       "gamecode": "hun2b_136109",
@@ -281,6 +281,34 @@
         "fta": 26,
         "oreb": 9,
         "tov_total": 9
+      }
+    },
+    {
+      "gamecode": "hun2b_136265",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-12",
+      "opponent": "Eszterházy SC",
+      "home": false,
+      "result": "W",
+      "our_score": 74,
+      "their_score": 66,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 22,
+        "mid_m": 0,
+        "three_m": 6,
+        "dunk_m": 0,
+        "ft": 13,
+        "close_x": 16,
+        "mid_x": 2,
+        "three_x": 13,
+        "dunk_x": 0,
+        "tov": 7,
+        "fga": 78,
+        "fta": 21,
+        "oreb": 19,
+        "tov_total": 7
       }
     }
   ]

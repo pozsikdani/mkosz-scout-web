@@ -1,7 +1,7 @@
 {
   "team": "Újbuda MAFC",
   "season": "x2627",
-  "match_count": 10,
+  "match_count": 11,
   "matches": [
     {
       "gamecode": "hun2a_135743",
@@ -279,6 +279,34 @@
         "tov": 15,
         "fga": 69,
         "fta": 30,
+        "oreb": 9,
+        "tov_total": 15
+      }
+    },
+    {
+      "gamecode": "hun2a_135893",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-13",
+      "opponent": "TF-BP",
+      "home": false,
+      "result": "W",
+      "our_score": 95,
+      "their_score": 82,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 24,
+        "mid_m": 1,
+        "three_m": 7,
+        "dunk_m": 0,
+        "ft": 17,
+        "close_x": 10,
+        "mid_x": 3,
+        "three_x": 17,
+        "dunk_x": 0,
+        "tov": 15,
+        "fga": 71,
+        "fta": 28,
         "oreb": 9,
         "tov_total": 15
       }

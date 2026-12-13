@@ -1,7 +1,7 @@
 {
   "team": "PTE-PEAC",
   "season": "x2627",
-  "match_count": 10,
+  "match_count": 11,
   "matches": [
     {
       "gamecode": "hun2b_136107",
@@ -281,6 +281,34 @@
         "fta": 15,
         "oreb": 6,
         "tov_total": 24
+      }
+    },
+    {
+      "gamecode": "hun2b_136257",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-12",
+      "opponent": "Foody-BasketBaja",
+      "home": false,
+      "result": "L",
+      "our_score": 76,
+      "their_score": 84,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 15,
+        "mid_m": 1,
+        "three_m": 8,
+        "dunk_m": 1,
+        "ft": 13,
+        "close_x": 9,
+        "mid_x": 1,
+        "three_x": 15,
+        "dunk_x": 0,
+        "tov": 21,
+        "fga": 62,
+        "fta": 25,
+        "oreb": 14,
+        "tov_total": 21
       }
     }
   ]

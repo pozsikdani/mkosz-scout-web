@@ -342,10 +342,27 @@
       "time": "16:00",
       "home": false,
       "opponent": "Békéscsabai KK",
-      "our_score": null,
-      "their_score": null,
-      "result": null,
-      "quarter_scores": null,
+      "our_score": 77,
+      "their_score": 81,
+      "result": "L",
+      "quarter_scores": [
+        {
+          "our": 28,
+          "their": 15
+        },
+        {
+          "our": 12,
+          "their": 22
+        },
+        {
+          "our": 19,
+          "their": 24
+        },
+        {
+          "our": 18,
+          "their": 20
+        }
+      ],
       "has_scoresheet": false,
       "has_pbp": true
     },

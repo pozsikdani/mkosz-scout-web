@@ -342,10 +342,27 @@
       "time": "16:30",
       "home": false,
       "opponent": "TF-BP",
-      "our_score": null,
-      "their_score": null,
-      "result": null,
-      "quarter_scores": null,
+      "our_score": 95,
+      "their_score": 82,
+      "result": "W",
+      "quarter_scores": [
+        {
+          "our": 22,
+          "their": 15
+        },
+        {
+          "our": 24,
+          "their": 30
+        },
+        {
+          "our": 20,
+          "their": 16
+        },
+        {
+          "our": 29,
+          "their": 21
+        }
+      ],
       "has_scoresheet": false,
       "has_pbp": true
     },

@@ -1,7 +1,7 @@
 {
   "team": "Százhalombattai KSE",
   "season": "x2627",
-  "match_count": 10,
+  "match_count": 11,
   "matches": [
     {
       "gamecode": "hun2b_136111",
@@ -281,6 +281,34 @@
         "fta": 24,
         "oreb": 16,
         "tov_total": 14
+      }
+    },
+    {
+      "gamecode": "hun2b_136263",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-12",
+      "opponent": "Budapesti Bikák",
+      "home": false,
+      "result": "W",
+      "our_score": 78,
+      "their_score": 69,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 15,
+        "mid_m": 2,
+        "three_m": 11,
+        "dunk_m": 0,
+        "ft": 8,
+        "close_x": 7,
+        "mid_x": 4,
+        "three_x": 15,
+        "dunk_x": 0,
+        "tov": 16,
+        "fga": 64,
+        "fta": 13,
+        "oreb": 13,
+        "tov_total": 16
       }
     }
   ]

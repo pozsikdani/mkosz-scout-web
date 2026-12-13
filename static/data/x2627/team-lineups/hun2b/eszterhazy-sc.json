@@ -1,8 +1,144 @@
 {
   "team": "Eszterházy SC",
   "season": "x2627",
-  "match_count": 10,
+  "match_count": 11,
   "matches": [
+    {
+      "gamecode": "hun2b_136265",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-12",
+      "opponent": "SMTPlus-Nagykőrösi Sólymok KE",
+      "home": true,
+      "result": "L",
+      "our_score": 66,
+      "their_score": 74,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Cvijin Patrik",
+          "jersey": 10,
+          "minutes": 40,
+          "points": 18,
+          "reb": 10,
+          "ast": 2,
+          "photo_filename": "eszterhazy-sc-cvijin-patrik.jpg",
+          "position": "3",
+          "subs": [
+            {
+              "name": "Kiss Kolos",
+              "jersey": 16,
+              "minutes": 36,
+              "count": 1,
+              "photo_filename": "eszterhazy-sc-kiss-kolos.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Gazibegovic Vanja",
+          "jersey": 14,
+          "minutes": 40,
+          "points": 21,
+          "reb": 18,
+          "ast": 1,
+          "photo_filename": "eszterhazy-sc-gazibegovic-vanja.jpg",
+          "position": "5",
+          "subs": []
+        },
+        {
+          "name": "Kiss Kolos",
+          "jersey": 16,
+          "minutes": 36,
+          "points": 16,
+          "reb": 4,
+          "ast": 4,
+          "photo_filename": "eszterhazy-sc-kiss-kolos.jpg",
+          "position": "2",
+          "subs": [
+            {
+              "name": "Molnár Bálint",
+              "jersey": 8,
+              "minutes": 16,
+              "count": 3,
+              "photo_filename": "eszterhazy-sc-molnar-balint.jpg"
+            },
+            {
+              "name": "Bolla Norbert Tamás",
+              "jersey": null,
+              "minutes": 19,
+              "count": 1,
+              "photo_filename": "eszterhazy-sc-bolla-norbert-tamas.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Molnár Bálint",
+          "jersey": 8,
+          "minutes": 16,
+          "points": 0,
+          "reb": 1,
+          "ast": 2,
+          "photo_filename": "eszterhazy-sc-molnar-balint.jpg",
+          "position": "2-3",
+          "subs": [
+            {
+              "name": "Kerekes Hunor Ákos",
+              "jersey": 33,
+              "minutes": 18,
+              "count": 3,
+              "photo_filename": "eszterhazy-sc-kerekes-hunor-akos.jpg"
+            },
+            {
+              "name": "Bolla Norbert Tamás",
+              "jersey": null,
+              "minutes": 19,
+              "count": 1,
+              "photo_filename": "eszterhazy-sc-bolla-norbert-tamas.jpg"
+            },
+            {
+              "name": "Német Ákos",
+              "jersey": 1,
+              "minutes": 31,
+              "count": 1,
+              "photo_filename": "eszterhazy-sc-nemet-akos.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Német Ákos",
+          "jersey": 1,
+          "minutes": 31,
+          "points": 6,
+          "reb": 5,
+          "ast": 6,
+          "photo_filename": "eszterhazy-sc-nemet-akos.jpg",
+          "position": "1",
+          "subs": [
+            {
+              "name": "Bolla Norbert Tamás",
+              "jersey": null,
+              "minutes": 19,
+              "count": 2,
+              "photo_filename": "eszterhazy-sc-bolla-norbert-tamas.jpg"
+            },
+            {
+              "name": "Kiss Kolos",
+              "jersey": 16,
+              "minutes": 36,
+              "count": 1,
+              "photo_filename": "eszterhazy-sc-kiss-kolos.jpg"
+            },
+            {
+              "name": "Molnár Bálint",
+              "jersey": 8,
+              "minutes": 16,
+              "count": 1,
+              "photo_filename": "eszterhazy-sc-molnar-balint.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2b_136251",
       "comp_code": "hun2b",

@@ -342,10 +342,27 @@
       "time": "16:00",
       "home": false,
       "opponent": "Eszterházy SC",
-      "our_score": null,
-      "their_score": null,
-      "result": null,
-      "quarter_scores": null,
+      "our_score": 74,
+      "their_score": 66,
+      "result": "W",
+      "quarter_scores": [
+        {
+          "our": 18,
+          "their": 29
+        },
+        {
+          "our": 22,
+          "their": 16
+        },
+        {
+          "our": 17,
+          "their": 13
+        },
+        {
+          "our": 17,
+          "their": 8
+        }
+      ],
       "has_scoresheet": false,
       "has_pbp": true
     },

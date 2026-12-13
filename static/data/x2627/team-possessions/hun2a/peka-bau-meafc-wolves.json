@@ -1,7 +1,7 @@
 {
   "team": "Peka Bau-MEAFC Wolves",
   "season": "x2627",
-  "match_count": 10,
+  "match_count": 11,
   "matches": [
     {
       "gamecode": "hun2a_135737",
@@ -281,6 +281,34 @@
         "fta": 30,
         "oreb": 13,
         "tov_total": 11
+      }
+    },
+    {
+      "gamecode": "hun2a_135895",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-13",
+      "opponent": "Salgótarjáni KSE",
+      "home": true,
+      "result": "W",
+      "our_score": 118,
+      "their_score": 89,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 24,
+        "mid_m": 3,
+        "three_m": 13,
+        "dunk_m": 1,
+        "ft": 16,
+        "close_x": 11,
+        "mid_x": 5,
+        "three_x": 10,
+        "dunk_x": 0,
+        "tov": 8,
+        "fga": 85,
+        "fta": 31,
+        "oreb": 21,
+        "tov_total": 8
       }
     }
   ]

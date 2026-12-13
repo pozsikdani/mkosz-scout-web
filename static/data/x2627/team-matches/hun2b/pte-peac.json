@@ -342,10 +342,27 @@
       "time": "17:00",
       "home": false,
       "opponent": "Foody-BasketBaja",
-      "our_score": null,
-      "their_score": null,
-      "result": null,
-      "quarter_scores": null,
+      "our_score": 76,
+      "their_score": 84,
+      "result": "L",
+      "quarter_scores": [
+        {
+          "our": 17,
+          "their": 20
+        },
+        {
+          "our": 12,
+          "their": 25
+        },
+        {
+          "our": 24,
+          "their": 19
+        },
+        {
+          "our": 23,
+          "their": 20
+        }
+      ],
       "has_scoresheet": false,
       "has_pbp": true
     },

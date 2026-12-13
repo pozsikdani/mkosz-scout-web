@@ -1,8 +1,159 @@
 {
   "team": "Salgótarjáni KSE",
   "season": "x2627",
-  "match_count": 10,
+  "match_count": 11,
   "matches": [
+    {
+      "gamecode": "hun2a_135895",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-13",
+      "opponent": "Peka Bau-MEAFC Wolves",
+      "home": false,
+      "result": "L",
+      "our_score": 89,
+      "their_score": 118,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Cserényi Marcell",
+          "jersey": 4,
+          "minutes": 24,
+          "points": 12,
+          "reb": 7,
+          "ast": 2,
+          "photo_filename": "salgotarjani-kse-cserenyi-marcell.jpg",
+          "position": "3-4",
+          "subs": [
+            {
+              "name": "Balázs Márton József",
+              "jersey": 21,
+              "minutes": 15,
+              "count": 2,
+              "photo_filename": "salgotarjani-kse-balazs-marton-jozsef.jpg"
+            },
+            {
+              "name": "Cserényi Martin",
+              "jersey": 1,
+              "minutes": 0,
+              "count": 1,
+              "photo_filename": "salgotarjani-kse-cserenyi-martin.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Fekete Viktor Norbert",
+          "jersey": 7,
+          "minutes": 27,
+          "points": 9,
+          "reb": 4,
+          "ast": 4,
+          "photo_filename": "salgotarjani-kse-fekete-viktor-norbert.jpg",
+          "position": "2-3",
+          "subs": [
+            {
+              "name": "Boka-Magó Áron István",
+              "jersey": null,
+              "minutes": 23,
+              "count": 1,
+              "photo_filename": "salgotarjani-kse-boka-mago-aron-istvan.jpg"
+            },
+            {
+              "name": "Nagy Ádám Béla",
+              "jersey": 41,
+              "minutes": 7,
+              "count": 1,
+              "photo_filename": "salgotarjani-kse-nagy-adam-bela.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Ihor Serheiev",
+          "jersey": 34,
+          "minutes": 29,
+          "points": 24,
+          "reb": 6,
+          "ast": 2,
+          "photo_filename": "salgotarjani-kse-ihor-serheiev.jpg",
+          "position": "5",
+          "subs": [
+            {
+              "name": "Nagy Ádám Béla",
+              "jersey": 41,
+              "minutes": 7,
+              "count": 2,
+              "photo_filename": "salgotarjani-kse-nagy-adam-bela.jpg"
+            },
+            {
+              "name": "Osztoics Milán",
+              "jersey": 9,
+              "minutes": 0,
+              "count": 1,
+              "photo_filename": "salgotarjani-kse-osztoics-milan.jpg"
+            },
+            {
+              "name": "Boka-Magó Áron István",
+              "jersey": null,
+              "minutes": 23,
+              "count": 1,
+              "photo_filename": "salgotarjani-kse-boka-mago-aron-istvan.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Mucza Tamás",
+          "jersey": 13,
+          "minutes": 27,
+          "points": 11,
+          "reb": 3,
+          "ast": 2,
+          "photo_filename": "salgotarjani-kse-mucza-tamas.jpg",
+          "position": "2-3",
+          "subs": [
+            {
+              "name": "Kámán Bálint",
+              "jersey": 6,
+              "minutes": 21,
+              "count": 2,
+              "photo_filename": "salgotarjani-kse-kaman-balint.jpg"
+            },
+            {
+              "name": "Fekete Viktor Norbert",
+              "jersey": 7,
+              "minutes": 27,
+              "count": 2,
+              "photo_filename": "salgotarjani-kse-fekete-viktor-norbert.jpg"
+            },
+            {
+              "name": "Cserényi Martin",
+              "jersey": 1,
+              "minutes": 0,
+              "count": 1,
+              "photo_filename": "salgotarjani-kse-cserenyi-martin.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Takács Dániel",
+          "jersey": 11,
+          "minutes": 26,
+          "points": 4,
+          "reb": 1,
+          "ast": 3,
+          "photo_filename": "salgotarjani-kse-takacs-daniel.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Mucza Tamás",
+              "jersey": 13,
+              "minutes": 27,
+              "count": 3,
+              "photo_filename": "salgotarjani-kse-mucza-tamas.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2a_135879",
       "comp_code": "hun2a",

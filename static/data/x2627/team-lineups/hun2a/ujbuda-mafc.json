@@ -1,8 +1,159 @@
 {
   "team": "Újbuda MAFC",
   "season": "x2627",
-  "match_count": 10,
+  "match_count": 11,
   "matches": [
+    {
+      "gamecode": "hun2a_135893",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-13",
+      "opponent": "TF-BP",
+      "home": false,
+      "result": "W",
+      "our_score": 95,
+      "their_score": 82,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Dávid Benjámin",
+          "jersey": 4,
+          "minutes": 28,
+          "points": 15,
+          "reb": 2,
+          "ast": 2,
+          "photo_filename": "ujbuda-mafc-david-benjamin.jpg",
+          "position": "2-3",
+          "subs": [
+            {
+              "name": "Kovács Levente Hetény",
+              "jersey": 7,
+              "minutes": 29,
+              "count": 1,
+              "photo_filename": "ujbuda-mafc-kovacs-levente-heteny.jpg"
+            },
+            {
+              "name": "Polgárdy Ádám",
+              "jersey": 1,
+              "minutes": 34,
+              "count": 1,
+              "photo_filename": "ujbuda-mafc-polgardy-adam.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Kovács Levente Hetény",
+          "jersey": 7,
+          "minutes": 29,
+          "points": 16,
+          "reb": 7,
+          "ast": 7,
+          "photo_filename": "ujbuda-mafc-kovacs-levente-heteny.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Molnár Tamás",
+              "jersey": 18,
+              "minutes": 28,
+              "count": 2,
+              "photo_filename": "ujbuda-mafc-molnar-tamas.jpg"
+            },
+            {
+              "name": "Pintér Dávid",
+              "jersey": 24,
+              "minutes": 26,
+              "count": 1,
+              "photo_filename": "ujbuda-mafc-pinter-david.jpg"
+            },
+            {
+              "name": "Dávid Benjámin",
+              "jersey": 4,
+              "minutes": 28,
+              "count": 1,
+              "photo_filename": "ujbuda-mafc-david-benjamin.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Molnár Tamás",
+          "jersey": 18,
+          "minutes": 28,
+          "points": 17,
+          "reb": 1,
+          "ast": 0,
+          "photo_filename": "ujbuda-mafc-molnar-tamas.jpg",
+          "position": "2-3",
+          "subs": [
+            {
+              "name": "Balázs Barnabás",
+              "jersey": 14,
+              "minutes": 8,
+              "count": 1,
+              "photo_filename": "ujbuda-mafc-balazs-barnabas.jpg"
+            },
+            {
+              "name": "Kovács Levente Hetény",
+              "jersey": 7,
+              "minutes": 29,
+              "count": 1,
+              "photo_filename": "ujbuda-mafc-kovacs-levente-heteny.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Polgárdy Ádám",
+          "jersey": 1,
+          "minutes": 34,
+          "points": 7,
+          "reb": 5,
+          "ast": 7,
+          "photo_filename": "ujbuda-mafc-polgardy-adam.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Viola Dávid Zsolt",
+              "jersey": 51,
+              "minutes": 12,
+              "count": 2,
+              "photo_filename": "ujbuda-mafc-viola-david-zsolt.jpg"
+            },
+            {
+              "name": "Pápai Máté Barnabás",
+              "jersey": 27,
+              "minutes": 35,
+              "count": 1,
+              "photo_filename": "ujbuda-mafc-papai-mate-barnabas.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Pápai Máté Barnabás",
+          "jersey": 27,
+          "minutes": 35,
+          "points": 22,
+          "reb": 13,
+          "ast": 3,
+          "photo_filename": "ujbuda-mafc-papai-mate-barnabas.jpg",
+          "position": "5",
+          "subs": [
+            {
+              "name": "Kovács Levente Hetény",
+              "jersey": 7,
+              "minutes": 29,
+              "count": 2,
+              "photo_filename": "ujbuda-mafc-kovacs-levente-heteny.jpg"
+            },
+            {
+              "name": "Balázs Barnabás",
+              "jersey": 14,
+              "minutes": 8,
+              "count": 2,
+              "photo_filename": "ujbuda-mafc-balazs-barnabas.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2a_135877",
       "comp_code": "hun2a",

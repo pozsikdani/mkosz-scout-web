@@ -1,8 +1,145 @@
 {
   "team": "Békéscsabai KK",
   "season": "x2627",
-  "match_count": 10,
+  "match_count": 11,
   "matches": [
+    {
+      "gamecode": "hun2b_136259",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-12",
+      "opponent": "NEOsport Kozármisleny SE",
+      "home": true,
+      "result": "W",
+      "our_score": 81,
+      "their_score": 77,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Balikó György",
+          "jersey": null,
+          "minutes": 29,
+          "points": 2,
+          "reb": 3,
+          "ast": 1,
+          "photo_filename": "bekescsabai-kk-baliko-gyorgy.jpg",
+          "position": "2-3",
+          "subs": [
+            {
+              "name": "Kurtucz Ferenc Krisztián",
+              "jersey": null,
+              "minutes": 16,
+              "count": 2,
+              "photo_filename": "bekescsabai-kk-kurtucz-ferenc-krisztian.jpg"
+            },
+            {
+              "name": "Turán Simon",
+              "jersey": null,
+              "minutes": 18,
+              "count": 1,
+              "photo_filename": "bekescsabai-kk-turan-simon.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Balog Gábor",
+          "jersey": 9,
+          "minutes": 31,
+          "points": 16,
+          "reb": 5,
+          "ast": 2,
+          "photo_filename": "bekescsabai-kk-balog-gabor.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Vágvölgyi Ákos",
+              "jersey": 3,
+              "minutes": 38,
+              "count": 1,
+              "photo_filename": "bekescsabai-kk-vagvolgyi-akos.jpg"
+            },
+            {
+              "name": "Turán Simon",
+              "jersey": null,
+              "minutes": 18,
+              "count": 1,
+              "photo_filename": "bekescsabai-kk-turan-simon.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Hajdu Márton",
+          "jersey": 6,
+          "minutes": 31,
+          "points": 10,
+          "reb": 16,
+          "ast": 1,
+          "photo_filename": "bekescsabai-kk-hajdu-marton.jpg",
+          "position": "4-5",
+          "subs": [
+            {
+              "name": "Kurtucz Ferenc Krisztián",
+              "jersey": null,
+              "minutes": 16,
+              "count": 2,
+              "photo_filename": "bekescsabai-kk-kurtucz-ferenc-krisztian.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Horváth Ákos",
+          "jersey": 10,
+          "minutes": 32,
+          "points": 18,
+          "reb": 5,
+          "ast": 4,
+          "photo_filename": "bekescsabai-kk-horvath-akos.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Botta-Dukát Károly",
+              "jersey": 11,
+              "minutes": 5,
+              "count": 1,
+              "photo_filename": "bekescsabai-kk-botta-dukat-karoly.jpg"
+            },
+            {
+              "name": "Turán Simon",
+              "jersey": null,
+              "minutes": 18,
+              "count": 1,
+              "photo_filename": "bekescsabai-kk-turan-simon.jpg"
+            },
+            {
+              "name": "Balog Gábor",
+              "jersey": 9,
+              "minutes": 31,
+              "count": 1,
+              "photo_filename": "bekescsabai-kk-balog-gabor.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Vágvölgyi Ákos",
+          "jersey": 3,
+          "minutes": 38,
+          "points": 22,
+          "reb": 9,
+          "ast": 1,
+          "photo_filename": "bekescsabai-kk-vagvolgyi-akos.jpg",
+          "position": "1-4",
+          "subs": [
+            {
+              "name": "Hajdu Márton",
+              "jersey": 6,
+              "minutes": 31,
+              "count": 1,
+              "photo_filename": "bekescsabai-kk-hajdu-marton.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2b_136247",
       "comp_code": "hun2b",

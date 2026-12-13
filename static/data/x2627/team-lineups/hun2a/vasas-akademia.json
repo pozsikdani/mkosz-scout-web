@@ -1,8 +1,159 @@
 {
   "team": "Vasas Akadémia",
   "season": "x2627",
-  "match_count": 10,
+  "match_count": 11,
   "matches": [
+    {
+      "gamecode": "hun2a_135899",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-13",
+      "opponent": "Jászberényi KSE",
+      "home": false,
+      "result": "L",
+      "our_score": 68,
+      "their_score": 71,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Erdős Artúr",
+          "jersey": 19,
+          "minutes": 25,
+          "points": 12,
+          "reb": 10,
+          "ast": 1,
+          "photo_filename": "vasas-akademia-erdos-artur.jpg",
+          "position": "4-5",
+          "subs": [
+            {
+              "name": "Temesvári Marcell Zoltán",
+              "jersey": 24,
+              "minutes": 15,
+              "count": 4,
+              "photo_filename": "vasas-akademia-temesvari-marcell-zoltan.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Makkos Dávid",
+          "jersey": 3,
+          "minutes": 30,
+          "points": 8,
+          "reb": 3,
+          "ast": 6,
+          "photo_filename": "vasas-akademia-makkos-david.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Kis Botond",
+              "jersey": 25,
+              "minutes": 12,
+              "count": 2,
+              "photo_filename": "vasas-akademia-kis-botond.jpg"
+            },
+            {
+              "name": "Farkas Attila",
+              "jersey": 9,
+              "minutes": 21,
+              "count": 1,
+              "photo_filename": "vasas-akademia-farkas-attila.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Pleesz Ádám",
+          "jersey": 20,
+          "minutes": 31,
+          "points": 8,
+          "reb": 3,
+          "ast": 0,
+          "photo_filename": "vasas-akademia-pleesz-adam.jpg",
+          "position": "3-4",
+          "subs": [
+            {
+              "name": "Plézer Gábor",
+              "jersey": 8,
+              "minutes": 26,
+              "count": 1,
+              "photo_filename": "vasas-akademia-plezer-gabor.jpg"
+            },
+            {
+              "name": "Farkas Attila",
+              "jersey": 9,
+              "minutes": 21,
+              "count": 1,
+              "photo_filename": "vasas-akademia-farkas-attila.jpg"
+            },
+            {
+              "name": "Kis Botond",
+              "jersey": 25,
+              "minutes": 12,
+              "count": 1,
+              "photo_filename": "vasas-akademia-kis-botond.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Plézer Gábor",
+          "jersey": 8,
+          "minutes": 26,
+          "points": 5,
+          "reb": 1,
+          "ast": 0,
+          "photo_filename": "vasas-akademia-plezer-gabor.jpg",
+          "position": "3",
+          "subs": [
+            {
+              "name": "Farkas Attila",
+              "jersey": 9,
+              "minutes": 21,
+              "count": 2,
+              "photo_filename": "vasas-akademia-farkas-attila.jpg"
+            },
+            {
+              "name": "Pichovszky Bertalan",
+              "jersey": 2,
+              "minutes": 4,
+              "count": 1,
+              "photo_filename": "vasas-akademia-pichovszky-bertalan.jpg"
+            },
+            {
+              "name": "Makkos Dávid",
+              "jersey": 3,
+              "minutes": 30,
+              "count": 1,
+              "photo_filename": "vasas-akademia-makkos-david.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Zöldi Péter András",
+          "jersey": null,
+          "minutes": 36,
+          "points": 21,
+          "reb": 5,
+          "ast": 2,
+          "photo_filename": "vasas-akademia-zoldi-peter-andras.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Makkos Dávid",
+              "jersey": 3,
+              "minutes": 30,
+              "count": 1,
+              "photo_filename": "vasas-akademia-makkos-david.jpg"
+            },
+            {
+              "name": "Kis Botond",
+              "jersey": 25,
+              "minutes": 12,
+              "count": 1,
+              "photo_filename": "vasas-akademia-kis-botond.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2a_135883",
       "comp_code": "hun2a",
