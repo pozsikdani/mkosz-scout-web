@@ -1,10 +1,10 @@
 {
   "season": "x2627",
   "comp": "hun2a",
-  "scraped_at": "2026-12-16T03:05:30+00:00",
+  "scraped_at": "2026-12-16T18:15:12+00:00",
   "team_count": 13,
-  "player_count": 207,
-  "photo_count": 197,
+  "player_count": 208,
+  "photo_count": 198,
   "teams": {
     "zte-kk": {
       "team": "ZTE KK",
@@ -1511,6 +1511,15 @@
       "team_url": "https://mkosz.hu/csapat/x2627/hun2a/9233/vasas-akademia",
       "players": [
         {
+          "name": "Bérces Dániel",
+          "jersey": null,
+          "position": "3-4",
+          "height_cm": 198,
+          "birth_year": 2005,
+          "photo_url": "https://15th.webpont.com/art/player/photo/A780975.png",
+          "photo_filename": "vasas-akademia-berces-daniel.jpg"
+        },
+        {
           "name": "Zöldi Péter András",
           "jersey": null,
           "position": "1-2",
@@ -1760,15 +1769,6 @@
           "photo_filename": "tf-bp-lorincz-boldizsar-zalan.jpg"
         },
         {
-          "name": "Molnár Marcell József",
-          "jersey": null,
-          "position": "1-2",
-          "height_cm": 185,
-          "birth_year": 1994,
-          "photo_url": "https://15th.webpont.com/art/player/photo/A65029.png",
-          "photo_filename": "tf-bp-molnar-marcell-jozsef.jpg"
-        },
-        {
           "name": "Molnár Dániel",
           "jersey": null,
           "position": "1-2",
@@ -1776,6 +1776,15 @@
           "birth_year": 2008,
           "photo_url": "https://15th.webpont.com/art/player/photo/A821517.png",
           "photo_filename": "tf-bp-molnar-daniel.jpg"
+        },
+        {
+          "name": "Molnár Marcell József",
+          "jersey": null,
+          "position": "1-2",
+          "height_cm": 185,
+          "birth_year": 1994,
+          "photo_url": "https://15th.webpont.com/art/player/photo/A65029.png",
+          "photo_filename": "tf-bp-molnar-marcell-jozsef.jpg"
         },
         {
           "name": "Richter Dániel",
