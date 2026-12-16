@@ -1,7 +1,7 @@
 {
   "team": "DEAC U23",
   "season": "x2627",
-  "match_count": 10,
+  "match_count": 11,
   "matches": [
     {
       "gamecode": "hun2a_135745",
@@ -281,6 +281,34 @@
         "fta": 24,
         "oreb": 13,
         "tov_total": 14
+      }
+    },
+    {
+      "gamecode": "hun2a_135901",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-14",
+      "opponent": "PVSK-Panthers",
+      "home": false,
+      "result": "L",
+      "our_score": 90,
+      "their_score": 113,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 20,
+        "mid_m": 1,
+        "three_m": 11,
+        "dunk_m": 0,
+        "ft": 13,
+        "close_x": 14,
+        "mid_x": 3,
+        "three_x": 18,
+        "dunk_x": 0,
+        "tov": 17,
+        "fga": 81,
+        "fta": 31,
+        "oreb": 16,
+        "tov_total": 17
       }
     }
   ]

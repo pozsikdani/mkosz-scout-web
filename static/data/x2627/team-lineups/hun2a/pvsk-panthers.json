@@ -1,8 +1,173 @@
 {
   "team": "PVSK-Panthers",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
+    {
+      "gamecode": "hun2a_135901",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-14",
+      "opponent": "DEAC U23",
+      "home": true,
+      "result": "W",
+      "our_score": 113,
+      "their_score": 90,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Balogh Szilárd",
+          "jersey": 11,
+          "minutes": 23,
+          "points": 11,
+          "reb": 5,
+          "ast": 9,
+          "photo_filename": "pvsk-panthers-balogh-szilard.jpg",
+          "position": "1",
+          "subs": [
+            {
+              "name": "Czermann Máté",
+              "jersey": 2,
+              "minutes": 12,
+              "count": 3,
+              "photo_filename": "pvsk-panthers-czermann-mate.jpg"
+            },
+            {
+              "name": "Arató Gergő",
+              "jersey": 12,
+              "minutes": 9,
+              "count": 1,
+              "photo_filename": "pvsk-panthers-arato-gergo.jpg"
+            },
+            {
+              "name": "Bunos Oleksandr",
+              "jersey": 15,
+              "minutes": 21,
+              "count": 1,
+              "photo_filename": "pvsk-panthers-bunos-oleksandr.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Bunos Oleksandr",
+          "jersey": 15,
+          "minutes": 21,
+          "points": 13,
+          "reb": 6,
+          "ast": 0,
+          "photo_filename": "pvsk-panthers-bunos-oleksandr.jpg",
+          "position": "3",
+          "subs": [
+            {
+              "name": "Aradi Atilla",
+              "jersey": 13,
+              "minutes": 18,
+              "count": 3,
+              "photo_filename": "pvsk-panthers-aradi-atilla.jpg"
+            },
+            {
+              "name": "Kertész Dávid",
+              "jersey": 5,
+              "minutes": 20,
+              "count": 1,
+              "photo_filename": "pvsk-panthers-kertesz-david.jpg"
+            },
+            {
+              "name": "Arató Gergő",
+              "jersey": 12,
+              "minutes": 9,
+              "count": 1,
+              "photo_filename": "pvsk-panthers-arato-gergo.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Csaba György",
+          "jersey": 33,
+          "minutes": 21,
+          "points": 12,
+          "reb": 6,
+          "ast": 1,
+          "photo_filename": "pvsk-panthers-csaba-gyorgy.jpg",
+          "position": "4",
+          "subs": [
+            {
+              "name": "Kertész Dávid",
+              "jersey": 5,
+              "minutes": 20,
+              "count": 2,
+              "photo_filename": "pvsk-panthers-kertesz-david.jpg"
+            },
+            {
+              "name": "Aradi Atilla",
+              "jersey": 13,
+              "minutes": 18,
+              "count": 1,
+              "photo_filename": "pvsk-panthers-aradi-atilla.jpg"
+            },
+            {
+              "name": "Arató Gergő",
+              "jersey": 12,
+              "minutes": 9,
+              "count": 1,
+              "photo_filename": "pvsk-panthers-arato-gergo.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Dordevic Nemanja",
+          "jersey": 3,
+          "minutes": 22,
+          "points": 8,
+          "reb": 8,
+          "ast": 7,
+          "photo_filename": "pvsk-panthers-dordevic-nemanja.jpg",
+          "position": "5",
+          "subs": [
+            {
+              "name": "Werner Viktor",
+              "jersey": 9,
+              "minutes": 17,
+              "count": 4,
+              "photo_filename": "pvsk-panthers-werner-viktor.jpg"
+            },
+            {
+              "name": "Kertész Dávid",
+              "jersey": 5,
+              "minutes": 20,
+              "count": 1,
+              "photo_filename": "pvsk-panthers-kertesz-david.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Molnár Mátyás",
+          "jersey": 27,
+          "minutes": 31,
+          "points": 20,
+          "reb": 3,
+          "ast": 9,
+          "photo_filename": "pvsk-panthers-molnar-matyas.jpg",
+          "position": "2",
+          "subs": [
+            {
+              "name": "Balogh Szilárd",
+              "jersey": 11,
+              "minutes": 23,
+              "count": 3,
+              "photo_filename": "pvsk-panthers-balogh-szilard.jpg"
+            },
+            {
+              "name": "Kertész Dávid",
+              "jersey": 5,
+              "minutes": 20,
+              "count": 2,
+              "photo_filename": "pvsk-panthers-kertesz-david.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2a_135871",
       "comp_code": "hun2a",
