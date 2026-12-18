@@ -1,7 +1,7 @@
 {
   "team": "HÜBNER Nyíregyháza BS",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
     {
       "gamecode": "hun2a_135741",
@@ -308,6 +308,34 @@
         "fga": 78,
         "fta": 12,
         "oreb": 14,
+        "tov_total": 11
+      }
+    },
+    {
+      "gamecode": "hun2a_135907",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-17",
+      "opponent": "PEKA BAU-MEAFC WOLVES",
+      "home": true,
+      "result": "W",
+      "our_score": 86,
+      "their_score": 79,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 14,
+        "mid_m": 4,
+        "three_m": 12,
+        "dunk_m": 1,
+        "ft": 7,
+        "close_x": 9,
+        "mid_x": 4,
+        "three_x": 19,
+        "dunk_x": 0,
+        "tov": 11,
+        "fga": 73,
+        "fta": 14,
+        "oreb": 11,
         "tov_total": 11
       }
     }

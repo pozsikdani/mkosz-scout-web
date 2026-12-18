@@ -1,8 +1,172 @@
 {
   "team": "HÜBNER Nyíregyháza BS",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
+    {
+      "gamecode": "hun2a_135907",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-17",
+      "opponent": "PEKA BAU-MEAFC WOLVES",
+      "home": true,
+      "result": "W",
+      "our_score": 86,
+      "their_score": 79,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Bazsó Brúnó Tamás",
+          "jersey": 11,
+          "minutes": 33,
+          "points": 8,
+          "reb": 4,
+          "ast": 5,
+          "photo_filename": "hubner-nyiregyhaza-bs-bazso-bruno-tamas.jpg",
+          "position": "3-4",
+          "subs": [
+            {
+              "name": "Végső Bálint",
+              "jersey": 9,
+              "minutes": 16,
+              "count": 1,
+              "photo_filename": "hubner-nyiregyhaza-bs-vegso-balint.jpg"
+            },
+            {
+              "name": "Dailey Maishe Ramel",
+              "jersey": 4,
+              "minutes": 34,
+              "count": 1,
+              "photo_filename": null
+            },
+            {
+              "name": "Németh András",
+              "jersey": 21,
+              "minutes": 20,
+              "count": 1,
+              "photo_filename": "hubner-nyiregyhaza-bs-nemeth-andras.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Dailey Maishe Ramel",
+          "jersey": 4,
+          "minutes": 34,
+          "points": 12,
+          "reb": 5,
+          "ast": 4,
+          "position": "4",
+          "subs": [
+            {
+              "name": "Tóth Patrik Kristóf",
+              "jersey": 6,
+              "minutes": 20,
+              "count": 2,
+              "photo_filename": "hubner-nyiregyhaza-bs-toth-patrik-kristof.jpg"
+            },
+            {
+              "name": "Bazsó Brúnó Tamás",
+              "jersey": 11,
+              "minutes": 33,
+              "count": 1,
+              "photo_filename": "hubner-nyiregyhaza-bs-bazso-bruno-tamas.jpg"
+            },
+            {
+              "name": "Végső Bálint",
+              "jersey": 9,
+              "minutes": 16,
+              "count": 1,
+              "photo_filename": "hubner-nyiregyhaza-bs-vegso-balint.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Kopácsi Ákos",
+          "jersey": 8,
+          "minutes": 27,
+          "points": 12,
+          "reb": 4,
+          "ast": 6,
+          "photo_filename": "hubner-nyiregyhaza-bs-kopacsi-akos.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Németh András",
+              "jersey": 21,
+              "minutes": 20,
+              "count": 2,
+              "photo_filename": "hubner-nyiregyhaza-bs-nemeth-andras.jpg"
+            },
+            {
+              "name": "Végső Bálint",
+              "jersey": 9,
+              "minutes": 16,
+              "count": 2,
+              "photo_filename": "hubner-nyiregyhaza-bs-vegso-balint.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Tóth Patrik Kristóf",
+          "jersey": 6,
+          "minutes": 20,
+          "points": 14,
+          "reb": 4,
+          "ast": 0,
+          "photo_filename": "hubner-nyiregyhaza-bs-toth-patrik-kristof.jpg",
+          "position": "4-5",
+          "subs": [
+            {
+              "name": "Orosi Bálint Gábor",
+              "jersey": 7,
+              "minutes": 11,
+              "count": 2,
+              "photo_filename": "hubner-nyiregyhaza-bs-orosi-balint-gabor.jpg"
+            },
+            {
+              "name": "Németh András",
+              "jersey": 21,
+              "minutes": 20,
+              "count": 2,
+              "photo_filename": "hubner-nyiregyhaza-bs-nemeth-andras.jpg"
+            },
+            {
+              "name": "Goór Dániel",
+              "jersey": 10,
+              "minutes": 18,
+              "count": 1,
+              "photo_filename": "hubner-nyiregyhaza-bs-goor-daniel.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Verebélyi Áron",
+          "jersey": 2,
+          "minutes": 21,
+          "points": 1,
+          "reb": 3,
+          "ast": 1,
+          "photo_filename": "hubner-nyiregyhaza-bs-verebelyi-aron.jpg",
+          "position": "1-2-3",
+          "subs": [
+            {
+              "name": "Goór Dániel",
+              "jersey": 10,
+              "minutes": 18,
+              "count": 3,
+              "photo_filename": "hubner-nyiregyhaza-bs-goor-daniel.jpg"
+            },
+            {
+              "name": "Bazsó Brúnó Tamás",
+              "jersey": 11,
+              "minutes": 33,
+              "count": 1,
+              "photo_filename": "hubner-nyiregyhaza-bs-bazso-bruno-tamas.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2a_135891",
       "comp_code": "hun2a",

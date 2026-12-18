@@ -1,8 +1,144 @@
 {
   "team": "Peka Bau-MEAFC Wolves",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
+    {
+      "gamecode": "hun2a_135907",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-17",
+      "opponent": "HÜBNER NYÍREGYHÁZA BS",
+      "home": false,
+      "result": "L",
+      "our_score": 79,
+      "their_score": 86,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Gadus Bogdán Olivér",
+          "jersey": 5,
+          "minutes": 35,
+          "points": 17,
+          "reb": 8,
+          "ast": 4,
+          "photo_filename": "peka-bau-meafc-wolves-gadus-bogdan-oliver.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Árva-File Balázs",
+              "jersey": 8,
+              "minutes": 18,
+              "count": 1,
+              "photo_filename": "peka-bau-meafc-wolves-arva-file-balazs.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Kelemen Ádám",
+          "jersey": 7,
+          "minutes": 24,
+          "points": 8,
+          "reb": 7,
+          "ast": 1,
+          "photo_filename": "peka-bau-meafc-wolves-kelemen-adam.jpg",
+          "position": "3-4",
+          "subs": [
+            {
+              "name": "Radics Gerzson",
+              "jersey": 4,
+              "minutes": 21,
+              "count": 1,
+              "photo_filename": "peka-bau-meafc-wolves-radics-gerzson.jpg"
+            },
+            {
+              "name": "Ragályi Levente Gergely",
+              "jersey": 77,
+              "minutes": 20,
+              "count": 1,
+              "photo_filename": "peka-bau-meafc-wolves-ragalyi-levente-gergely.jpg"
+            },
+            {
+              "name": "Zalavári Miklós Gábor",
+              "jersey": 21,
+              "minutes": 5,
+              "count": 1,
+              "photo_filename": null
+            }
+          ]
+        },
+        {
+          "name": "Kékesi Kolos",
+          "jersey": 17,
+          "minutes": 35,
+          "points": 12,
+          "reb": 5,
+          "ast": 6,
+          "photo_filename": "peka-bau-meafc-wolves-kekesi-kolos.jpg",
+          "position": "2-1",
+          "subs": [
+            {
+              "name": "Zalavári Miklós Gábor",
+              "jersey": 21,
+              "minutes": 5,
+              "count": 1,
+              "photo_filename": null
+            },
+            {
+              "name": "Radics Gerzson",
+              "jersey": 4,
+              "minutes": 21,
+              "count": 1,
+              "photo_filename": "peka-bau-meafc-wolves-radics-gerzson.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Ragályi Levente Gergely",
+          "jersey": 77,
+          "minutes": 20,
+          "points": 9,
+          "reb": 3,
+          "ast": 1,
+          "photo_filename": "peka-bau-meafc-wolves-ragalyi-levente-gergely.jpg",
+          "position": "5-4",
+          "subs": [
+            {
+              "name": "Meleg Károly Richárd",
+              "jersey": 6,
+              "minutes": 2,
+              "count": 1,
+              "photo_filename": "peka-bau-meafc-wolves-meleg-karoly-richard.jpg"
+            },
+            {
+              "name": "Radics Gerzson",
+              "jersey": 4,
+              "minutes": 21,
+              "count": 1,
+              "photo_filename": "peka-bau-meafc-wolves-radics-gerzson.jpg"
+            },
+            {
+              "name": "Kelemen Ádám",
+              "jersey": 7,
+              "minutes": 24,
+              "count": 1,
+              "photo_filename": "peka-bau-meafc-wolves-kelemen-adam.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Velkey János",
+          "jersey": 13,
+          "minutes": 40,
+          "points": 20,
+          "reb": 8,
+          "ast": 5,
+          "photo_filename": "peka-bau-meafc-wolves-velkey-janos.jpg",
+          "position": "3-2",
+          "subs": []
+        }
+      ]
+    },
     {
       "gamecode": "hun2a_135895",
       "comp_code": "hun2a",
