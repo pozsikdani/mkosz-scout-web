@@ -1,8 +1,737 @@
 {
   "team": "Békéscsabai KK",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
+    {
+      "gamecode": "hun2b_136271",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-18",
+      "opponent": "Vásárhelyi Kosársuli",
+      "home": false,
+      "result": "L",
+      "our_score": 64,
+      "their_score": 84,
+      "has_pbp": true,
+      "starters": [
+        "Balog Gábor",
+        "Hajdu Márton",
+        "Horváth Ákos",
+        "Kurtucz Ferenc Krisztián",
+        "Vágvölgyi Ákos"
+      ],
+      "lineups": [
+        {
+          "players": [
+            "Balog Gábor",
+            "Hajdu Márton",
+            "Horváth Ákos",
+            "Kurtucz Ferenc Krisztián",
+            "Vágvölgyi Ákos"
+          ],
+          "min": 12.0,
+          "pf": 20,
+          "pa": 24,
+          "poss": 17.88,
+          "oposs": 19.32,
+          "is_starter": true,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              2.0,
+              2,
+              5,
+              2.0,
+              2.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              2,
+              1.0,
+              1.0
+            ],
+            [
+              10.0,
+              18,
+              17,
+              14.88,
+              16.32
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Balog Gábor",
+            "Hajdu Márton",
+            "Kurtucz Ferenc Krisztián",
+            "Turán Simon",
+            "Vágvölgyi Ákos"
+          ],
+          "min": 7.0,
+          "pf": 18,
+          "pa": 14,
+          "poss": 15.2,
+          "oposs": 13.76,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              0,
+              0,
+              2.0,
+              2.0
+            ],
+            [
+              6.0,
+              18,
+              14,
+              13.2,
+              11.76
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Balikó György",
+            "Hajdu Márton",
+            "Horváth Ákos",
+            "Turán Simon",
+            "Vágvölgyi Ákos"
+          ],
+          "min": 3.0,
+          "pf": 2,
+          "pa": 4,
+          "poss": 6.76,
+          "oposs": 4.88,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              3.0,
+              2,
+              4,
+              6.76,
+              4.88
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Hajdu Márton",
+            "Horváth Ákos",
+            "Kurtucz Ferenc Krisztián",
+            "Turán Simon",
+            "Vágvölgyi Ákos"
+          ],
+          "min": 3.0,
+          "pf": 2,
+          "pa": 8,
+          "poss": 4.0,
+          "oposs": 3.88,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              3.0,
+              2,
+              8,
+              4.0,
+              3.88
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Balikó György",
+            "Balog Gábor",
+            "Hajdu Márton",
+            "Turán Simon",
+            "Vágvölgyi Ákos"
+          ],
+          "min": 3.0,
+          "pf": 4,
+          "pa": 8,
+          "poss": 7.0,
+          "oposs": 8.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              2.0,
+              2,
+              6,
+              4.0,
+              4.0
+            ],
+            [
+              1.0,
+              2,
+              2,
+              3.0,
+              4.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Balikó György",
+            "Hajdu Márton",
+            "Horváth Ákos",
+            "Kohári Kristóf",
+            "Vágvölgyi Ákos"
+          ],
+          "min": 3.0,
+          "pf": 9,
+          "pa": 7,
+          "poss": 7.76,
+          "oposs": 8.0,
+          "is_starter": false,
+          "opp": [
+            [
+              3.0,
+              8,
+              5,
+              5.88,
+              7.0
+            ],
+            [
+              0.0,
+              1,
+              2,
+              1.88,
+              1.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Balog Gábor",
+            "Hajdu Márton",
+            "Horváth Ákos",
+            "Kohári Kristóf",
+            "Kurtucz Ferenc Krisztián"
+          ],
+          "min": 2.0,
+          "pf": 0,
+          "pa": 4,
+          "poss": 3.0,
+          "oposs": 3.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              2.0,
+              0,
+              4,
+              3.0,
+              3.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Balog Gábor",
+            "Horváth Ákos",
+            "Kurtucz Ferenc Krisztián",
+            "Turán Simon",
+            "Vágvölgyi Ákos"
+          ],
+          "min": 2.0,
+          "pf": 3,
+          "pa": 7,
+          "poss": 3.88,
+          "oposs": 3.88,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              2.0,
+              3,
+              7,
+              3.88,
+              3.88
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Balikó György",
+            "Balog Gábor",
+            "Hajdu Márton",
+            "Kohári Kristóf",
+            "Vágvölgyi Ákos"
+          ],
+          "min": 2.0,
+          "pf": 3,
+          "pa": 3,
+          "poss": 2.76,
+          "oposs": 4.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              2.0,
+              3,
+              3,
+              2.76,
+              4.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Balikó György",
+            "Balog Gábor",
+            "Hajdu Márton",
+            "Horváth Ákos",
+            "Turán Simon"
+          ],
+          "min": 1.0,
+          "pf": 3,
+          "pa": 3,
+          "poss": 2.0,
+          "oposs": 2.88,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              3,
+              3,
+              2.0,
+              2.88
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Balog Gábor",
+            "Hajdu Márton",
+            "Horváth Ákos",
+            "Kohári Kristóf",
+            "Vágvölgyi Ákos"
+          ],
+          "min": 1.0,
+          "pf": 0,
+          "pa": 2,
+          "poss": 0.0,
+          "oposs": 1.88,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              2,
+              0.0,
+              0.88
+            ],
+            [
+              1.0,
+              0,
+              0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Balikó György",
+            "Balog Gábor",
+            "Kurtucz Ferenc Krisztián",
+            "Turán Simon",
+            "Vágvölgyi Ákos"
+          ],
+          "min": 1.0,
+          "pf": 0,
+          "pa": 0,
+          "poss": 2.0,
+          "oposs": 1.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              0,
+              0,
+              2.0,
+              1.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2b_136259",
       "comp_code": "hun2b",

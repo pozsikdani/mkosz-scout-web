@@ -1,8 +1,158 @@
 {
   "team": "DH BASKET",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
+    {
+      "gamecode": "hun2b_136273",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-18",
+      "opponent": "PTE-PEAC",
+      "home": true,
+      "result": "W",
+      "our_score": 108,
+      "their_score": 73,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Herendic Dominik",
+          "jersey": null,
+          "minutes": 18,
+          "points": 6,
+          "reb": 5,
+          "ast": 2,
+          "photo_filename": "dh-basket-herendic-dominik.jpg",
+          "position": "1-3",
+          "subs": [
+            {
+              "name": "Simonics Olivér Márk",
+              "jersey": 88,
+              "minutes": 17,
+              "count": 1,
+              "photo_filename": "dh-basket-simonics-oliver-mark.jpg"
+            },
+            {
+              "name": "Pafféri Csaba",
+              "jersey": null,
+              "minutes": 24,
+              "count": 1,
+              "photo_filename": null
+            }
+          ]
+        },
+        {
+          "name": "Olasz Ádám Zsolt",
+          "jersey": 34,
+          "minutes": 32,
+          "points": 16,
+          "reb": 20,
+          "ast": 10,
+          "photo_filename": "dh-basket-olasz-adam-zsolt.jpg",
+          "position": "5",
+          "subs": [
+            {
+              "name": "Gazdag Áron Bendegúz",
+              "jersey": 22,
+              "minutes": 8,
+              "count": 2,
+              "photo_filename": "dh-basket-gazdag-aron-bendeguz.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Pafféri Csaba",
+          "jersey": null,
+          "minutes": 24,
+          "points": 10,
+          "reb": 2,
+          "ast": 2,
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Tóth Barnabás",
+              "jersey": 15,
+              "minutes": 24,
+              "count": 1,
+              "photo_filename": "dh-basket-toth-barnabas.jpg"
+            },
+            {
+              "name": "Takács Levente",
+              "jersey": 55,
+              "minutes": 4,
+              "count": 1,
+              "photo_filename": "dh-basket-takacs-levente.jpg"
+            },
+            {
+              "name": "Pafféri Péter",
+              "jersey": 2,
+              "minutes": 27,
+              "count": 1,
+              "photo_filename": "dh-basket-pafferi-peter.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Pafféri Péter",
+          "jersey": 2,
+          "minutes": 27,
+          "points": 13,
+          "reb": 7,
+          "ast": 2,
+          "photo_filename": "dh-basket-pafferi-peter.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Váits Olivér",
+              "jersey": 77,
+              "minutes": 29,
+              "count": 2,
+              "photo_filename": "dh-basket-vaits-oliver.jpg"
+            },
+            {
+              "name": "Hajdu Gergely",
+              "jersey": 9,
+              "minutes": 4,
+              "count": 1,
+              "photo_filename": "dh-basket-hajdu-gergely.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Váits Olivér",
+          "jersey": 77,
+          "minutes": 29,
+          "points": 24,
+          "reb": 8,
+          "ast": 4,
+          "photo_filename": "dh-basket-vaits-oliver.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Farkas Balázs Dániel",
+              "jersey": 5,
+              "minutes": 13,
+              "count": 1,
+              "photo_filename": "dh-basket-farkas-balazs-daniel.jpg"
+            },
+            {
+              "name": "Pafféri Péter",
+              "jersey": 2,
+              "minutes": 27,
+              "count": 1,
+              "photo_filename": "dh-basket-pafferi-peter.jpg"
+            },
+            {
+              "name": "Takács Levente",
+              "jersey": 55,
+              "minutes": 4,
+              "count": 1,
+              "photo_filename": "dh-basket-takacs-levente.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2b_136261",
       "comp_code": "hun2b",

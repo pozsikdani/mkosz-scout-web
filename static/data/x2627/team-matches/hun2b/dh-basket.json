@@ -367,10 +367,27 @@
       "time": "18:00",
       "home": true,
       "opponent": "PTE-PEAC",
-      "our_score": null,
-      "their_score": null,
-      "result": null,
-      "quarter_scores": null,
+      "our_score": 108,
+      "their_score": 73,
+      "result": "W",
+      "quarter_scores": [
+        {
+          "our": 21,
+          "their": 22
+        },
+        {
+          "our": 18,
+          "their": 24
+        },
+        {
+          "our": 34,
+          "their": 9
+        },
+        {
+          "our": 35,
+          "their": 18
+        }
+      ],
       "has_scoresheet": false,
       "has_pbp": true
     },

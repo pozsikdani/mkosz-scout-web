@@ -1,7 +1,7 @@
 {
   "team": "Békéscsabai KK",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
     {
       "gamecode": "hun2b_136101",
@@ -309,6 +309,34 @@
         "fta": 16,
         "oreb": 8,
         "tov_total": 11
+      }
+    },
+    {
+      "gamecode": "hun2b_136271",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-18",
+      "opponent": "Vásárhelyi Kosársuli",
+      "home": false,
+      "result": "L",
+      "our_score": 64,
+      "their_score": 84,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 7,
+        "mid_m": 6,
+        "three_m": 8,
+        "dunk_m": 1,
+        "ft": 11,
+        "close_x": 8,
+        "mid_x": 5,
+        "three_x": 14,
+        "dunk_x": 0,
+        "tov": 14,
+        "fga": 55,
+        "fta": 21,
+        "oreb": 6,
+        "tov_total": 14
       }
     }
   ]

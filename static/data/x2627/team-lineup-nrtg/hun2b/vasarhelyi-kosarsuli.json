@@ -1,8 +1,678 @@
 {
   "team": "Vásárhelyi Kosársuli",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
+    {
+      "gamecode": "hun2b_136271",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-18",
+      "opponent": "Békéscsabai KK",
+      "home": true,
+      "result": "W",
+      "our_score": 84,
+      "their_score": 64,
+      "has_pbp": true,
+      "starters": [
+        "Anda Dávid",
+        "Bálint Erik",
+        "Kelemen Balázs",
+        "Kruzslicz Alex",
+        "Polányi Kristóf Áron"
+      ],
+      "lineups": [
+        {
+          "players": [
+            "Anda Dávid",
+            "Bálint Erik",
+            "Kelemen Balázs",
+            "Kruzslicz Alex",
+            "Polányi Kristóf Áron"
+          ],
+          "min": 13.0,
+          "pf": 21,
+          "pa": 18,
+          "poss": 20.32,
+          "oposs": 17.88,
+          "is_starter": true,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              3.0,
+              4,
+              0,
+              4.0,
+              3.0
+            ],
+            [
+              10.0,
+              17,
+              18,
+              16.32,
+              14.88
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Anda Dávid",
+            "Bálint Erik",
+            "Kruzslicz Alex",
+            "Polányi Kristóf Áron",
+            "Utasi Zsombor"
+          ],
+          "min": 6.0,
+          "pf": 16,
+          "pa": 18,
+          "poss": 12.76,
+          "oposs": 14.2,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              6.0,
+              14,
+              18,
+              11.76,
+              13.2
+            ],
+            [
+              0.0,
+              2,
+              0,
+              1.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Anda Dávid",
+            "B?sz Richárd",
+            "Bálint Erik",
+            "Kelemen Balázs",
+            "Kruzslicz Alex"
+          ],
+          "min": 4.0,
+          "pf": 10,
+          "pa": 4,
+          "poss": 7.88,
+          "oposs": 7.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              2,
+              2,
+              4.0,
+              3.0
+            ],
+            [
+              3.0,
+              8,
+              2,
+              3.88,
+              4.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "B?sz Richárd",
+            "Bálint Erik",
+            "Polányi Kristóf Áron",
+            "Utasi Gerg?",
+            "Utasi Zsombor"
+          ],
+          "min": 4.0,
+          "pf": 12,
+          "pa": 5,
+          "poss": 4.88,
+          "oposs": 4.88,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              2.0,
+              7,
+              3,
+              2.88,
+              2.88
+            ],
+            [
+              2.0,
+              5,
+              2,
+              2.0,
+              2.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Anda Dávid",
+            "B?sz Richárd",
+            "Kelemen Balázs",
+            "Kruzslicz Alex",
+            "Polányi Kristóf Áron"
+          ],
+          "min": 3.0,
+          "pf": 6,
+          "pa": 2,
+          "poss": 5.76,
+          "oposs": 6.76,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              3.0,
+              4,
+              2,
+              4.88,
+              6.76
+            ],
+            [
+              0.0,
+              2,
+              0,
+              0.88,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "B?sz Richárd",
+            "Bálint Erik",
+            "Polányi Kristóf Áron",
+            "Utasi Zsombor",
+            "Wolf Dominik"
+          ],
+          "min": 3.0,
+          "pf": 3,
+          "pa": 3,
+          "poss": 6.0,
+          "oposs": 5.76,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              3.0,
+              3,
+              3,
+              5.0,
+              4.76
+            ],
+            [
+              0.0,
+              0,
+              0,
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "B?sz Richárd",
+            "Niksic Alexander",
+            "Nánási Patrik",
+            "Utasi Zsombor",
+            "Wolf Dominik"
+          ],
+          "min": 3.0,
+          "pf": 5,
+          "pa": 8,
+          "poss": 7.0,
+          "oposs": 5.88,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              3.0,
+              5,
+              8,
+              7.0,
+              5.88
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "B?sz Richárd",
+            "Bálint Erik",
+            "Kelemen Balázs",
+            "Kruzslicz Alex",
+            "Utasi Zsombor"
+          ],
+          "min": 2.0,
+          "pf": 3,
+          "pa": 3,
+          "poss": 4.88,
+          "oposs": 4.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              3,
+              3,
+              2.88,
+              2.0
+            ],
+            [
+              1.0,
+              0,
+              0,
+              2.0,
+              2.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Anda Dávid",
+            "B?sz Richárd",
+            "Kelemen Balázs",
+            "Polányi Kristóf Áron",
+            "Utasi Gerg?"
+          ],
+          "min": 2.0,
+          "pf": 3,
+          "pa": 2,
+          "poss": 3.0,
+          "oposs": 4.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              2.0,
+              3,
+              2,
+              3.0,
+              4.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "B?sz Richárd",
+            "Bálint Erik",
+            "Kelemen Balázs",
+            "Polányi Kristóf Áron",
+            "Utasi Gerg?"
+          ],
+          "min": 0.0,
+          "pf": 3,
+          "pa": 0,
+          "poss": 1.0,
+          "oposs": 0.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              3,
+              0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "B?sz Richárd",
+            "Niksic Alexander",
+            "Polányi Kristóf Áron",
+            "Utasi Zsombor",
+            "Wolf Dominik"
+          ],
+          "min": 0.0,
+          "pf": 2,
+          "pa": 1,
+          "poss": 1.0,
+          "oposs": 1.88,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              2,
+              1,
+              1.0,
+              1.88
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2b_136255",
       "comp_code": "hun2b",

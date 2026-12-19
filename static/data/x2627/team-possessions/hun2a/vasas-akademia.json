@@ -1,7 +1,7 @@
 {
   "team": "Vasas Akadémia",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
     {
       "gamecode": "hun2a_135759",
@@ -309,6 +309,34 @@
         "fta": 23,
         "oreb": 11,
         "tov_total": 7
+      }
+    },
+    {
+      "gamecode": "hun2a_135915",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-18",
+      "opponent": "DEAC U23",
+      "home": true,
+      "result": "W",
+      "our_score": 82,
+      "their_score": 77,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 23,
+        "mid_m": 1,
+        "three_m": 2,
+        "dunk_m": 5,
+        "ft": 9,
+        "close_x": 18,
+        "mid_x": 3,
+        "three_x": 9,
+        "dunk_x": 0,
+        "tov": 11,
+        "fga": 75,
+        "fta": 21,
+        "oreb": 19,
+        "tov_total": 11
       }
     }
   ]

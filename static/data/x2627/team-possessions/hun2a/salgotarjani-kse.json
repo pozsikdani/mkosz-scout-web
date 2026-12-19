@@ -1,7 +1,7 @@
 {
   "team": "Salgótarjáni KSE",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
     {
       "gamecode": "hun2a_135745",
@@ -309,6 +309,34 @@
         "fta": 23,
         "oreb": 7,
         "tov_total": 13
+      }
+    },
+    {
+      "gamecode": "hun2a_135911",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-18",
+      "opponent": "JÁSZBERÉNYI KSE",
+      "home": true,
+      "result": "W",
+      "our_score": 64,
+      "their_score": 52,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 16,
+        "mid_m": 0,
+        "three_m": 8,
+        "dunk_m": 0,
+        "ft": 7,
+        "close_x": 10,
+        "mid_x": 0,
+        "three_x": 15,
+        "dunk_x": 0,
+        "tov": 15,
+        "fga": 54,
+        "fta": 12,
+        "oreb": 5,
+        "tov_total": 15
       }
     }
   ]

@@ -1,7 +1,7 @@
 {
   "team": "DEAC U23",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
     {
       "gamecode": "hun2a_135745",
@@ -309,6 +309,34 @@
         "fta": 31,
         "oreb": 16,
         "tov_total": 17
+      }
+    },
+    {
+      "gamecode": "hun2a_135915",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-18",
+      "opponent": "VASAS AKADÉMIA",
+      "home": false,
+      "result": "L",
+      "our_score": 77,
+      "their_score": 82,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 13,
+        "mid_m": 4,
+        "three_m": 11,
+        "dunk_m": 0,
+        "ft": 8,
+        "close_x": 10,
+        "mid_x": 0,
+        "three_x": 17,
+        "dunk_x": 0,
+        "tov": 19,
+        "fga": 61,
+        "fta": 12,
+        "oreb": 8,
+        "tov_total": 19
       }
     }
   ]

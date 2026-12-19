@@ -1,8 +1,324 @@
 {
   "team": "Eszterházy SC",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
+    {
+      "gamecode": "hun2b_136277",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-18",
+      "opponent": "TFSE",
+      "home": false,
+      "result": "W",
+      "our_score": 76,
+      "their_score": 67,
+      "has_pbp": true,
+      "starters": [
+        "Cvijin Patrik",
+        "Gazibegovic Vanja",
+        "Kiss Kolos",
+        "Molnár Bálint",
+        "Német Ákos"
+      ],
+      "lineups": [
+        {
+          "players": [
+            "Cvijin Patrik",
+            "Gazibegovic Vanja",
+            "Kiss Kolos",
+            "Molnár Bálint",
+            "Német Ákos"
+          ],
+          "min": 25.0,
+          "pf": 39,
+          "pa": 44,
+          "poss": 41.6,
+          "oposs": 41.4,
+          "is_starter": true,
+          "opp": [
+            [
+              2.0,
+              4,
+              1,
+              4.0,
+              3.88
+            ],
+            [
+              3.0,
+              0,
+              12,
+              6.0,
+              7.0
+            ],
+            [
+              10.0,
+              12,
+              12,
+              13.84,
+              14.64
+            ],
+            [
+              2.0,
+              4,
+              8,
+              4.0,
+              4.0
+            ],
+            [
+              2.0,
+              10,
+              2,
+              5.76,
+              4.88
+            ],
+            [
+              6.0,
+              9,
+              9,
+              8.0,
+              7.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Cvijin Patrik",
+            "Gazibegovic Vanja",
+            "Kerekes Hunor Ákos",
+            "Kiss Kolos",
+            "Német Ákos"
+          ],
+          "min": 10.0,
+          "pf": 16,
+          "pa": 15,
+          "poss": 17.32,
+          "oposs": 15.88,
+          "is_starter": false,
+          "opp": [
+            [
+              3.0,
+              2,
+              1,
+              4.0,
+              4.88
+            ],
+            [
+              1.0,
+              2,
+              0,
+              1.0,
+              1.0
+            ],
+            [
+              3.0,
+              5,
+              6,
+              6.44,
+              4.0
+            ],
+            [
+              3.0,
+              7,
+              8,
+              5.88,
+              6.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Cvijin Patrik",
+            "Gazibegovic Vanja",
+            "Kerekes Hunor Ákos",
+            "Molnár Bálint",
+            "Német Ákos"
+          ],
+          "min": 7.0,
+          "pf": 13,
+          "pa": 6,
+          "poss": 12.88,
+          "oposs": 13.0,
+          "is_starter": false,
+          "opp": [
+            [
+              1.0,
+              0,
+              0,
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              1.0,
+              1.0
+            ],
+            [
+              2.0,
+              6,
+              2,
+              3.0,
+              3.0
+            ],
+            [
+              2.0,
+              2,
+              0,
+              4.0,
+              4.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              2.0,
+              5,
+              4,
+              3.88,
+              4.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Cvijin Patrik",
+            "Kerekes Hunor Ákos",
+            "Kiss Kolos",
+            "Molnár Bálint",
+            "Német Ákos"
+          ],
+          "min": 2.0,
+          "pf": 2,
+          "pa": 0,
+          "poss": 2.0,
+          "oposs": 2.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              2.0,
+              2,
+              0,
+              2.0,
+              2.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Gazibegovic Vanja",
+            "Kerekes Hunor Ákos",
+            "Kiss Kolos",
+            "Molnár Bálint",
+            "Német Ákos"
+          ],
+          "min": 1.0,
+          "pf": 6,
+          "pa": 2,
+          "poss": 3.0,
+          "oposs": 4.0,
+          "is_starter": false,
+          "opp": [
+            [
+              1.0,
+              6,
+              2,
+              3.0,
+              4.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2b_136265",
       "comp_code": "hun2b",

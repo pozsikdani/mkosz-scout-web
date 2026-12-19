@@ -378,12 +378,29 @@
       "date": "2026-12-18",
       "time": "16:00",
       "home": false,
-      "opponent": "Vasas Akadémia",
-      "our_score": null,
-      "their_score": null,
-      "result": null,
-      "quarter_scores": null,
-      "has_scoresheet": false,
+      "opponent": "VASAS AKADÉMIA",
+      "our_score": 77,
+      "their_score": 82,
+      "result": "L",
+      "quarter_scores": [
+        {
+          "our": 13,
+          "their": 25
+        },
+        {
+          "our": 22,
+          "their": 24
+        },
+        {
+          "our": 19,
+          "their": 18
+        },
+        {
+          "our": 23,
+          "their": 15
+        }
+      ],
+      "has_scoresheet": true,
       "has_pbp": true
     },
     {

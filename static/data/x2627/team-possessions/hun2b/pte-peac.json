@@ -1,7 +1,7 @@
 {
   "team": "PTE-PEAC",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
     {
       "gamecode": "hun2b_136107",
@@ -309,6 +309,34 @@
         "fta": 25,
         "oreb": 14,
         "tov_total": 21
+      }
+    },
+    {
+      "gamecode": "hun2b_136273",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-18",
+      "opponent": "DH BASKET",
+      "home": false,
+      "result": "L",
+      "our_score": 73,
+      "their_score": 108,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 21,
+        "mid_m": 0,
+        "three_m": 8,
+        "dunk_m": 0,
+        "ft": 8,
+        "close_x": 7,
+        "mid_x": 9,
+        "three_x": 19,
+        "dunk_x": 0,
+        "tov": 15,
+        "fga": 71,
+        "fta": 14,
+        "oreb": 7,
+        "tov_total": 15
       }
     }
   ]

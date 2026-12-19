@@ -1,8 +1,180 @@
 {
   "team": "DEAC U23",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
+    {
+      "gamecode": "hun2a_135915",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-18",
+      "opponent": "VASAS AKADÉMIA",
+      "home": false,
+      "result": "L",
+      "our_score": 77,
+      "their_score": 82,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Bankó Zoltán Martin",
+          "jersey": 19,
+          "minutes": 33,
+          "points": 26,
+          "reb": 11,
+          "ast": 3,
+          "photo_filename": "deac-u23-banko-zoltan-martin.jpg",
+          "position": "4-5",
+          "subs": [
+            {
+              "name": "Székely Bence",
+              "jersey": 39,
+              "minutes": 22,
+              "count": 1,
+              "photo_filename": "deac-u23-szekely-bence.jpg"
+            },
+            {
+              "name": "Kedvek László",
+              "jersey": 99,
+              "minutes": 17,
+              "count": 1,
+              "photo_filename": "deac-u23-kedvek-laszlo.jpg"
+            },
+            {
+              "name": "Fekete Balázs",
+              "jersey": 30,
+              "minutes": 20,
+              "count": 1,
+              "photo_filename": "deac-u23-fekete-balazs.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Kedvek László",
+          "jersey": 99,
+          "minutes": 17,
+          "points": 0,
+          "reb": 3,
+          "ast": 1,
+          "photo_filename": "deac-u23-kedvek-laszlo.jpg",
+          "position": "4-5",
+          "subs": [
+            {
+              "name": "Vadai Balázs",
+              "jersey": 97,
+              "minutes": 21,
+              "count": 1,
+              "photo_filename": "deac-u23-vadai-balazs.jpg"
+            },
+            {
+              "name": "Szafkó Márk",
+              "jersey": 28,
+              "minutes": 30,
+              "count": 1,
+              "photo_filename": "deac-u23-szafko-mark.jpg"
+            },
+            {
+              "name": "Székely Bence",
+              "jersey": 39,
+              "minutes": 22,
+              "count": 1,
+              "photo_filename": "deac-u23-szekely-bence.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Kiss Tamás",
+          "jersey": 77,
+          "minutes": 12,
+          "points": 9,
+          "reb": 1,
+          "ast": 3,
+          "photo_filename": "deac-u23-kiss-tamas.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Vadai Balázs",
+              "jersey": 97,
+              "minutes": 21,
+              "count": 2,
+              "photo_filename": "deac-u23-vadai-balazs.jpg"
+            },
+            {
+              "name": "Fekete Balázs",
+              "jersey": 30,
+              "minutes": 20,
+              "count": 1,
+              "photo_filename": "deac-u23-fekete-balazs.jpg"
+            },
+            {
+              "name": "Deme Dániel",
+              "jersey": 98,
+              "minutes": 14,
+              "count": 1,
+              "photo_filename": "deac-u23-deme-daniel.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Szafkó Márk",
+          "jersey": 28,
+          "minutes": 30,
+          "points": 17,
+          "reb": 6,
+          "ast": 3,
+          "photo_filename": "deac-u23-szafko-mark.jpg",
+          "position": "2-3",
+          "subs": [
+            {
+              "name": "Deme Dániel",
+              "jersey": 98,
+              "minutes": 14,
+              "count": 2,
+              "photo_filename": "deac-u23-deme-daniel.jpg"
+            },
+            {
+              "name": "Kedvek László",
+              "jersey": 99,
+              "minutes": 17,
+              "count": 1,
+              "photo_filename": "deac-u23-kedvek-laszlo.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Várszegi Ádám",
+          "jersey": 13,
+          "minutes": 28,
+          "points": 10,
+          "reb": 2,
+          "ast": 2,
+          "photo_filename": "deac-u23-varszegi-adam.jpg",
+          "position": "3",
+          "subs": [
+            {
+              "name": "Vadai Balázs",
+              "jersey": 97,
+              "minutes": 21,
+              "count": 2,
+              "photo_filename": "deac-u23-vadai-balazs.jpg"
+            },
+            {
+              "name": "Kedvek László",
+              "jersey": 99,
+              "minutes": 17,
+              "count": 1,
+              "photo_filename": "deac-u23-kedvek-laszlo.jpg"
+            },
+            {
+              "name": "Szafkó Márk",
+              "jersey": 28,
+              "minutes": 30,
+              "count": 1,
+              "photo_filename": "deac-u23-szafko-mark.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2a_135901",
       "comp_code": "hun2a",

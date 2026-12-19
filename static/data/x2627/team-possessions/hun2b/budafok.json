@@ -1,7 +1,7 @@
 {
   "team": "BUDAFOK",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
     {
       "gamecode": "hun2b_136101",
@@ -309,6 +309,34 @@
         "fta": 17,
         "oreb": 11,
         "tov_total": 15
+      }
+    },
+    {
+      "gamecode": "hun2b_136267",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-18",
+      "opponent": "GYKC UNI Győr",
+      "home": false,
+      "result": "W",
+      "our_score": 83,
+      "their_score": 82,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 20,
+        "mid_m": 2,
+        "three_m": 8,
+        "dunk_m": 0,
+        "ft": 12,
+        "close_x": 7,
+        "mid_x": 3,
+        "three_x": 7,
+        "dunk_x": 0,
+        "tov": 24,
+        "fga": 53,
+        "fta": 25,
+        "oreb": 7,
+        "tov_total": 24
       }
     }
   ]

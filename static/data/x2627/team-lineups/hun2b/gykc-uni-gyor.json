@@ -1,8 +1,145 @@
 {
   "team": "GYKC UNI Győr",
   "season": "x2627",
-  "match_count": 10,
+  "match_count": 11,
   "matches": [
+    {
+      "gamecode": "hun2b_136267",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-18",
+      "opponent": "BUDAFOK",
+      "home": true,
+      "result": "L",
+      "our_score": 82,
+      "their_score": 83,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Gadácsi Dávid",
+          "jersey": 6,
+          "minutes": 29,
+          "points": 15,
+          "reb": 1,
+          "ast": 3,
+          "photo_filename": "gykc-uni-gyor-gadacsi-david.jpg",
+          "position": "2",
+          "subs": [
+            {
+              "name": "Rácz Gábor",
+              "jersey": 2,
+              "minutes": 11,
+              "count": 4,
+              "photo_filename": "gykc-uni-gyor-racz-gabor.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Gosztola Gábor Donát",
+          "jersey": 22,
+          "minutes": 11,
+          "points": 5,
+          "reb": 5,
+          "ast": 1,
+          "photo_filename": "gykc-uni-gyor-gosztola-gabor-donat.jpg",
+          "position": "3",
+          "subs": [
+            {
+              "name": "Bakon Csanád",
+              "jersey": 5,
+              "minutes": 14,
+              "count": 3,
+              "photo_filename": "gykc-uni-gyor-bakon-csanad.jpg"
+            },
+            {
+              "name": "Sólyom László",
+              "jersey": 9,
+              "minutes": 23,
+              "count": 1,
+              "photo_filename": "gykc-uni-gyor-solyom-laszlo.jpg"
+            },
+            {
+              "name": "Sövegjártó Ábel György",
+              "jersey": 12,
+              "minutes": 31,
+              "count": 1,
+              "photo_filename": "gykc-uni-gyor-sovegjarto-abel-gyorgy.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Góbi Marcell",
+          "jersey": 10,
+          "minutes": 27,
+          "points": 15,
+          "reb": 4,
+          "ast": 2,
+          "photo_filename": "gykc-uni-gyor-gobi-marcell.jpg",
+          "position": "3-4",
+          "subs": [
+            {
+              "name": "Bakon Csanád",
+              "jersey": 5,
+              "minutes": 14,
+              "count": 1,
+              "photo_filename": "gykc-uni-gyor-bakon-csanad.jpg"
+            },
+            {
+              "name": "Tóth Dániel",
+              "jersey": 5,
+              "minutes": 31,
+              "count": 1,
+              "photo_filename": "gykc-uni-gyor-toth-daniel.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Sövegjártó Ábel György",
+          "jersey": 12,
+          "minutes": 31,
+          "points": 14,
+          "reb": 5,
+          "ast": 7,
+          "photo_filename": "gykc-uni-gyor-sovegjarto-abel-gyorgy.jpg",
+          "position": "3-4",
+          "subs": [
+            {
+              "name": "Gosztola Gábor Donát",
+              "jersey": 22,
+              "minutes": 11,
+              "count": 2,
+              "photo_filename": "gykc-uni-gyor-gosztola-gabor-donat.jpg"
+            },
+            {
+              "name": "Sólyom László",
+              "jersey": 9,
+              "minutes": 23,
+              "count": 2,
+              "photo_filename": "gykc-uni-gyor-solyom-laszlo.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Tóth Dániel",
+          "jersey": 5,
+          "minutes": 31,
+          "points": 6,
+          "reb": 3,
+          "ast": 4,
+          "photo_filename": "gykc-uni-gyor-toth-daniel.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Dani Balázs Dominik",
+              "jersey": 1,
+              "minutes": 9,
+              "count": 3,
+              "photo_filename": "gykc-uni-gyor-dani-balazs-dominik.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2b_136239",
       "comp_code": "hun2b",

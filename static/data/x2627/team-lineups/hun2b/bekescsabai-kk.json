@@ -1,8 +1,166 @@
 {
   "team": "Békéscsabai KK",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
+    {
+      "gamecode": "hun2b_136271",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-18",
+      "opponent": "Vásárhelyi Kosársuli",
+      "home": false,
+      "result": "L",
+      "our_score": 64,
+      "their_score": 84,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Balog Gábor",
+          "jersey": 9,
+          "minutes": 31,
+          "points": 11,
+          "reb": 3,
+          "ast": 4,
+          "photo_filename": "bekescsabai-kk-balog-gabor.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Vágvölgyi Ákos",
+              "jersey": 3,
+              "minutes": 37,
+              "count": 1,
+              "photo_filename": "bekescsabai-kk-vagvolgyi-akos.jpg"
+            },
+            {
+              "name": "Turán Simon",
+              "jersey": null,
+              "minutes": 20,
+              "count": 1,
+              "photo_filename": "bekescsabai-kk-turan-simon.jpg"
+            },
+            {
+              "name": "Horváth Ákos",
+              "jersey": 10,
+              "minutes": 27,
+              "count": 1,
+              "photo_filename": "bekescsabai-kk-horvath-akos.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Hajdu Márton",
+          "jersey": 6,
+          "minutes": 37,
+          "points": 11,
+          "reb": 9,
+          "ast": 2,
+          "photo_filename": "bekescsabai-kk-hajdu-marton.jpg",
+          "position": "4-5",
+          "subs": [
+            {
+              "name": "Turán Simon",
+              "jersey": null,
+              "minutes": 20,
+              "count": 1,
+              "photo_filename": "bekescsabai-kk-turan-simon.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Horváth Ákos",
+          "jersey": 10,
+          "minutes": 27,
+          "points": 10,
+          "reb": 3,
+          "ast": 3,
+          "photo_filename": "bekescsabai-kk-horvath-akos.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Turán Simon",
+              "jersey": null,
+              "minutes": 20,
+              "count": 1,
+              "photo_filename": "bekescsabai-kk-turan-simon.jpg"
+            },
+            {
+              "name": "Vágvölgyi Ákos",
+              "jersey": 3,
+              "minutes": 37,
+              "count": 1,
+              "photo_filename": "bekescsabai-kk-vagvolgyi-akos.jpg"
+            },
+            {
+              "name": "Balog Gábor",
+              "jersey": 9,
+              "minutes": 31,
+              "count": 1,
+              "photo_filename": "bekescsabai-kk-balog-gabor.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Kurtucz Ferenc Krisztián",
+          "jersey": null,
+          "minutes": 27,
+          "points": 4,
+          "reb": 8,
+          "ast": 2,
+          "photo_filename": "bekescsabai-kk-kurtucz-ferenc-krisztian.jpg",
+          "position": "3-4",
+          "subs": [
+            {
+              "name": "Horváth Ákos",
+              "jersey": 10,
+              "minutes": 27,
+              "count": 1,
+              "photo_filename": "bekescsabai-kk-horvath-akos.jpg"
+            },
+            {
+              "name": "Balikó György",
+              "jersey": null,
+              "minutes": 13,
+              "count": 1,
+              "photo_filename": "bekescsabai-kk-baliko-gyorgy.jpg"
+            },
+            {
+              "name": "Hajdu Márton",
+              "jersey": 6,
+              "minutes": 37,
+              "count": 1,
+              "photo_filename": "bekescsabai-kk-hajdu-marton.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Vágvölgyi Ákos",
+          "jersey": 3,
+          "minutes": 37,
+          "points": 22,
+          "reb": 9,
+          "ast": 2,
+          "photo_filename": "bekescsabai-kk-vagvolgyi-akos.jpg",
+          "position": "1-4",
+          "subs": [
+            {
+              "name": "Balikó György",
+              "jersey": null,
+              "minutes": 13,
+              "count": 1,
+              "photo_filename": "bekescsabai-kk-baliko-gyorgy.jpg"
+            },
+            {
+              "name": "Kurtucz Ferenc Krisztián",
+              "jersey": null,
+              "minutes": 27,
+              "count": 1,
+              "photo_filename": "bekescsabai-kk-kurtucz-ferenc-krisztian.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2b_136259",
       "comp_code": "hun2b",

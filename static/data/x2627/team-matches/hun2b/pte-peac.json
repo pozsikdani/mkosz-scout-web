@@ -375,10 +375,27 @@
       "time": "18:00",
       "home": false,
       "opponent": "DH BASKET",
-      "our_score": null,
-      "their_score": null,
-      "result": null,
-      "quarter_scores": null,
+      "our_score": 73,
+      "their_score": 108,
+      "result": "L",
+      "quarter_scores": [
+        {
+          "our": 22,
+          "their": 21
+        },
+        {
+          "our": 24,
+          "their": 18
+        },
+        {
+          "our": 9,
+          "their": 34
+        },
+        {
+          "our": 18,
+          "their": 35
+        }
+      ],
       "has_scoresheet": false,
       "has_pbp": true
     },

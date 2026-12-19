@@ -1,7 +1,7 @@
 {
   "team": "TFSE",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
     {
       "gamecode": "hun2b_136111",
@@ -309,6 +309,34 @@
         "fta": 25,
         "oreb": 7,
         "tov_total": 13
+      }
+    },
+    {
+      "gamecode": "hun2b_136277",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-18",
+      "opponent": "Eszterházy SC",
+      "home": true,
+      "result": "L",
+      "our_score": 67,
+      "their_score": 76,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 13,
+        "mid_m": 2,
+        "three_m": 10,
+        "dunk_m": 0,
+        "ft": 7,
+        "close_x": 7,
+        "mid_x": 1,
+        "three_x": 26,
+        "dunk_x": 0,
+        "tov": 12,
+        "fga": 71,
+        "fta": 12,
+        "oreb": 12,
+        "tov_total": 12
       }
     }
   ]

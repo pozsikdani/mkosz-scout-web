@@ -1,8 +1,164 @@
 {
   "team": "PTE-PEAC",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
+    {
+      "gamecode": "hun2b_136273",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-18",
+      "opponent": "DH BASKET",
+      "home": false,
+      "result": "L",
+      "our_score": 73,
+      "their_score": 108,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Füzesi András",
+          "jersey": null,
+          "minutes": 19,
+          "points": 7,
+          "reb": 3,
+          "ast": 1,
+          "photo_filename": "pte-peac-fuzesi-andras.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Ravasz Márk",
+              "jersey": 21,
+              "minutes": 18,
+              "count": 1,
+              "photo_filename": "pte-peac-ravasz-mark.jpg"
+            },
+            {
+              "name": "Kiss Milán",
+              "jersey": null,
+              "minutes": 31,
+              "count": 1,
+              "photo_filename": null
+            },
+            {
+              "name": "Zalay Zsombor",
+              "jersey": null,
+              "minutes": 9,
+              "count": 1,
+              "photo_filename": "pte-peac-zalay-zsombor.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Kiss Milán",
+          "jersey": null,
+          "minutes": 31,
+          "points": 5,
+          "reb": 5,
+          "ast": 2,
+          "subs": [
+            {
+              "name": "Ravasz Márk",
+              "jersey": 21,
+              "minutes": 18,
+              "count": 1,
+              "photo_filename": "pte-peac-ravasz-mark.jpg"
+            },
+            {
+              "name": "Schuj Márton János",
+              "jersey": null,
+              "minutes": 37,
+              "count": 1,
+              "photo_filename": "pte-peac-schuj-marton-janos.jpg"
+            },
+            {
+              "name": "Sáfrán Botond",
+              "jersey": null,
+              "minutes": 12,
+              "count": 1,
+              "photo_filename": "pte-peac-safran-botond.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Schuj Márton János",
+          "jersey": null,
+          "minutes": 37,
+          "points": 15,
+          "reb": 4,
+          "ast": 4,
+          "photo_filename": "pte-peac-schuj-marton-janos.jpg",
+          "position": "2-4",
+          "subs": [
+            {
+              "name": "Ravasz Márk",
+              "jersey": 21,
+              "minutes": 18,
+              "count": 1,
+              "photo_filename": "pte-peac-ravasz-mark.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Sáfrán Botond",
+          "jersey": null,
+          "minutes": 12,
+          "points": 2,
+          "reb": 2,
+          "ast": 2,
+          "photo_filename": "pte-peac-safran-botond.jpg",
+          "position": "3-4",
+          "subs": [
+            {
+              "name": "Zalay Zsombor",
+              "jersey": null,
+              "minutes": 9,
+              "count": 2,
+              "photo_filename": "pte-peac-zalay-zsombor.jpg"
+            },
+            {
+              "name": "Zalay Botond",
+              "jersey": null,
+              "minutes": 20,
+              "count": 1,
+              "photo_filename": "pte-peac-zalay-botond.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Teszárik Márton",
+          "jersey": null,
+          "minutes": 28,
+          "points": 15,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "pte-peac-teszarik-marton.jpg",
+          "position": "2-3",
+          "subs": [
+            {
+              "name": "Tószegi-sabath Barnabás",
+              "jersey": null,
+              "minutes": 9,
+              "count": 1,
+              "photo_filename": null
+            },
+            {
+              "name": "Ravasz Márk",
+              "jersey": 21,
+              "minutes": 18,
+              "count": 1,
+              "photo_filename": "pte-peac-ravasz-mark.jpg"
+            },
+            {
+              "name": "Győr Bálint Gergely",
+              "jersey": null,
+              "minutes": 11,
+              "count": 1,
+              "photo_filename": "pte-peac-gyor-balint-gergely.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2b_136257",
       "comp_code": "hun2b",

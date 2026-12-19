@@ -374,12 +374,29 @@
       "date": "2026-12-18",
       "time": "17:00",
       "home": true,
-      "opponent": "Jászberényi KSE",
-      "our_score": null,
-      "their_score": null,
-      "result": null,
-      "quarter_scores": null,
-      "has_scoresheet": false,
+      "opponent": "JÁSZBERÉNYI KSE",
+      "our_score": 64,
+      "their_score": 52,
+      "result": "W",
+      "quarter_scores": [
+        {
+          "our": 25,
+          "their": 14
+        },
+        {
+          "our": 17,
+          "their": 13
+        },
+        {
+          "our": 13,
+          "their": 11
+        },
+        {
+          "our": 9,
+          "their": 14
+        }
+      ],
+      "has_scoresheet": true,
       "has_pbp": true
     },
     {

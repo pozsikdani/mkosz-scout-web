@@ -375,10 +375,27 @@
       "time": "20:45",
       "home": false,
       "opponent": "TFSE",
-      "our_score": null,
-      "their_score": null,
-      "result": null,
-      "quarter_scores": null,
+      "our_score": 76,
+      "their_score": 67,
+      "result": "W",
+      "quarter_scores": [
+        {
+          "our": 27,
+          "their": 13
+        },
+        {
+          "our": 13,
+          "their": 28
+        },
+        {
+          "our": 17,
+          "their": 7
+        },
+        {
+          "our": 19,
+          "their": 19
+        }
+      ],
       "has_scoresheet": false,
       "has_pbp": true
     },
