@@ -1,7 +1,7 @@
 {
   "team": "Insedo Veszprém Kosárlabda Klub",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
     {
       "gamecode": "hun2a_135739",
@@ -309,6 +309,34 @@
         "fta": 21,
         "oreb": 13,
         "tov_total": 12
+      }
+    },
+    {
+      "gamecode": "hun2a_135909",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-19",
+      "opponent": "ÚJBUDA MAFC",
+      "home": false,
+      "result": "W",
+      "our_score": 96,
+      "their_score": 84,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 23,
+        "mid_m": 3,
+        "three_m": 11,
+        "dunk_m": 0,
+        "ft": 11,
+        "close_x": 9,
+        "mid_x": 1,
+        "three_x": 14,
+        "dunk_x": 0,
+        "tov": 17,
+        "fga": 72,
+        "fta": 21,
+        "oreb": 11,
+        "tov_total": 17
       }
     }
   ]

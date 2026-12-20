@@ -1,7 +1,7 @@
 {
   "team": "TF-BP",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
     {
       "gamecode": "hun2a_135735",
@@ -309,6 +309,34 @@
         "fta": 26,
         "oreb": 11,
         "tov_total": 15
+      }
+    },
+    {
+      "gamecode": "hun2a_135905",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-19",
+      "opponent": "ZTE KK",
+      "home": false,
+      "result": "L",
+      "our_score": 71,
+      "their_score": 102,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 15,
+        "mid_m": 8,
+        "three_m": 2,
+        "dunk_m": 1,
+        "ft": 12,
+        "close_x": 6,
+        "mid_x": 9,
+        "three_x": 8,
+        "dunk_x": 0,
+        "tov": 17,
+        "fga": 54,
+        "fta": 24,
+        "oreb": 6,
+        "tov_total": 17
       }
     }
   ]

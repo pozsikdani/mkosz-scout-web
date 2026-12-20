@@ -1,8 +1,159 @@
 {
   "team": "TF-BP",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
+    {
+      "gamecode": "hun2a_135905",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-19",
+      "opponent": "ZTE KK",
+      "home": false,
+      "result": "L",
+      "our_score": 71,
+      "their_score": 102,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Fábián Szabolcs",
+          "jersey": null,
+          "minutes": 18,
+          "points": 9,
+          "reb": 5,
+          "ast": 1,
+          "photo_filename": "tf-bp-fabian-szabolcs.jpg",
+          "position": "5",
+          "subs": [
+            {
+              "name": "Antoni Csanád Zoltán",
+              "jersey": null,
+              "minutes": 25,
+              "count": 2,
+              "photo_filename": "tf-bp-antoni-csanad-zoltan.jpg"
+            },
+            {
+              "name": "Swanson Kevin Wade",
+              "jersey": null,
+              "minutes": 37,
+              "count": 1,
+              "photo_filename": "tf-bp-swanson-kevin-wade.jpg"
+            },
+            {
+              "name": "Imre Milán",
+              "jersey": null,
+              "minutes": 21,
+              "count": 1,
+              "photo_filename": "tf-bp-imre-milan.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Imre Milán",
+          "jersey": null,
+          "minutes": 21,
+          "points": 0,
+          "reb": 2,
+          "ast": 2,
+          "photo_filename": "tf-bp-imre-milan.jpg",
+          "position": "1-2-3",
+          "subs": [
+            {
+              "name": "Horváth Botond",
+              "jersey": null,
+              "minutes": 18,
+              "count": 2,
+              "photo_filename": "tf-bp-horvath-botond.jpg"
+            },
+            {
+              "name": "Molnár Marcell József",
+              "jersey": null,
+              "minutes": 19,
+              "count": 2,
+              "photo_filename": "tf-bp-molnar-marcell-jozsef.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Molnár Dániel",
+          "jersey": null,
+          "minutes": 29,
+          "points": 7,
+          "reb": 1,
+          "ast": 0,
+          "photo_filename": "tf-bp-molnar-daniel.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Kovács Áron Boldizsár",
+              "jersey": null,
+              "minutes": 10,
+              "count": 3,
+              "photo_filename": "tf-bp-kovacs-aron-boldizsar.jpg"
+            },
+            {
+              "name": "Hidvégi Gergő",
+              "jersey": null,
+              "minutes": 0,
+              "count": 1,
+              "photo_filename": "tf-bp-hidvegi-gergo.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Molnár Marcell József",
+          "jersey": null,
+          "minutes": 19,
+          "points": 6,
+          "reb": 2,
+          "ast": 5,
+          "photo_filename": "tf-bp-molnar-marcell-jozsef.jpg",
+          "position": "1-2",
+          "subs": [
+            {
+              "name": "Inalegwu Marcell Sámuel",
+              "jersey": null,
+              "minutes": 22,
+              "count": 2,
+              "photo_filename": "tf-bp-inalegwu-marcell-samuel.jpg"
+            },
+            {
+              "name": "Imre Milán",
+              "jersey": null,
+              "minutes": 21,
+              "count": 2,
+              "photo_filename": "tf-bp-imre-milan.jpg"
+            },
+            {
+              "name": "Molnár Dániel",
+              "jersey": null,
+              "minutes": 29,
+              "count": 1,
+              "photo_filename": "tf-bp-molnar-daniel.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Swanson Kevin Wade",
+          "jersey": null,
+          "minutes": 37,
+          "points": 20,
+          "reb": 8,
+          "ast": 3,
+          "photo_filename": "tf-bp-swanson-kevin-wade.jpg",
+          "position": "4",
+          "subs": [
+            {
+              "name": "Fábián Szabolcs",
+              "jersey": null,
+              "minutes": 18,
+              "count": 3,
+              "photo_filename": "tf-bp-fabian-szabolcs.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2a_135893",
       "comp_code": "hun2a",

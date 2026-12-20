@@ -374,12 +374,29 @@
       "date": "2026-12-19",
       "time": "17:30",
       "home": false,
-      "opponent": "Újbuda MAFC",
-      "our_score": null,
-      "their_score": null,
-      "result": null,
-      "quarter_scores": null,
-      "has_scoresheet": false,
+      "opponent": "ÚJBUDA MAFC",
+      "our_score": 96,
+      "their_score": 84,
+      "result": "W",
+      "quarter_scores": [
+        {
+          "our": 21,
+          "their": 20
+        },
+        {
+          "our": 24,
+          "their": 26
+        },
+        {
+          "our": 20,
+          "their": 17
+        },
+        {
+          "our": 31,
+          "their": 21
+        }
+      ],
+      "has_scoresheet": true,
       "has_pbp": true
     },
     {
