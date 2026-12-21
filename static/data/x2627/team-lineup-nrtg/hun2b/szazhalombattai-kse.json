@@ -1,8 +1,855 @@
 {
   "team": "Százhalombattai KSE",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
+    {
+      "gamecode": "hun2b_136279",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-20",
+      "opponent": "SMTPlus-Nagykőrösi Sólymok KE",
+      "home": true,
+      "result": "W",
+      "our_score": 88,
+      "their_score": 81,
+      "has_pbp": true,
+      "starters": [
+        "Bagó Martin",
+        "Habel Andrich Clemens",
+        "Seregély Balázs",
+        "Tichov Dominik",
+        "Tóth Bence Miklós"
+      ],
+      "lineups": [
+        {
+          "players": [
+            "Bagó Martin",
+            "Kovács Marcell",
+            "Seregély Balázs",
+            "Tichov Dominik",
+            "Tóth Bence Miklós"
+          ],
+          "min": 9.0,
+          "pf": 19,
+          "pa": 21,
+          "poss": 16.88,
+          "oposs": 15.2,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              2,
+              3,
+              2.0,
+              2.88
+            ],
+            [
+              8.0,
+              17,
+              18,
+              14.88,
+              12.32
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Fazekas Máté",
+            "Kovács Marcell",
+            "Seregély Balázs",
+            "Tichov Dominik",
+            "Tóth Bence Miklós"
+          ],
+          "min": 7.0,
+          "pf": 16,
+          "pa": 19,
+          "poss": 16.52,
+          "oposs": 17.64,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              3.0,
+              5,
+              0,
+              4.0,
+              4.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              4.0,
+              11,
+              19,
+              12.52,
+              13.64
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Bagó Martin",
+            "Habel Andrich Clemens",
+            "Seregély Balázs",
+            "Tichov Dominik",
+            "Tóth Bence Miklós"
+          ],
+          "min": 6.0,
+          "pf": 10,
+          "pa": 12,
+          "poss": 10.0,
+          "oposs": 10.76,
+          "is_starter": true,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              2,
+              3,
+              2.0,
+              2.88
+            ],
+            [
+              5.0,
+              8,
+              9,
+              8.0,
+              7.88
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Fazekas Máté",
+            "Habel Andrich Clemens",
+            "Tichov Dominik",
+            "Tóth Bence Miklós",
+            "Vincz Botond"
+          ],
+          "min": 5.0,
+          "pf": 9,
+          "pa": 6,
+          "poss": 7.0,
+          "oposs": 9.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              5.0,
+              9,
+              6,
+              7.0,
+              9.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Fazekas Máté",
+            "Habel Andrich Clemens",
+            "Seregély Balázs",
+            "Tichov Dominik",
+            "Tóth Bence Miklós"
+          ],
+          "min": 3.0,
+          "pf": 7,
+          "pa": 7,
+          "poss": 9.0,
+          "oposs": 8.88,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              2.0,
+              5,
+              7,
+              7.0,
+              6.88
+            ],
+            [
+              1.0,
+              2,
+              0,
+              2.0,
+              2.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Bagó Martin",
+            "Fazekas Máté",
+            "Seregély Balázs",
+            "Tichov Dominik",
+            "Tóth Bence Miklós"
+          ],
+          "min": 2.0,
+          "pf": 2,
+          "pa": 5,
+          "poss": 1.0,
+          "oposs": 3.76,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              2,
+              5,
+              1.0,
+              3.76
+            ],
+            [
+              1.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Bagó Martin",
+            "Fazekas Máté",
+            "Kovács Marcell",
+            "Tóth Bence Miklós",
+            "Vincz Botond"
+          ],
+          "min": 2.0,
+          "pf": 6,
+          "pa": 4,
+          "poss": 4.2,
+          "oposs": 5.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              2,
+              2,
+              1.44,
+              3.0
+            ],
+            [
+              2.0,
+              4,
+              2,
+              2.76,
+              2.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Fazekas Máté",
+            "Habel Andrich Clemens",
+            "Kovács Marcell",
+            "Seregély Balázs",
+            "Tichov Dominik"
+          ],
+          "min": 2.0,
+          "pf": 5,
+          "pa": 3,
+          "poss": 2.32,
+          "oposs": 1.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              2.0,
+              5,
+              3,
+              2.32,
+              1.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Bagó Martin",
+            "Habel Andrich Clemens",
+            "Tichov Dominik",
+            "Tóth Bence Miklós",
+            "Vincz Botond"
+          ],
+          "min": 1.0,
+          "pf": 2,
+          "pa": 1,
+          "poss": 2.0,
+          "oposs": 1.88,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              2,
+              1,
+              2.0,
+              1.88
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Fazekas Máté",
+            "Habel Andrich Clemens",
+            "Kovács Marcell",
+            "Tichov Dominik",
+            "Vincz Botond"
+          ],
+          "min": 1.0,
+          "pf": 3,
+          "pa": 0,
+          "poss": 2.0,
+          "oposs": 2.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              3,
+              0,
+              2.0,
+              2.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Bagó Martin",
+            "Fazekas Máté",
+            "Kovács Marcell",
+            "Tichov Dominik",
+            "Vincz Botond"
+          ],
+          "min": 1.0,
+          "pf": 3,
+          "pa": 3,
+          "poss": 1.0,
+          "oposs": 2.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              3,
+              3,
+              1.0,
+              2.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Bagó Martin",
+            "Habel Andrich Clemens",
+            "Kovács Marcell",
+            "Seregély Balázs",
+            "Tichov Dominik"
+          ],
+          "min": 1.0,
+          "pf": 0,
+          "pa": 0,
+          "poss": 3.0,
+          "oposs": 3.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              0,
+              0,
+              3.0,
+              2.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Bagó Martin",
+            "Fazekas Máté",
+            "Kovács Marcell",
+            "Seregély Balázs",
+            "Tichov Dominik"
+          ],
+          "min": 0.0,
+          "pf": 2,
+          "pa": 0,
+          "poss": 1.0,
+          "oposs": 1.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              2,
+              0,
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Bagó Martin",
+            "Fazekas Máté",
+            "Tichov Dominik",
+            "Tóth Bence Miklós",
+            "Vincz Botond"
+          ],
+          "min": 0.0,
+          "pf": 4,
+          "pa": 0,
+          "poss": 2.0,
+          "oposs": 0.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              2,
+              0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              2,
+              0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2b_136263",
       "comp_code": "hun2b",

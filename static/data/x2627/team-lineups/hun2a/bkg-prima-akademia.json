@@ -1,8 +1,122 @@
 {
   "team": "BKG PRIMA Akadémia",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
+    {
+      "gamecode": "hun2a_135903",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-20",
+      "opponent": "TISZAÚJVÁROSI TERMÁLFÜRDŐ PHOENIX",
+      "home": true,
+      "result": "L",
+      "our_score": 78,
+      "their_score": 95,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Galambos Árpád",
+          "jersey": 7,
+          "minutes": 19,
+          "points": 2,
+          "reb": 6,
+          "ast": 2,
+          "photo_filename": "bkg-prima-akademia-galambos-arpad.jpg",
+          "position": "4",
+          "subs": [
+            {
+              "name": "Gyimes Áron",
+              "jersey": 4,
+              "minutes": 22,
+              "count": 3,
+              "photo_filename": "bkg-prima-akademia-gyimes-aron.jpg"
+            },
+            {
+              "name": "Kovács Leonárd",
+              "jersey": 16,
+              "minutes": 35,
+              "count": 1,
+              "photo_filename": "bkg-prima-akademia-kovacs-leonard.jpg"
+            },
+            {
+              "name": "Büki Lóránt",
+              "jersey": 12,
+              "minutes": 2,
+              "count": 1,
+              "photo_filename": "bkg-prima-akademia-buki-lorant.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Kovács Leonárd",
+          "jersey": 16,
+          "minutes": 35,
+          "points": 9,
+          "reb": 1,
+          "ast": 0,
+          "photo_filename": "bkg-prima-akademia-kovacs-leonard.jpg",
+          "position": "3-4",
+          "subs": [
+            {
+              "name": "Demeter Levente",
+              "jersey": 8,
+              "minutes": 1,
+              "count": 1,
+              "photo_filename": "bkg-prima-akademia-demeter-levente.jpg"
+            },
+            {
+              "name": "Csécsei Gergő",
+              "jersey": 13,
+              "minutes": 4,
+              "count": 1,
+              "photo_filename": "bkg-prima-akademia-csecsei-gergo.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Nagy Benedek Ágost",
+          "jersey": 9,
+          "minutes": 40,
+          "points": 9,
+          "reb": 6,
+          "ast": 3,
+          "photo_filename": "bkg-prima-akademia-nagy-benedek-agost.jpg",
+          "position": "1-2",
+          "subs": []
+        },
+        {
+          "name": "Nagy Botond Ágoston",
+          "jersey": 14,
+          "minutes": 40,
+          "points": 31,
+          "reb": 3,
+          "ast": 10,
+          "photo_filename": "bkg-prima-akademia-nagy-botond-agoston.jpg",
+          "position": "1-2",
+          "subs": []
+        },
+        {
+          "name": "Reiber Dean Thomas",
+          "jersey": 5,
+          "minutes": 37,
+          "points": 23,
+          "reb": 2,
+          "ast": 4,
+          "photo_filename": "bkg-prima-akademia-reiber-dean-thomas.jpg",
+          "position": "4-5",
+          "subs": [
+            {
+              "name": "Galambos Árpád",
+              "jersey": 7,
+              "minutes": 19,
+              "count": 2,
+              "photo_filename": "bkg-prima-akademia-galambos-arpad.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2a_135889",
       "comp_code": "hun2a",

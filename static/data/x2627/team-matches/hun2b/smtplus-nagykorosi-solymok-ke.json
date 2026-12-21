@@ -375,10 +375,27 @@
       "time": "17:00",
       "home": false,
       "opponent": "Százhalombattai KSE",
-      "our_score": null,
-      "their_score": null,
-      "result": null,
-      "quarter_scores": null,
+      "our_score": 81,
+      "their_score": 88,
+      "result": "L",
+      "quarter_scores": [
+        {
+          "our": 18,
+          "their": 20
+        },
+        {
+          "our": 12,
+          "their": 24
+        },
+        {
+          "our": 23,
+          "their": 23
+        },
+        {
+          "our": 28,
+          "their": 21
+        }
+      ],
       "has_scoresheet": false,
       "has_pbp": true
     },

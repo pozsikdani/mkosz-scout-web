@@ -1,7 +1,7 @@
 {
   "team": "Százhalombattai KSE",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
     {
       "gamecode": "hun2b_136111",
@@ -309,6 +309,34 @@
         "fta": 13,
         "oreb": 13,
         "tov_total": 16
+      }
+    },
+    {
+      "gamecode": "hun2b_136279",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-20",
+      "opponent": "SMTPlus-Nagykőrösi Sólymok KE",
+      "home": true,
+      "result": "W",
+      "our_score": 88,
+      "their_score": 81,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 19,
+        "mid_m": 7,
+        "three_m": 8,
+        "dunk_m": 0,
+        "ft": 10,
+        "close_x": 7,
+        "mid_x": 2,
+        "three_x": 13,
+        "dunk_x": 0,
+        "tov": 14,
+        "fga": 65,
+        "fta": 18,
+        "oreb": 9,
+        "tov_total": 14
       }
     }
   ]

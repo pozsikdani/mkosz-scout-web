@@ -1,7 +1,7 @@
 {
   "team": "BKG PRIMA Akadémia",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
     {
       "gamecode": "hun2a_135735",
@@ -307,6 +307,34 @@
         "tov": 10,
         "fga": 67,
         "fta": 11,
+        "oreb": 8,
+        "tov_total": 10
+      }
+    },
+    {
+      "gamecode": "hun2a_135903",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-20",
+      "opponent": "TISZAÚJVÁROSI TERMÁLFÜRDŐ PHOENIX",
+      "home": true,
+      "result": "L",
+      "our_score": 78,
+      "their_score": 95,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 14,
+        "mid_m": 8,
+        "three_m": 9,
+        "dunk_m": 0,
+        "ft": 8,
+        "close_x": 12,
+        "mid_x": 6,
+        "three_x": 19,
+        "dunk_x": 0,
+        "tov": 10,
+        "fga": 75,
+        "fta": 10,
         "oreb": 8,
         "tov_total": 10
       }

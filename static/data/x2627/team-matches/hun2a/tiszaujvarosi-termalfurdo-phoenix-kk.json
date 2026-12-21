@@ -378,12 +378,29 @@
       "date": "2026-12-20",
       "time": "16:00",
       "home": false,
-      "opponent": "BKG PRIMA Akadémia",
-      "our_score": null,
-      "their_score": null,
-      "result": null,
-      "quarter_scores": null,
-      "has_scoresheet": false,
+      "opponent": "BKG PRIMA AKADÉMIA",
+      "our_score": 95,
+      "their_score": 78,
+      "result": "W",
+      "quarter_scores": [
+        {
+          "our": 22,
+          "their": 14
+        },
+        {
+          "our": 28,
+          "their": 21
+        },
+        {
+          "our": 18,
+          "their": 25
+        },
+        {
+          "our": 27,
+          "their": 18
+        }
+      ],
+      "has_scoresheet": true,
       "has_pbp": true
     },
     {

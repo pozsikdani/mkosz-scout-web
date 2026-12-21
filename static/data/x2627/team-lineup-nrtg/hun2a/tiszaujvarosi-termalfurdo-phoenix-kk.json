@@ -1,8 +1,560 @@
 {
   "team": "Tiszaújvárosi Termálfürdő Phoenix KK",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
+    {
+      "gamecode": "hun2a_135903",
+      "comp_code": "hun2a",
+      "phase": "alapszakasz",
+      "date": "2026-12-20",
+      "opponent": "BKG PRIMA AKADÉMIA",
+      "home": false,
+      "result": "W",
+      "our_score": 95,
+      "their_score": 78,
+      "has_pbp": true,
+      "starters": [
+        "Ervin Carlbe Lee",
+        "Gerőcs Roland Bálint",
+        "Lucey Ciarán József",
+        "Ormai Botond Gábor",
+        "Polster Attila"
+      ],
+      "lineups": [
+        {
+          "players": [
+            "Ervin Carlbe Lee",
+            "Gerőcs Roland Bálint",
+            "Lucey Ciarán József",
+            "Ormai Botond Gábor",
+            "Polster Attila"
+          ],
+          "min": 11.0,
+          "pf": 20,
+          "pa": 23,
+          "poss": 19.44,
+          "oposs": 19.44,
+          "is_starter": true,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              5.0,
+              12,
+              14,
+              9.44,
+              9.0
+            ],
+            [
+              6.0,
+              8,
+              9,
+              10.0,
+              10.44
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Ervin Carlbe Lee",
+            "Mayer Ákos",
+            "Ormai Botond Gábor",
+            "Pap Levente",
+            "Szabadfi Márk"
+          ],
+          "min": 11.0,
+          "pf": 25,
+          "pa": 10,
+          "poss": 21.2,
+          "oposs": 20.44,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              4.0,
+              8,
+              6,
+              5.88,
+              7.0
+            ],
+            [
+              2.0,
+              10,
+              0,
+              4.88,
+              3.0
+            ],
+            [
+              5.0,
+              7,
+              4,
+              10.44,
+              10.44
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Ervin Carlbe Lee",
+            "Ormai Botond Gábor",
+            "Pap Levente",
+            "Polster Attila",
+            "Szabadfi Márk"
+          ],
+          "min": 7.0,
+          "pf": 23,
+          "pa": 23,
+          "poss": 17.32,
+          "oposs": 17.32,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              4.0,
+              16,
+              12,
+              12.32,
+              12.32
+            ],
+            [
+              3.0,
+              7,
+              11,
+              5.0,
+              5.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Mayer Ákos",
+            "Ormai Botond Gábor",
+            "Pap Levente",
+            "Polster Attila",
+            "Szabadfi Márk"
+          ],
+          "min": 5.0,
+          "pf": 15,
+          "pa": 4,
+          "poss": 8.76,
+          "oposs": 10.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1,
+              0,
+              0.88,
+              2.0
+            ],
+            [
+              5.0,
+              14,
+              4,
+              7.88,
+              8.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Ervin Carlbe Lee",
+            "Gerőcs Roland Bálint",
+            "Mayer Ákos",
+            "Pap Levente",
+            "Szabadfi Márk"
+          ],
+          "min": 2.0,
+          "pf": 5,
+          "pa": 10,
+          "poss": 3.88,
+          "oposs": 3.88,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              0,
+              5,
+              2.0,
+              2.0
+            ],
+            [
+              0.0,
+              5,
+              2,
+              1.88,
+              0.88
+            ],
+            [
+              1.0,
+              0,
+              3,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Ervin Carlbe Lee",
+            "Gerőcs Roland Bálint",
+            "Lucey Ciarán József",
+            "Mayer Ákos",
+            "Szabadfi Márk"
+          ],
+          "min": 1.0,
+          "pf": 0,
+          "pa": 0,
+          "poss": 0.0,
+          "oposs": 1.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              0,
+              0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Ervin Carlbe Lee",
+            "Gerőcs Roland Bálint",
+            "Lucey Ciarán József",
+            "Mayer Ákos",
+            "Polster Attila"
+          ],
+          "min": 1.0,
+          "pf": 2,
+          "pa": 4,
+          "poss": 3.0,
+          "oposs": 4.32,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              2,
+              4,
+              3.0,
+              4.32
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Ervin Carlbe Lee",
+            "Lucey Ciarán József",
+            "Mayer Ákos",
+            "Ormai Botond Gábor",
+            "Polster Attila"
+          ],
+          "min": 1.0,
+          "pf": 5,
+          "pa": 2,
+          "poss": 3.0,
+          "oposs": 3.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              5,
+              2,
+              3.0,
+              3.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        {
+          "players": [
+            "Ervin Carlbe Lee",
+            "Gerőcs Roland Bálint",
+            "Ormai Botond Gábor",
+            "Pap Levente",
+            "Polster Attila"
+          ],
+          "min": 1.0,
+          "pf": 0,
+          "pa": 2,
+          "poss": 1.0,
+          "oposs": 2.0,
+          "is_starter": false,
+          "opp": [
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              0,
+              2,
+              1.0,
+              2.0
+            ],
+            [
+              0.0,
+              0,
+              0,
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2a_135891",
       "comp_code": "hun2a",
