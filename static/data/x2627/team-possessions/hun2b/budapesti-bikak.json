@@ -1,7 +1,7 @@
 {
   "team": "Budapesti Bikák",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
     {
       "gamecode": "hun2b_136105",
@@ -309,6 +309,34 @@
         "fta": 17,
         "oreb": 6,
         "tov_total": 15
+      }
+    },
+    {
+      "gamecode": "hun2b_136275",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-21",
+      "opponent": "NEOsport Kozármisleny SE",
+      "home": false,
+      "result": "L",
+      "our_score": 65,
+      "their_score": 90,
+      "has_pbp": true,
+      "counts": {
+        "close_m": 21,
+        "mid_m": 2,
+        "three_m": 5,
+        "dunk_m": 0,
+        "ft": 7,
+        "close_x": 6,
+        "mid_x": 4,
+        "three_x": 15,
+        "dunk_x": 0,
+        "tov": 26,
+        "fga": 62,
+        "fta": 11,
+        "oreb": 11,
+        "tov_total": 26
       }
     }
   ]

@@ -1,8 +1,152 @@
 {
   "team": "Budapesti Bikák",
   "season": "x2627",
-  "match_count": 11,
+  "match_count": 12,
   "matches": [
+    {
+      "gamecode": "hun2b_136275",
+      "comp_code": "hun2b",
+      "phase": "alapszakasz",
+      "date": "2026-12-21",
+      "opponent": "NEOsport Kozármisleny SE",
+      "home": false,
+      "result": "L",
+      "our_score": 65,
+      "their_score": 90,
+      "has_subs": true,
+      "starters": [
+        {
+          "name": "Csapai Péter Zsolt",
+          "jersey": 10,
+          "minutes": 19,
+          "points": 2,
+          "reb": 4,
+          "ast": 3,
+          "photo_filename": "budapesti-bikak-csapai-peter-zsolt.jpg",
+          "position": "3",
+          "subs": [
+            {
+              "name": "Szabó Dániel",
+              "jersey": 21,
+              "minutes": 16,
+              "count": 1,
+              "photo_filename": "budapesti-bikak-szabo-daniel.jpg"
+            },
+            {
+              "name": "Novák Patrik",
+              "jersey": 16,
+              "minutes": 16,
+              "count": 1,
+              "photo_filename": "budapesti-bikak-novak-patrik.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Lajsz Gergely",
+          "jersey": 41,
+          "minutes": 24,
+          "points": 8,
+          "reb": 4,
+          "ast": 3,
+          "photo_filename": "budapesti-bikak-lajsz-gergely.jpg",
+          "position": "5",
+          "subs": [
+            {
+              "name": "Bucskó Zalán",
+              "jersey": 4,
+              "minutes": 18,
+              "count": 2,
+              "photo_filename": "budapesti-bikak-bucsko-zalan.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Ménesi Miklós",
+          "jersey": 13,
+          "minutes": 31,
+          "points": 15,
+          "reb": 6,
+          "ast": 1,
+          "photo_filename": "budapesti-bikak-menesi-miklos.jpg",
+          "position": "3",
+          "subs": [
+            {
+              "name": "Szántó Dániel",
+              "jersey": 8,
+              "minutes": 30,
+              "count": 1,
+              "photo_filename": "budapesti-bikak-szanto-daniel.jpg"
+            },
+            {
+              "name": "Pleesz Gergő",
+              "jersey": 19,
+              "minutes": 9,
+              "count": 1,
+              "photo_filename": "budapesti-bikak-pleesz-gergo.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Szabó Dániel",
+          "jersey": 21,
+          "minutes": 16,
+          "points": 2,
+          "reb": 0,
+          "ast": 0,
+          "photo_filename": "budapesti-bikak-szabo-daniel.jpg",
+          "position": "1",
+          "subs": [
+            {
+              "name": "Novák Patrik",
+              "jersey": 16,
+              "minutes": 16,
+              "count": 1,
+              "photo_filename": "budapesti-bikak-novak-patrik.jpg"
+            },
+            {
+              "name": "Csapai Péter Zsolt",
+              "jersey": 10,
+              "minutes": 19,
+              "count": 1,
+              "photo_filename": "budapesti-bikak-csapai-peter-zsolt.jpg"
+            },
+            {
+              "name": "Horvat Olivér Márk",
+              "jersey": 5,
+              "minutes": 11,
+              "count": 1,
+              "photo_filename": "budapesti-bikak-horvat-oliver-mark.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Szántó Dániel",
+          "jersey": 8,
+          "minutes": 30,
+          "points": 14,
+          "reb": 5,
+          "ast": 4,
+          "photo_filename": "budapesti-bikak-szanto-daniel.jpg",
+          "position": "1",
+          "subs": [
+            {
+              "name": "Pleesz Gergő",
+              "jersey": 19,
+              "minutes": 9,
+              "count": 1,
+              "photo_filename": "budapesti-bikak-pleesz-gergo.jpg"
+            },
+            {
+              "name": "Bohunicky Olivér",
+              "jersey": 18,
+              "minutes": 16,
+              "count": 1,
+              "photo_filename": "budapesti-bikak-bohunicky-oliver.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "gamecode": "hun2b_136263",
       "comp_code": "hun2b",

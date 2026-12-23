@@ -367,10 +367,27 @@
       "time": "19:00",
       "home": false,
       "opponent": "NEOsport Kozármisleny SE",
-      "our_score": null,
-      "their_score": null,
-      "result": null,
-      "quarter_scores": null,
+      "our_score": 65,
+      "their_score": 90,
+      "result": "L",
+      "quarter_scores": [
+        {
+          "our": 14,
+          "their": 22
+        },
+        {
+          "our": 23,
+          "their": 28
+        },
+        {
+          "our": 11,
+          "their": 22
+        },
+        {
+          "our": 17,
+          "their": 18
+        }
+      ],
       "has_scoresheet": false,
       "has_pbp": true
     },
